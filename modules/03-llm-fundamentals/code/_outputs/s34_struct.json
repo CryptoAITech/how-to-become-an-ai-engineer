@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python structured.py",
+  "out": "prompt only: FAILED - Invalid JSON: expected value at line 1 column 1 | got:  can interact with each other.\nstructured:  answer='API stands for Application Programming Interface.' confidence='high'"
+ }
+]

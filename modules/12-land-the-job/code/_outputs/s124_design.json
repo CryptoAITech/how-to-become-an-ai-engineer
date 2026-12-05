@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python kit.py design",
+  "out": "Q: Design a support chatbot for our help center.\n1 Clarify:  users, volume, latency target, budget, what it must never say.\n2 Shape:    sign-in -> limits -> hybrid search + rerank -> streamed model -> cost log.\n3 Refuse:   out-of-scope questions before any model call (21 of 60 cases cost $0).\n4 Cost:     per 1,000 requests (Module 9): small model 39/60 at $0.021,\n            large 50/60 at $0.435, cascade 41/60 at $0.054.\n5 Measure:  the eval set gates every change; trace and price every request."
+ }
+]

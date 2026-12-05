@@ -1,0 +1,422 @@
+[
+{
+"id": "t01",
+"queue": "billing",
+"pred": "billing",
+"tokens": 0,
+"ms": 4.499235001276247
+},
+{
+"id": "t02",
+"queue": "billing",
+"pred": "billing",
+"tokens": 0,
+"ms": 3.8917450001463294
+},
+{
+"id": "t03",
+"queue": "billing",
+"pred": "billing",
+"tokens": 0,
+"ms": 32.89017499992042
+},
+{
+"id": "t04",
+"queue": "billing",
+"pred": "billing",
+"tokens": 0,
+"ms": 3.7117020001460332
+},
+{
+"id": "t05",
+"queue": "billing",
+"pred": "billing",
+"tokens": 0,
+"ms": 3.4100140001100954
+},
+{
+"id": "t06",
+"queue": "billing",
+"pred": "returns",
+"tokens": 0,
+"ms": 3.7844770013180096
+},
+{
+"id": "t07",
+"queue": "billing",
+"pred": "billing",
+"tokens": 0,
+"ms": 3.6387459986144677
+},
+{
+"id": "t08",
+"queue": "billing",
+"pred": "billing",
+"tokens": 0,
+"ms": 3.7195869990682695
+},
+{
+"id": "t09",
+"queue": "billing",
+"pred": "billing",
+"tokens": 0,
+"ms": 3.600215000915341
+},
+{
+"id": "t10",
+"queue": "billing",
+"pred": "billing",
+"tokens": 0,
+"ms": 3.3061700014513917
+},
+{
+"id": "t11",
+"queue": "shipping",
+"pred": "shipping",
+"tokens": 0,
+"ms": 3.354245996888494
+},
+{
+"id": "t12",
+"queue": "shipping",
+"pred": "shipping",
+"tokens": 0,
+"ms": 4.091410999535583
+},
+{
+"id": "t13",
+"queue": "shipping",
+"pred": "shipping",
+"tokens": 0,
+"ms": 3.5284119985590223
+},
+{
+"id": "t14",
+"queue": "shipping",
+"pred": "shipping",
+"tokens": 0,
+"ms": 3.395802999875741
+},
+{
+"id": "t15",
+"queue": "shipping",
+"pred": "shipping",
+"tokens": 0,
+"ms": 4.8092990000441205
+},
+{
+"id": "t16",
+"queue": "shipping",
+"pred": "shipping",
+"tokens": 0,
+"ms": 3.627333000622457
+},
+{
+"id": "t17",
+"queue": "shipping",
+"pred": "shipping",
+"tokens": 0,
+"ms": 3.6215190011716913
+},
+{
+"id": "t18",
+"queue": "shipping",
+"pred": "shipping",
+"tokens": 0,
+"ms": 3.395269999600714
+},
+{
+"id": "t19",
+"queue": "shipping",
+"pred": "shipping",
+"tokens": 0,
+"ms": 3.5257429990451783
+},
+{
+"id": "t20",
+"queue": "shipping",
+"pred": "warranty",
+"tokens": 0,
+"ms": 4.543030998320319
+},
+{
+"id": "t21",
+"queue": "returns",
+"pred": "returns",
+"tokens": 0,
+"ms": 3.831597001408227
+},
+{
+"id": "t22",
+"queue": "returns",
+"pred": "returns",
+"tokens": 0,
+"ms": 4.2174820009677205
+},
+{
+"id": "t23",
+"queue": "returns",
+"pred": "returns",
+"tokens": 0,
+"ms": 3.355878001457313
+},
+{
+"id": "t24",
+"queue": "returns",
+"pred": "returns",
+"tokens": 0,
+"ms": 3.46333499692264
+},
+{
+"id": "t25",
+"queue": "returns",
+"pred": "returns",
+"tokens": 0,
+"ms": 4.202959000394912
+},
+{
+"id": "t26",
+"queue": "returns",
+"pred": "returns",
+"tokens": 0,
+"ms": 3.715900998940924
+},
+{
+"id": "t27",
+"queue": "returns",
+"pred": "shipping",
+"tokens": 0,
+"ms": 3.63317399751395
+},
+{
+"id": "t28",
+"queue": "returns",
+"pred": "warranty",
+"tokens": 0,
+"ms": 3.7357190012698993
+},
+{
+"id": "t29",
+"queue": "returns",
+"pred": "returns",
+"tokens": 0,
+"ms": 3.428178999456577
+},
+{
+"id": "t30",
+"queue": "returns",
+"pred": "returns",
+"tokens": 0,
+"ms": 3.7991280005371664
+},
+{
+"id": "t31",
+"queue": "account",
+"pred": "account",
+"tokens": 0,
+"ms": 3.9411149991792627
+},
+{
+"id": "t32",
+"queue": "account",
+"pred": "billing",
+"tokens": 0,
+"ms": 3.3345180017931852
+},
+{
+"id": "t33",
+"queue": "account",
+"pred": "account",
+"tokens": 0,
+"ms": 3.500424001686042
+},
+{
+"id": "t34",
+"queue": "account",
+"pred": "account",
+"tokens": 0,
+"ms": 3.5842309989675414
+},
+{
+"id": "t35",
+"queue": "account",
+"pred": "account",
+"tokens": 0,
+"ms": 3.393020997464191
+},
+{
+"id": "t36",
+"queue": "account",
+"pred": "account",
+"tokens": 0,
+"ms": 4.057191999891074
+},
+{
+"id": "t37",
+"queue": "account",
+"pred": "account",
+"tokens": 0,
+"ms": 3.696753003168851
+},
+{
+"id": "t38",
+"queue": "account",
+"pred": "account",
+"tokens": 0,
+"ms": 3.653670999483438
+},
+{
+"id": "t39",
+"queue": "account",
+"pred": "account",
+"tokens": 0,
+"ms": 3.5613159998320043
+},
+{
+"id": "t40",
+"queue": "account",
+"pred": "account",
+"tokens": 0,
+"ms": 3.395883999473881
+},
+{
+"id": "t41",
+"queue": "tech_support",
+"pred": "warranty",
+"tokens": 0,
+"ms": 3.8639039994450286
+},
+{
+"id": "t42",
+"queue": "tech_support",
+"pred": "tech_support",
+"tokens": 0,
+"ms": 3.5927629978687037
+},
+{
+"id": "t43",
+"queue": "tech_support",
+"pred": "tech_support",
+"tokens": 0,
+"ms": 4.675632000726182
+},
+{
+"id": "t44",
+"queue": "tech_support",
+"pred": "tech_support",
+"tokens": 0,
+"ms": 3.7362010007200297
+},
+{
+"id": "t45",
+"queue": "tech_support",
+"pred": "tech_support",
+"tokens": 0,
+"ms": 3.4052869996230584
+},
+{
+"id": "t46",
+"queue": "tech_support",
+"pred": "tech_support",
+"tokens": 0,
+"ms": 3.3910279998963233
+},
+{
+"id": "t47",
+"queue": "tech_support",
+"pred": "tech_support",
+"tokens": 0,
+"ms": 3.6457990026974585
+},
+{
+"id": "t48",
+"queue": "tech_support",
+"pred": "tech_support",
+"tokens": 0,
+"ms": 3.454187000897946
+},
+{
+"id": "t49",
+"queue": "tech_support",
+"pred": "tech_support",
+"tokens": 0,
+"ms": 3.4995829992112704
+},
+{
+"id": "t50",
+"queue": "tech_support",
+"pred": "returns",
+"tokens": 0,
+"ms": 3.3712190015648957
+},
+{
+"id": "t51",
+"queue": "warranty",
+"pred": "warranty",
+"tokens": 0,
+"ms": 3.5393100006331224
+},
+{
+"id": "t52",
+"queue": "warranty",
+"pred": "warranty",
+"tokens": 0,
+"ms": 3.62946699897293
+},
+{
+"id": "t53",
+"queue": "warranty",
+"pred": "returns",
+"tokens": 0,
+"ms": 3.4753669970086776
+},
+{
+"id": "t54",
+"queue": "warranty",
+"pred": "warranty",
+"tokens": 0,
+"ms": 3.6962249978387263
+},
+{
+"id": "t55",
+"queue": "warranty",
+"pred": "warranty",
+"tokens": 0,
+"ms": 3.792282001086278
+},
+{
+"id": "t56",
+"queue": "warranty",
+"pred": "warranty",
+"tokens": 0,
+"ms": 3.5624890006147325
+},
+{
+"id": "t57",
+"queue": "warranty",
+"pred": "warranty",
+"tokens": 0,
+"ms": 3.2674100002623163
+},
+{
+"id": "t58",
+"queue": "warranty",
+"pred": "warranty",
+"tokens": 0,
+"ms": 3.3557410024513956
+},
+{
+"id": "t59",
+"queue": "warranty",
+"pred": "warranty",
+"tokens": 0,
+"ms": 3.411983998375945
+},
+{
+"id": "t60",
+"queue": "warranty",
+"pred": "warranty",
+"tokens": 0,
+"ms": 3.550229001120897
+}
+]

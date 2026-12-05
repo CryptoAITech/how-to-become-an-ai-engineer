@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python speed.py",
+  "out": "60 tokens in 1.7s = 35 tokens/sec on this CPU"
+ }
+]

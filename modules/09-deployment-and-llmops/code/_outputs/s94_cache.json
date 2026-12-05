@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_9_4/cache_demo.py",
+  "out": "40 requests, 21 different questions\ncache            model calls  hits  wrong answers\nexact only                32     8              0\nsemantic 0.97             30    10              0\nsemantic 0.95             28    12              1\nsemantic 0.90             25    15              1\nsemantic 0.85             23    17              1\n  similarity 0.95: 'What time do stores close on Saturday?'\n     got the answer to 'What time do stores close on Sunday?'"
+ }
+]

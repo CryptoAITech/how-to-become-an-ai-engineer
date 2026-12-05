@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_8_4/compare.py",
+  "out": "approach                        correct  invalid  tokens  p50 ms\nprompt: queue names only          20/60        2      62     129\nprompt: + routing rules           20/60        5     174     225\nprompt: + 12 examples             36/60        8     444     480\nbigger model (1.5B) + rules       32/60        5     174     792\nRAG: 6 most similar tickets       42/60        5     313     349\nembeddings + vote (no LLM)        52/60        0       0       4\nLoRA fine-tune (0.5B)             53/60        0      43     132\nfine-tune cost: 240 labelled tickets, 60 steps, 101 s of CPU training"
+ }
+]

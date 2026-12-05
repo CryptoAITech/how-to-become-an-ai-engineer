@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "pytest tests/test_auth.py tests/test_settings.py -v | grep -oE \"::test_[a-z0-9_]+ PASSED|::test_[a-z0-9_]+ FAILED\"",
+  "out": "::test_no_token_is_401 PASSED\n::test_valid_token_is_accepted PASSED\n::test_bad_tokens_are_rejected PASSED\n::test_key_is_ours PASSED\n::test_missing_settings_stop_startup PASSED"
+ },
+ {
+  "cmd": "pytest -q | tail -1",
+  "out": "12 passed in 0.45s"
+ }
+]

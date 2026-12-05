@@ -1,0 +1,38 @@
+# Runs the eval set on every pull request that touches the assistant, and blocks the merge
+# if any category scores worse than the baseline. Course note: validated with actionlint and its
+# steps run on the box; it was not pushed or run on GitHub.
+name: evals
+on:
+  pull_request:
+    paths: ["assistant/**", "evals/**", "kb/**", "tests/**"]
+
+defaults:
+  run:
+    shell: bash          # bash with -eo pipefail, so a failing step before "tee" still fails
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONPATH: assistant
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run the eval set
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}   # real use: the assistant calls a hosted model
+        run: python evals/run_eval.py | tee eval_report.txt
+      - name: Gate on the baseline
+        run: pytest -q tests/test_evals.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: eval-results
+          path: |
+            eval_report.txt
+            evals/runs/

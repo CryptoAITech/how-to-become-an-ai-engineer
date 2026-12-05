@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_8_3/predict.py adapters/router",
+  "out": "fine-tuned  53/60 correct  0 invalid  43 prompt tokens  p50 132 ms\n  t06  expected billing      got returns\n  t39  expected account      got tech_support\n  t40  expected account      got shipping\n  t51  expected warranty     got tech_support\n  t53  expected warranty     got tech_support\n  t55  expected warranty     got returns\n  t57  expected warranty     got returns"
+ }
+]

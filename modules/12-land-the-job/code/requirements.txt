@@ -1,0 +1,2 @@
+# Module 12 scripts use only the Python standard library (3.11+). Tests use pytest.
+pytest>=8

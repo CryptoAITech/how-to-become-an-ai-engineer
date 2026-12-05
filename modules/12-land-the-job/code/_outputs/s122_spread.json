@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python salary.py",
+  "out": "Source                   Measures                              Median      n  Read\nLevels.fyi               AI Engineer title, total comp          $155K    325  2026-12-05\nApiva                    AI Engineer postings, stated base      $197K    523  2026-11\nRecruiting From Scratch* AI engineer job posts, base            $200K    216  2026-11-01\nLevels.fyi*              SWE with ML/AI focus, total comp       $250K  5,921  2026-11-01\nLevels.fyi*              ML Engineer title, total comp       $282,950  1,065  2026-10-31\n* as quoted by Motiontic, checked 2026-11-01\nHighest median / lowest: 1.83x. Same job family, different populations and measures."
+ }
+]

@@ -1,0 +1,15 @@
+# Packages used in Module 5 (recorded with Python 3.13.5).
+# You can start from Module 3's virtual environment and add the lines below.
+openai
+pydantic
+tiktoken
+torch
+transformers
+fastapi
+uvicorn
+pytest
+sentence-transformers==6.3.0
+rank-bm25==0.2.2
+qdrant-client==1.20.0
+psycopg[binary]==3.3.9
+pgvector==0.5.1

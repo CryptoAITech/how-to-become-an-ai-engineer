@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "source .venv/bin/activate",
+  "out": ""
+ },
+ {
+  "cmd": "pip install -q openai anthropic google-genai tiktoken pydantic",
+  "out": ""
+ },
+ {
+  "cmd": "pip list | grep -E \"^(openai|anthropic|google-genai|tiktoken|pydantic) \"",
+  "out": "anthropic          2.17.0\ngoogle-genai       3.7.0\nopenai             3.63.0\npydantic           2.14.4\ntiktoken           0.14.0"
+ }
+]

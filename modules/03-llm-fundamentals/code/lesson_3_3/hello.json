@@ -1,0 +1,5 @@
+{
+  "model": "qwen2.5-0.5b-instruct",
+  "max_tokens": 30,
+  "messages": [{"role": "user", "content": "Say hi in five words."}]
+}

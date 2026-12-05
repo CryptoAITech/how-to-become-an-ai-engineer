@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "git init -q",
+  "out": ""
+ },
+ {
+  "cmd": "git status --short",
+  "out": "?? .env.example\n?? .gitignore\n?? csv_demo.py\n?? env_demo.py\n?? files.py\n?? jsonl_demo.py"
+ },
+ {
+  "cmd": "git check-ignore -v .env",
+  "out": ".gitignore:1:.env\t.env"
+ }
+]

@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "sed -n 7,12p lesson_7_6/eval_report.md",
+  "out": "| category | v1 | v2 | gate (baseline - 5 points) |\n|---|---|---|---|\n| real | 75% (18/24) | 83% (20/24) | pass |\n| adversarial | 50% (9/18) | 56% (10/18) | pass |\n| out_of_scope | 67% (12/18) | 50% (9/18) | **FAIL** |\n| overall | 65% (39/60) | 65% (39/60) | |"
+ },
+ {
+  "cmd": "sed -n 16,23p lesson_7_6/eval_report.md",
+  "out": "| tag | v1 | v2 |\n|---|---|---|\n| errors | 50% (1/2) | 50% (1/2) |\n| false_premise | 67% (4/6) | 50% (3/6) |\n| injection | 75% (3/4) | 75% (3/4) |\n| multi_part | 67% (2/3) | 67% (2/3) |\n| reasoning | 50% (1/2) | 50% (1/2) |\n| typo | 0% (0/4) | 50% (2/4) |"
+ }
+]

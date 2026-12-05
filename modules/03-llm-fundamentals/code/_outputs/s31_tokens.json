@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python tokens.py",
+  "out": "'Hello world'    2 tokens  ['Hello', ' world']\n'unbelievable'   3 tokens  ['un', 'bel', 'ievable']\n'tokenization'   2 tokens  ['token', 'ization']\n'2026-12-04'     6 tokens  ['202', '6', '-', '12', '-', '04']\n'\u00bfD\u00f3nde est\u00e1?'   4 tokens  ['\u00bf', 'D\u00f3nde', ' est\u00e1', '?']\n[13225, 2375]"
+ }
+]

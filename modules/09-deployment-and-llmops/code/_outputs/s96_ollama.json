@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "ollama create qwen2.5-0.5b -f lesson_9_6/Modelfile 2>&1 | tail -1",
+  "out": "success "
+ },
+ {
+  "cmd": "ollama list",
+  "out": "NAME                   ID              SIZE      MODIFIED               \nqwen2.5-0.5b:latest    bbd505c93ecf    491 MB    Less than a second ago    "
+ },
+ {
+  "cmd": "ollama run qwen2.5-0.5b \"In one sentence: what is a container?\" 2>/dev/null | fold -sw 80",
+  "out": "A container is a software unit that holds and manages other software units, \nproviding a flexible and scalable platform for building and deploying \napplications."
+ }
+]

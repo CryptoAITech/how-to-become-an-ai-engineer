@@ -1,0 +1,8 @@
+# Module 11: the Python side. The app's own pinned lists live in northwind-chat/api/:
+#   requirements-app.txt (what the API container installs), requirements-extra.txt (psycopg, PyJWT),
+#   requirements-dev.txt (pytest, ruff, bandit). Install those three.
+-r northwind-chat/api/requirements-app.txt
+-r northwind-chat/api/requirements-extra.txt
+-r northwind-chat/api/requirements-dev.txt
+# lesson 11.3 secret scan
+detect-secrets==1.5.0

@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python run_eval.py v1",
+  "out": "version v1: 60 cases\n  real          18/24     75%\n  adversarial    9/18     50%\n  out_of_scope  12/18     67%\n  overall       39/60     65%"
+ },
+ {
+  "cmd": "python run_eval.py v2",
+  "out": "version v2: 60 cases\n  real          20/24     83%\n  adversarial   10/18     56%\n  out_of_scope   9/18     50%\n  overall       39/60     65%"
+ }
+]

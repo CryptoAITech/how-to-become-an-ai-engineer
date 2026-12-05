@@ -1,0 +1,482 @@
+[
+{
+"id": "t01",
+"queue": "billing",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 182,
+"ms": 259.1800219997822
+},
+{
+"id": "t02",
+"queue": "billing",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 171,
+"ms": 221.75900599904708
+},
+{
+"id": "t03",
+"queue": "billing",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 176,
+"ms": 222.5298710000061
+},
+{
+"id": "t04",
+"queue": "billing",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 172,
+"ms": 221.29351100011263
+},
+{
+"id": "t05",
+"queue": "billing",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 172,
+"ms": 222.68446199814207
+},
+{
+"id": "t06",
+"queue": "billing",
+"reply": "returns",
+"pred": "returns",
+"tokens": 180,
+"ms": 222.38953099804348
+},
+{
+"id": "t07",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 177,
+"ms": 243.06014800095
+},
+{
+"id": "t08",
+"queue": "billing",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 173,
+"ms": 220.4698100031237
+},
+{
+"id": "t09",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 170,
+"ms": 218.58238600179902
+},
+{
+"id": "t10",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 168,
+"ms": 217.5784829996701
+},
+{
+"id": "t11",
+"queue": "shipping",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 172,
+"ms": 226.8092529993737
+},
+{
+"id": "t12",
+"queue": "shipping",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 180,
+"ms": 252.6116830013052
+},
+{
+"id": "t13",
+"queue": "shipping",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 177,
+"ms": 219.8618609982077
+},
+{
+"id": "t14",
+"queue": "shipping",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 165,
+"ms": 211.56133499971475
+},
+{
+"id": "t15",
+"queue": "shipping",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 171,
+"ms": 216.9489629995951
+},
+{
+"id": "t16",
+"queue": "shipping",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 173,
+"ms": 231.8077859999903
+},
+{
+"id": "t17",
+"queue": "shipping",
+"reply": "The \"exception\" in the context of",
+"pred": null,
+"tokens": 169,
+"ms": 423.53655099941534
+},
+{
+"id": "t18",
+"queue": "shipping",
+"reply": "Returns: sending an item back, exchanges",
+"pred": "returns",
+"tokens": 170,
+"ms": 427.94933099867194
+},
+{
+"id": "t19",
+"queue": "shipping",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 174,
+"ms": 225.0543510017451
+},
+{
+"id": "t20",
+"queue": "shipping",
+"reply": "returns",
+"pred": "returns",
+"tokens": 189,
+"ms": 247.16753600296215
+},
+{
+"id": "t21",
+"queue": "returns",
+"reply": "returns",
+"pred": "returns",
+"tokens": 182,
+"ms": 292.0811229996616
+},
+{
+"id": "t22",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 176,
+"ms": 232.98648199852323
+},
+{
+"id": "t23",
+"queue": "returns",
+"reply": "returns",
+"pred": "returns",
+"tokens": 170,
+"ms": 220.1007980002032
+},
+{
+"id": "t24",
+"queue": "returns",
+"reply": "returns",
+"pred": "returns",
+"tokens": 173,
+"ms": 225.26769199976115
+},
+{
+"id": "t25",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 178,
+"ms": 222.46668200023123
+},
+{
+"id": "t26",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 176,
+"ms": 259.8210670003027
+},
+{
+"id": "t27",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 173,
+"ms": 217.6268910006911
+},
+{
+"id": "t28",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 174,
+"ms": 225.2408389977063
+},
+{
+"id": "t29",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 172,
+"ms": 220.144753002387
+},
+{
+"id": "t30",
+"queue": "returns",
+"reply": "return",
+"pred": null,
+"tokens": 176,
+"ms": 217.44943999874522
+},
+{
+"id": "t31",
+"queue": "account",
+"reply": "account: passwords",
+"pred": "account",
+"tokens": 178,
+"ms": 325.85219600150594
+},
+{
+"id": "t32",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 170,
+"ms": 210.5398800013063
+},
+{
+"id": "t33",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 170,
+"ms": 208.65284699902986
+},
+{
+"id": "t34",
+"queue": "account",
+"reply": "returns: sending an item back, exchanges",
+"pred": "returns",
+"tokens": 171,
+"ms": 406.7368760006502
+},
+{
+"id": "t35",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 167,
+"ms": 247.97294900054112
+},
+{
+"id": "t36",
+"queue": "account",
+"reply": "account: passwords, sign-in, two",
+"pred": "account",
+"tokens": 174,
+"ms": 415.77556699849083
+},
+{
+"id": "t37",
+"queue": "account",
+"reply": "account: passwords, sign-in, two",
+"pred": "account",
+"tokens": 174,
+"ms": 410.086797997792
+},
+{
+"id": "t38",
+"queue": "account",
+"reply": "To determine the current number of points you",
+"pred": null,
+"tokens": 176,
+"ms": 462.37191899854224
+},
+{
+"id": "t39",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 171,
+"ms": 237.37532300219755
+},
+{
+"id": "t40",
+"queue": "account",
+"reply": "orders_history",
+"pred": null,
+"tokens": 172,
+"ms": 250.38951600072323
+},
+{
+"id": "t41",
+"queue": "tech_support",
+"reply": "Returns: sending an item back, exchanges",
+"pred": "returns",
+"tokens": 176,
+"ms": 422.3028209999029
+},
+{
+"id": "t42",
+"queue": "tech_support",
+"reply": "Returns: exchanging earbuds",
+"pred": "returns",
+"tokens": 170,
+"ms": 388.8434060027066
+},
+{
+"id": "t43",
+"queue": "tech_support",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 177,
+"ms": 223.9500780015078
+},
+{
+"id": "t44",
+"queue": "tech_support",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 173,
+"ms": 222.07697100020596
+},
+{
+"id": "t45",
+"queue": "tech_support",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 171,
+"ms": 213.17828799874405
+},
+{
+"id": "t46",
+"queue": "tech_support",
+"reply": "Returns: exchanging the watch and updating the",
+"pred": "returns",
+"tokens": 171,
+"ms": 413.47491800115677
+},
+{
+"id": "t47",
+"queue": "tech_support",
+"reply": "account",
+"pred": "account",
+"tokens": 171,
+"ms": 211.70996399814612
+},
+{
+"id": "t48",
+"queue": "tech_support",
+"reply": "account",
+"pred": "account",
+"tokens": 171,
+"ms": 218.75419199932367
+},
+{
+"id": "t49",
+"queue": "tech_support",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 169,
+"ms": 217.3983020002197
+},
+{
+"id": "t50",
+"queue": "tech_support",
+"reply": "returns",
+"pred": "returns",
+"tokens": 167,
+"ms": 207.32392799982335
+},
+{
+"id": "t51",
+"queue": "warranty",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 178,
+"ms": 220.63294500185293
+},
+{
+"id": "t52",
+"queue": "warranty",
+"reply": "tech_support",
+"pred": "tech_support",
+"tokens": 175,
+"ms": 259.8957970003539
+},
+{
+"id": "t53",
+"queue": "warranty",
+"reply": "returns",
+"pred": "returns",
+"tokens": 177,
+"ms": 261.6203539982962
+},
+{
+"id": "t54",
+"queue": "warranty",
+"reply": "care_plus",
+"pred": null,
+"tokens": 172,
+"ms": 264.87598300082027
+},
+{
+"id": "t55",
+"queue": "warranty",
+"reply": "Returns: sends an item back, exchanges",
+"pred": "returns",
+"tokens": 178,
+"ms": 421.04674599977443
+},
+{
+"id": "t56",
+"queue": "warranty",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 177,
+"ms": 227.9577280023659
+},
+{
+"id": "t57",
+"queue": "warranty",
+"reply": "warranty",
+"pred": "warranty",
+"tokens": 170,
+"ms": 253.15287199919112
+},
+{
+"id": "t58",
+"queue": "warranty",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 170,
+"ms": 221.29072600000654
+},
+{
+"id": "t59",
+"queue": "warranty",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 173,
+"ms": 213.66807999947923
+},
+{
+"id": "t60",
+"queue": "warranty",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 177,
+"ms": 254.96658599877264
+}
+]

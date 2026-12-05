@@ -1,0 +1,15 @@
+# Module 7 code (tested with these versions). torch: the CPU build is enough.
+openai==3.63.0
+pydantic==2.14.4
+numpy==2.5.5
+rank-bm25==0.2.2
+sentence-transformers==6.3.0
+torch==2.15.0
+transformers==5.26.0
+opentelemetry-api==1.46.1
+opentelemetry-sdk==1.46.1
+opentelemetry-exporter-otlp-proto-http==1.46.1
+pytest==9.2.0
+# only for the local stand-in model server (local_llm/server.py):
+fastapi==0.165.1
+uvicorn==0.55.0

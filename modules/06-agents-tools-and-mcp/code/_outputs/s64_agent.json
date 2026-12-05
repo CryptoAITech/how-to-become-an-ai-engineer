@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python agent_mcp.py",
+  "out": "Q: Which orders are delayed right now?\n   calls: list_orders {\"status\": \"delayed\"}\n   got:   {'type': 'text', 'text': 'B-2291'}\n   A: The order B-2291 is currently delayed.\nQ: Do you ship to Canada?\n   calls: search_help {\"query\": \"shipping\"}\n   got:   {'type': 'text', 'text': '{\"source\": \"shipping / Costs and spe\n   A: Yes, we ship to Canada. Orders over $50 will be shipped free with standard\n      delivery, which typically takes 3 to 5 business days. Express delivery is\n      available for orders placed before 2 pm Central time, costing $14.99."
+ }
+]

@@ -1,0 +1,5 @@
+.env
+.venv/
+hf_home/
+__pycache__/
+_runs/

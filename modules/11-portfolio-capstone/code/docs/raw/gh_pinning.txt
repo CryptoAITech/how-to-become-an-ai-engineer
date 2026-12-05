@@ -1,0 +1,107 @@
+ Pinning items to your profile - GitHub Docs Skip to main content 
+ Skip to content 
+ GitHub Docs 
+ Search or ask Copilot / 
+ Menu 
+ Collapse sidebar
+ Expand sidebar
+ Home 
+ Account and profile 
+ How-tos 
+ Profile customization 
+ Pin items 
+ Account and profile 
+ Get started 
+ Account 
+ Profile 
+ Personal dashboard quickstart 
+ Concepts 
+ Personal profile 
+ Account management 
+ Username changes 
+ Email addresses 
+ Profile contributions 
+ Organization membership 
+ Organization profile 
+ How-tos 
+ Personal account management 
+ Manage multiple accounts 
+ Create an account 
+ Merge multiple accounts 
+ Change username 
+ Move work to organization 
+ Unlink your email 
+ Delete your account 
+ Account settings 
+ Security and analysis 
+ Managing your tab size 
+ Manage cookie preferences 
+ Manage accessibility settings 
+ Prepare for job change 
+ Set your hiring status 
+ Profile customization 
+ Your profile README 
+ Pin items 
+ Set profile to private 
+ Contribution settings 
+ Show an overview 
+ View contributions 
+ Private contributions and achievements 
+ Send enterprise contributions 
+ Troubleshoot missing contributions 
+ Viewing commit details 
+ Organization membership 
+ Access an organization 
+ View organization members 
+ Request OAuth app approval 
+ Show or hide membership 
+ Leave an organization 
+ Leave an enterprise 
+ Email preferences 
+ Add email address 
+ Primary email address 
+ Verify your email address 
+ Backup email address 
+ Set commit email address 
+ Block push with personal email 
+ Find your username or email 
+ Troubleshoot adding an email 
+ Troubleshoot email verification 
+ Tutorials 
+ Personalize your profile 
+ Enhance your resume 
+ Reference 
+ Profile reference 
+ Personal dashboard 
+ Profile contributions reference 
+ Email addresses 
+ Personal account 
+ Username reference 
+ In this article 
+ Pinning items to your profile
+ You can pin gists and repositories to your profile so other people can quickly see your best work.
+ Copy markdown 
+ In this article
+ Pinning items to your profile 
+ Further reading 
+ Pinning items to your profile 
+ In the top right corner of GitHub, click your profile picture, then click Your profile .
+ At the top of the "Popular repositories" or "Pinned" section, click Customize your pins .
+ Optionally, to change which items are included in the searchable list, next to "Show", select or deselect Repositories and Gists .
+ Optionally, to make it easier to find a specific item, in the "Filter repositories and gists" field, type the name of a user, organization, repository, or gist.
+ Optionally, reorder the items in the "Pinned" section. In the upper-right corner of a pin, click and drag the pin to a new location.
+ Select up to six repositories and gists, combined.
+ Click Save pins .
+ Further reading 
+ For reference information, see Profile reference .
+ Back to top 
+ Help and support
+ Was this Doc helpful?
+ Yes No 
+ Help us make GitHub Docs great!
+ All Docs are open source. See something that's wrong or unclear? Submit a pull request.
+ Make a contribution 
+ Still need help?
+ Ask the GitHub community Contact support Expert services Blog 
+ GitHub Inc. © 2026 Terms Privacy Status Pricing 
+ 

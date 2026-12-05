@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python one_call.py",
+  "out": "1. model asks for: get_order {\"order_id\": \"A-1077\"}\n2. we run it:      {\"id\": \"A-1077\", \"item\": \"Pulse earbuds\", \"total\": 89.0, \"status\":\n                   \"delivered\", \"eta\": \"2026-12-02\"}\n3. model answers:  Yes, A-1077 has been delivered. It costs $89.00 and it will be\n                   available on December 2nd, 2026."
+ }
+]

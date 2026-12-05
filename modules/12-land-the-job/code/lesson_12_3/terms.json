@@ -1,0 +1,20 @@
+{"source": "Incumbently, AI engineer jobs research, skills in 2,629 postings (Oct 1 - Nov 22, 2026), read 2026-12-05",
+ "url": "https://www.incumbently.com/research/ai-engineer-jobs",
+ "terms": [
+  {"term": "LLMs / GenAI", "share": 79, "aliases": ["llm", "llms", "large language model", "generative ai", "genai"]},
+  {"term": "Python", "share": 76, "aliases": ["python"]},
+  {"term": "Agents", "share": 72, "aliases": ["agent", "agents", "agentic"]},
+  {"term": "RAG", "share": 51, "aliases": ["rag", "retrieval-augmented", "retrieval augmented"]},
+  {"term": "Azure", "share": 39, "aliases": ["azure"]},
+  {"term": "AWS", "share": 38, "aliases": ["aws", "amazon bedrock"]},
+  {"term": "LangChain / LangGraph", "share": 29, "aliases": ["langchain", "langgraph"]},
+  {"term": "Vector DBs", "share": 29, "aliases": ["vector database", "vector databases", "pgvector", "qdrant", "pinecone"]},
+  {"term": "Prompt engineering", "share": 28, "aliases": ["prompt engineering", "prompting", "prompts"]},
+  {"term": "GCP", "share": 28, "aliases": ["gcp", "google cloud"]},
+  {"term": "Docker / Kubernetes", "share": 27, "aliases": ["docker", "kubernetes", "k8s"]},
+  {"term": "SQL", "share": 26, "aliases": ["sql", "postgres", "postgresql"]},
+  {"term": "MCP", "share": 24, "aliases": ["mcp", "model context protocol"]},
+  {"term": "TypeScript / JS", "share": 23, "aliases": ["typescript", "javascript", "react"]},
+  {"term": "MLOps", "share": 21, "aliases": ["mlops", "llmops", "ci/cd"]},
+  {"term": "Evals", "share": 21, "aliases": ["eval", "evals", "evaluation", "evaluations"]}
+ ]}

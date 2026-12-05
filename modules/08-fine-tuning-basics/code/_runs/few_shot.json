@@ -1,0 +1,482 @@
+[
+{
+"id": "t01",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 452,
+"ms": 554.9148310019518
+},
+{
+"id": "t02",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 441,
+"ms": 520.5803710014152
+},
+{
+"id": "t03",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 446,
+"ms": 466.1826910014497
+},
+{
+"id": "t04",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 442,
+"ms": 435.65100300111226
+},
+{
+"id": "t05",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 442,
+"ms": 472.7937050010951
+},
+{
+"id": "t06",
+"queue": "billing",
+"reply": "returns",
+"pred": "returns",
+"tokens": 450,
+"ms": 453.077548998408
+},
+{
+"id": "t07",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 447,
+"ms": 467.45712499978254
+},
+{
+"id": "t08",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 443,
+"ms": 438.46096500055864
+},
+{
+"id": "t09",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 440,
+"ms": 447.0271669997601
+},
+{
+"id": "t10",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 438,
+"ms": 461.854402001336
+},
+{
+"id": "t11",
+"queue": "shipping",
+"reply": "returns",
+"pred": "returns",
+"tokens": 442,
+"ms": 443.0330870018224
+},
+{
+"id": "t12",
+"queue": "shipping",
+"reply": "shipping",
+"pred": "shipping",
+"tokens": 450,
+"ms": 460.12354099730146
+},
+{
+"id": "t13",
+"queue": "shipping",
+"reply": "returns",
+"pred": "returns",
+"tokens": 447,
+"ms": 491.3618659993517
+},
+{
+"id": "t14",
+"queue": "shipping",
+"reply": "shipping",
+"pred": "shipping",
+"tokens": 435,
+"ms": 454.3436669991934
+},
+{
+"id": "t15",
+"queue": "shipping",
+"reply": "shipping",
+"pred": "shipping",
+"tokens": 441,
+"ms": 464.5134109996434
+},
+{
+"id": "t16",
+"queue": "shipping",
+"reply": "return_labels",
+"pred": null,
+"tokens": 443,
+"ms": 473.18004200133146
+},
+{
+"id": "t17",
+"queue": "shipping",
+"reply": "tracking",
+"pred": null,
+"tokens": 439,
+"ms": 460.676885999419
+},
+{
+"id": "t18",
+"queue": "shipping",
+"reply": "shipping",
+"pred": "shipping",
+"tokens": 440,
+"ms": 461.65824699710356
+},
+{
+"id": "t19",
+"queue": "shipping",
+"reply": "shipping",
+"pred": "shipping",
+"tokens": 444,
+"ms": 431.84351099989726
+},
+{
+"id": "t20",
+"queue": "shipping",
+"reply": "shipping",
+"pred": "shipping",
+"tokens": 459,
+"ms": 507.0913039999141
+},
+{
+"id": "t21",
+"queue": "returns",
+"reply": "returns",
+"pred": "returns",
+"tokens": 452,
+"ms": 474.95930299919564
+},
+{
+"id": "t22",
+"queue": "returns",
+"reply": "returns",
+"pred": "returns",
+"tokens": 446,
+"ms": 496.8914130004123
+},
+{
+"id": "t23",
+"queue": "returns",
+"reply": "returns",
+"pred": "returns",
+"tokens": 440,
+"ms": 479.71956100082025
+},
+{
+"id": "t24",
+"queue": "returns",
+"reply": "returns",
+"pred": "returns",
+"tokens": 443,
+"ms": 505.10368600225775
+},
+{
+"id": "t25",
+"queue": "returns",
+"reply": "returns",
+"pred": "returns",
+"tokens": 448,
+"ms": 511.83021500037285
+},
+{
+"id": "t26",
+"queue": "returns",
+"reply": "returns",
+"pred": "returns",
+"tokens": 446,
+"ms": 565.8445560002292
+},
+{
+"id": "t27",
+"queue": "returns",
+"reply": "return labels",
+"pred": null,
+"tokens": 443,
+"ms": 511.03271000101813
+},
+{
+"id": "t28",
+"queue": "returns",
+"reply": "returns",
+"pred": "returns",
+"tokens": 444,
+"ms": 546.8532920021971
+},
+{
+"id": "t29",
+"queue": "returns",
+"reply": "billing",
+"pred": "billing",
+"tokens": 442,
+"ms": 497.7553119970253
+},
+{
+"id": "t30",
+"queue": "returns",
+"reply": "returns",
+"pred": "returns",
+"tokens": 446,
+"ms": 512.3466280019784
+},
+{
+"id": "t31",
+"queue": "account",
+"reply": "password",
+"pred": null,
+"tokens": 448,
+"ms": 505.35107500036247
+},
+{
+"id": "t32",
+"queue": "account",
+"reply": "tech_support",
+"pred": "tech_support",
+"tokens": 440,
+"ms": 511.5278279990889
+},
+{
+"id": "t33",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 440,
+"ms": 492.2070239990717
+},
+{
+"id": "t34",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 441,
+"ms": 473.15285299919196
+},
+{
+"id": "t35",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 437,
+"ms": 467.70804799962207
+},
+{
+"id": "t36",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 444,
+"ms": 477.5978309990023
+},
+{
+"id": "t37",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 444,
+"ms": 465.05798200087156
+},
+{
+"id": "t38",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 446,
+"ms": 465.003766999871
+},
+{
+"id": "t39",
+"queue": "account",
+"reply": "billing",
+"pred": "billing",
+"tokens": 441,
+"ms": 461.8821020012547
+},
+{
+"id": "t40",
+"queue": "account",
+"reply": "billing",
+"pred": "billing",
+"tokens": 442,
+"ms": 469.8770550021436
+},
+{
+"id": "t41",
+"queue": "tech_support",
+"reply": "tech_support",
+"pred": "tech_support",
+"tokens": 446,
+"ms": 508.90188999983366
+},
+{
+"id": "t42",
+"queue": "tech_support",
+"reply": "tech_support",
+"pred": "tech_support",
+"tokens": 440,
+"ms": 502.98940599896014
+},
+{
+"id": "t43",
+"queue": "tech_support",
+"reply": "technical support",
+"pred": "tech_support",
+"tokens": 447,
+"ms": 507.99290299983113
+},
+{
+"id": "t44",
+"queue": "tech_support",
+"reply": "billing",
+"pred": "billing",
+"tokens": 443,
+"ms": 468.6872249985754
+},
+{
+"id": "t45",
+"queue": "tech_support",
+"reply": "technical",
+"pred": null,
+"tokens": 441,
+"ms": 468.13026599920704
+},
+{
+"id": "t46",
+"queue": "tech_support",
+"reply": "tech_support",
+"pred": "tech_support",
+"tokens": 441,
+"ms": 501.5894619973551
+},
+{
+"id": "t47",
+"queue": "tech_support",
+"reply": "technical",
+"pred": null,
+"tokens": 441,
+"ms": 478.57516200019745
+},
+{
+"id": "t48",
+"queue": "tech_support",
+"reply": "billing",
+"pred": "billing",
+"tokens": 441,
+"ms": 468.2110270005069
+},
+{
+"id": "t49",
+"queue": "tech_support",
+"reply": "billing",
+"pred": "billing",
+"tokens": 439,
+"ms": 464.55224100282067
+},
+{
+"id": "t50",
+"queue": "tech_support",
+"reply": "tech_support",
+"pred": "tech_support",
+"tokens": 437,
+"ms": 491.6740929984371
+},
+{
+"id": "t51",
+"queue": "warranty",
+"reply": "warranty",
+"pred": "warranty",
+"tokens": 448,
+"ms": 548.480503999599
+},
+{
+"id": "t52",
+"queue": "warranty",
+"reply": "tech_support",
+"pred": "tech_support",
+"tokens": 445,
+"ms": 500.51737600006163
+},
+{
+"id": "t53",
+"queue": "warranty",
+"reply": "tech_support",
+"pred": "tech_support",
+"tokens": 447,
+"ms": 502.03043799774605
+},
+{
+"id": "t54",
+"queue": "warranty",
+"reply": "care_plus",
+"pred": null,
+"tokens": 442,
+"ms": 502.211097998952
+},
+{
+"id": "t55",
+"queue": "warranty",
+"reply": "returns",
+"pred": "returns",
+"tokens": 448,
+"ms": 468.86631599772954
+},
+{
+"id": "t56",
+"queue": "warranty",
+"reply": "tech_support",
+"pred": "tech_support",
+"tokens": 447,
+"ms": 505.6182699991041
+},
+{
+"id": "t57",
+"queue": "warranty",
+"reply": "warranty",
+"pred": "warranty",
+"tokens": 440,
+"ms": 504.154145000939
+},
+{
+"id": "t58",
+"queue": "warranty",
+"reply": "tech_support",
+"pred": "tech_support",
+"tokens": 440,
+"ms": 514.6176249982091
+},
+{
+"id": "t59",
+"queue": "warranty",
+"reply": "careplus",
+"pred": null,
+"tokens": 443,
+"ms": 530.881186001352
+},
+{
+"id": "t60",
+"queue": "warranty",
+"reply": "tech_support",
+"pred": "tech_support",
+"tokens": 447,
+"ms": 556.3081270011025
+}
+]

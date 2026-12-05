@@ -1,0 +1,11 @@
+{"_note": "Measured results from earlier modules of this course (recorded outputs in each module's code/_outputs).",
+ "m7_rag_v1": {"score": 39, "of": 60, "module": 7},
+ "m7_judge": {"code_checks_agreement": 94, "kappa": 0.87, "hand_labels": 120, "module": 7},
+ "m7_gate": {"tolerance_points": 5, "module": 7},
+ "m8_closed_book": {"base": 9, "fine_tuned": 23, "rag": 39, "of": 60, "train_pairs": 100, "module": 8,
+                    "fine_tune_errors": ["said PayPal is not accepted", "invented a phone number", "invented a student discount"]},
+ "m8_classify": {"retrieved_examples": 42, "lora": 53, "of": 60, "train_tickets": 240, "module": 8},
+ "m9_routing": {"small": [39, 0.021], "large": [50, 0.435], "cascade": [41, 0.054], "of": 60, "module": 9},
+ "m11_app": {"score": 39, "of": 60, "refused_before_model": 21, "ttft_p50_ms": 287, "ttft_p95_ms": 358,
+             "usd_per_1k": 0.021, "module": 11}
+}

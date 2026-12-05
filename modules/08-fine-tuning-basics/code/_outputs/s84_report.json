@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_8_4/report.py",
+  "out": "wrote project6_report.md\n\n# Project 6 report: fine-tuning vs prompting vs RAG\n## Task A: route a ticket to one of six queues\nFine-tune across three seeds: 53 to 56 of 60 (seed 0: 53).\n## Task B: answer help-center questions (the Module 7 eval set)\n## Conclusions\n- Narrow task with labelled data: the fine-tune wins, but a no-LLM nearest-neighbour vote is close.\n- Facts: RAG wins. The fact fine-tune copied the style and made things up. Edit a doc instead.\n- Order: better prompt, then retrieval or a simple baseline, then fine-tune if the eval says so."
+ }
+]

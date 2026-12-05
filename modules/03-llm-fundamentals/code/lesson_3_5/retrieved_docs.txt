@@ -1,0 +1,19 @@
+Article: Reset your password
+URL: https://help.acme.example/reset-your-password
+Open the sign-in page and choose Forgot password. Enter the email on your account and we send a reset link that works for 30 minutes. Check your spam folder if it does not arrive within five minutes. Pick a new password with at least 12 characters. After a reset, every other device is signed out for your safety, so you will need to sign in again on your phone and desktop apps.
+
+Article: Recover an account without email access
+URL: https://help.acme.example/recover-an-account-without-email-access
+If you no longer have access to the email on your account, use account recovery. Go to the sign-in page, choose Forgot password, then I can't access this email. Answer the recovery questions and add a new email address. We review recovery requests by hand to protect your files, which usually takes one to three business days. You will get an update at the new address. Recovery is faster if you sign in from a device you have used before.
+
+Article: Turn on two-step verification
+URL: https://help.acme.example/turn-on-two-step-verification
+Two-step verification adds a code from your phone to every new sign-in. Open Settings, then Security, then Two-step verification, and follow the steps to link an authenticator app. Save your backup codes somewhere safe; each code works once. If you lose your phone and your backup codes, you will need full account recovery, which takes longer.
+
+Article: Change the email on your account
+URL: https://help.acme.example/change-the-email-on-your-account
+Open Settings, then Account, then Email. Enter the new address and your current password. We send a confirmation link to the new address and a notice to the old one. The change finishes when you click the link. Your sign-in email and your billing email can be different; billing email lives under Settings, Billing.
+
+Article: Storage limits and plans
+URL: https://help.acme.example/storage-limits-and-plans
+The free plan includes 15 GB. Pro includes 2 TB and Team includes 5 TB per member. Files in the trash count toward your storage until they are deleted for good after 30 days. If you go over your limit, syncing pauses, but nothing is deleted. Upgrading takes effect right away, and we refund the unused part of your old plan as credit.

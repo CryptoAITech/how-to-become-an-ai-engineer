@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python model_facts.py",
+  "out": "parameters:      494,032,768\nweights file:    0.99 GB\nvocabulary:      151,936 tokens\ncontext window:  32,768 tokens"
+ }
+]

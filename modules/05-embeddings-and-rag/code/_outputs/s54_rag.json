@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python rag.py",
+  "out": "Q: How long is a password reset link valid?\n   sources: account/Password reset, account/Locked accounts, account/Deleting your account\n   A: The password reset link is valid for 30 minutes.  (196 tokens in)\nQ: How much does CarePlus cost for a laptop?\n   sources: warranty/CarePlus protection, warranty/Batteries, stores/Trade-in\n   A: CarePlus costs $149 for a laptop.  (216 tokens in)\nQ: Do you deliver to Toronto?\n   sources: shipping/Where we ship, shipping/Costs and speed, stores/Store pickup\n   A: No, we do not deliver to Toronto.  (214 tokens in)"
+ }
+]

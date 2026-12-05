@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8">
+<base href="../../northwind-chat/">
+<link rel="stylesheet" href="../../tools-node/node_modules/github-markdown-css/github-markdown-dark.css">
+<style>body{background:#0d1117;margin:0}.markdown-body{box-sizing:border-box;max-width:1000px;margin:0 auto;padding:40px 44px}
+.mermaid{background:#0d1117!important;text-align:center}</style>
+<script src="../../tools-node/node_modules/mermaid/dist/mermaid.min.js"></script></head>
+<body><article class="markdown-body"><h1>Northwind Chat</h1>
+<p>A help-center chat app with sign-in. Answers stream in as they are written, show their sources, and every request is metered for usage and cost.</p>
+<p><img src="docs/final.png" alt="Demo: sign in, ask two questions, one out-of-scope refusal"></p>
+<p><strong>Stack:</strong> React (Vite) · FastAPI · Keycloak (OIDC) · Postgres · Server-Sent Events · Docker · GitHub Actions</p>
+<p><strong>Runs:</strong> locally with <code>docker compose up</code>. Cloud Run deploy script in <code>deploy/</code> (Project 5 of the course; not deployed in the recording).</p>
+<h2>What it does</h2>
+<ul>
+<li><strong>Sign-in</strong> with any OIDC provider (Keycloak in dev). The browser uses Authorization Code + PKCE; the API checks each token&#39;s signature, issuer, audience and expiry.</li>
+<li><strong>Streaming answers</strong> over Server-Sent Events: sources first, then the text as it&#39;s written, then the usage.</li>
+<li><strong>Usage limits</strong> per user and per day (requests and tokens), checked and claimed in one Postgres transaction. Over the limit: <code>429</code> with <code>Retry-After</code>.</li>
+<li><strong>Cost per request</strong>, logged and shown: tokens times the model&#39;s price. Out-of-scope questions are refused before any model call, for $0.</li>
+</ul>
+<h2>Architecture</h2>
+<pre class="mermaid">flowchart LR
+  B[&quot;Browser (React)&quot;] --&gt;|&quot;1 sign in (PKCE)&quot;| K[&quot;Keycloak (OIDC)&quot;]
+  B --&gt;|&quot;2 POST /chat + access token&quot;| A[&quot;FastAPI&quot;]
+  A --&gt;|&quot;check token (JWKS)&quot;| K
+  A --&gt;|&quot;claim a request, log cost&quot;| P[(&quot;Postgres&quot;)]
+  A --&gt;|&quot;hybrid search + rerank&quot;| S[&quot;Help-center index&quot;]
+  A --&gt;|&quot;stream&quot;| M[&quot;LLM (OpenAI-compatible)&quot;]
+  A --&gt;|&quot;3 SSE: sources, tokens, done&quot;| B
+</pre>
+<h2>Results (60-case eval set, through the whole app)</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Passed</td>
+<td><strong>39 / 60</strong> (real 16/24, adversarial 11/18, out-of-scope 12/18)</td>
+</tr>
+<tr>
+<td>First token, p50 / p95</td>
+<td>287 ms / 358 ms</td>
+</tr>
+<tr>
+<td>Full answer, p50 / p95</td>
+<td>700 ms / 2,256 ms</td>
+</tr>
+<tr>
+<td>Cost per request</td>
+<td>$0.000021 (about $0.021 per 1,000)</td>
+</tr>
+<tr>
+<td>Refused before any model call</td>
+<td>21 / 60</td>
+</tr>
+</tbody></table>
+<p>CPU box, 0.5B local model priced as gpt-6-luna ($0.10 in / $0.50 out per 1M tokens). Re-run: <code>python evals/run_eval.py</code>.</p>
+<h2>What I&#39;d do next</h2>
+<ol>
+<li><strong>Refusals:</strong> 6 out-of-scope questions got an answer. Tune the relevance gate on those cases and keep them in CI.</li>
+<li><strong>Quality:</strong> try the larger model; in the course&#39;s routing test it passed 50/60 at about 20x the cost.</li>
+<li><strong>Scale:</strong> a connection pool and an async Postgres driver, then a load test.</li>
+<li><strong>Ship:</strong> deploy with a hosted auth provider, a budget alert and max-instances (<code>deploy/DEPLOY.md</code>).</li>
+</ol>
+<h2>Run it</h2>
+<pre><code class="language-bash">cp .env.example .env               # fill in local passwords; never commit .env
+docker compose --env-file .env up  # web on :5173, API on :8000, Keycloak on :8080
+cd api &amp;&amp; pytest -q                # set TEST_DATABASE_URL to a throwaway Postgres
+cd ../web &amp;&amp; npm ci &amp;&amp; npm test
+</code></pre>
+</article>
+<script>mermaid.initialize({startOnLoad:false,theme:"dark",fontFamily:"Inter, sans-serif"});
+window.done=mermaid.run().then(()=>true).catch(e=>String(e));</script></body></html>

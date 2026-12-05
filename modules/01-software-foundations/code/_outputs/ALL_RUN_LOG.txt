@@ -1,0 +1,198 @@
+$ python basics.py
+Ada: 1200 tokens costs $0.60
+python 3 Ada
+<class 'int'> <class 'float'> <class 'dict'>
+------------------------------------------------------------
+$ python functions.py
+7 | Python is the glue...
+6 | Keep keys out of...
+total words: 13
+------------------------------------------------------------
+$ python classes.py
+calls: 2
+Message(role='user', content='Hi!', tags=[])
+user []
+------------------------------------------------------------
+$ python models.py
+prompt='Explain RAG' temperature=0.2 max_tokens=256
+{"prompt":"Explain RAG","temperature":0.2,"max_tokens":256}
+2 validation errors
+- prompt : String should have at least 1 character
+- temperature : Input should be less than or equal to 2
+------------------------------------------------------------
+$ python files.py
+note: first note
+note: second note
+RAG basics ['ai', 'search'] False
+$ cat data/record.json
+{
+  "id": 1,
+  "title": "RAG basics",
+  "tags": [
+    "ai",
+    "search"
+  ],
+  "done": false
+}
+------------------------------------------------------------
+$ python env_demo.py
+MY_API_KEY is missing. Add it to your .env file.
+$ cp .env.example .env
+
+$ echo "MY_API_KEY=demo-not-a-real-key-123" > .env
+
+$ python env_demo.py
+key loaded: demo... (23 characters)
+$ cat .gitignore
+.env
+.venv/
+__pycache__/
+data/
+------------------------------------------------------------
+$ python get_repo.py
+200 application/json; charset=utf-8
+fastapi/fastapi | Python | 105238 stars
+------------------------------------------------------------
+$ python search.py
+final URL: https://api.github.com/search/repositories?q=rag+language%3Apython&sort=stars&per_page=3
+ 162391  langgenius/dify
+ 156769  Graphify-Labs/graphify
+ 150370  langchain-ai/langchain
+------------------------------------------------------------
+$ python post_json.py
+200
+server got json: {'max_tokens': 50, 'prompt': 'Explain RAG'}
+server got auth: Bearer demo-token
+------------------------------------------------------------
+$ python errors.py
+status: 404
+error: 404 Not Found
+attempt 1 failed: ConnectTimeout
+attempt 2 failed: ConnectTimeout
+attempt 3 failed: ConnectTimeout
+gave up after 3 tries
+------------------------------------------------------------
+$ find . -type f | sort
+./.env
+./.env.example
+./.gitignore
+./README.md
+./pyproject.toml
+./requirements.txt
+./src/ai_notes/__init__.py
+./src/ai_notes/cli.py
+./tests/test_cli.py
+------------------------------------------------------------
+$ git init -b main
+Initialized empty Git repository in lesson_1_4/ai-notes/.git/
+$ git status --short
+?? .env.example
+?? .gitignore
+?? README.md
+?? pyproject.toml
+?? requirements.txt
+?? src/
+?? tests/
+$ git add .
+
+$ git check-ignore -v .env
+.gitignore:1:.env	.env
+$ git commit -m "Project skeleton"
+[main (root-commit) 6c59983] Project skeleton
+ 8 files changed, 18 insertions(+)
+ create mode 100644 .env.example
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 pyproject.toml
+ create mode 100644 requirements.txt
+ create mode 100644 src/ai_notes/__init__.py
+ create mode 100644 src/ai_notes/cli.py
+ create mode 100644 tests/test_cli.py
+$ git log --oneline
+6c59983 Project skeleton
+------------------------------------------------------------
+$ git switch -c add-word-count
+Switched to a new branch 'add-word-count'
+$ git status --short
+ M src/ai_notes/cli.py
+ M tests/test_cli.py
+$ python -m pytest -q
+.                                                                                [100%]
+1 passed in 0.00s
+$ git commit -am "Add word count"
+[add-word-count 2683f33] Add word count
+ 2 files changed, 13 insertions(+), 3 deletions(-)
+$ git switch main
+Switched to branch 'main'
+$ git merge add-word-count
+Updating 6c59983..2683f33
+Fast-forward
+ src/ai_notes/cli.py | 9 ++++++++-
+ tests/test_cli.py   | 7 +++++--
+ 2 files changed, 13 insertions(+), 3 deletions(-)
+$ git log --oneline
+2683f33 Add word count
+6c59983 Project skeleton
+------------------------------------------------------------
+$ git remote add origin ../remote/ai-notes.git
+
+$ git push -u origin main
+To ../remote/ai-notes.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+$ git status -sb
+## main...origin/main
+------------------------------------------------------------
+$ uvicorn app.main:app --port 8000   # (running in another terminal)
+INFO:     Started server process [797582]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+$ curl -s localhost:8000/health
+{"status":"ok"}
+$ curl -s -X POST localhost:8000/notes -H "Content-Type: application/json" -d '{"text": "ship small APIs"}'
+{"id":1,"text":"ship small APIs","words":3}
+$ curl -s localhost:8000/notes/1
+{"id":1,"text":"ship small APIs","words":3}
+$ curl -s localhost:8000/notes/42
+{"detail":"note not found"}
+$ curl -s -o /dev/null -w "%{http_code}\n" -X POST localhost:8000/notes -H "Content-Type: application/json" -d '{"text": ""}'
+422
+------------------------------------------------------------
+$ python -m pytest -q
+...                                                                              [100%]
+3 passed in 0.21s
+------------------------------------------------------------
+$ python sql.py 01_tables.sql
+ok: DROP TABLE chats
+ok: DROP TABLE users
+ok: CREATE TABLE users
+ok: CREATE TABLE chats
+ok: INSERT - 4 row(s)
+ok: INSERT - 6 row(s)
+$ python sql.py 02_select.sql
+name   country
+Bruno  BR     
+Dara   BR     
+$ python sql.py 03_join.sql
+name   topic   tokens
+Chen   rag     2210  
+Ada    agents  1430  
+Ada    rag     820   
+Bruno  rag     640   
+$ python sql.py 04_group.sql
+name   chats  total_tokens
+Ada    2      2250        
+Chen   1      2210        
+Bruno  2      950         
+Dara   1      90          
+------------------------------------------------------------
+$ python sql.py 05_change.sql
+ok: UPDATE - 1 row(s)
+ok: DELETE - 1 row(s)
+chats_left
+5         
+$ python safe_query.py
+unsafe: [('Ada',), ('Bruno',), ('Chen',), ('Dara',)]
+safe:   []
+------------------------------------------------------------

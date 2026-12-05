@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python compare.py",
+  "out": "vague     0/8 correct\n   wanted billing  got 'the customer message indicates that they wer'\n   wanted bug      got 'software error'\nclear     4/8 correct\n   wanted account  got 'billing'\n   wanted billing  got 'refund'\nfew-shot  6/8 correct\n   wanted billing  got 'refund'\n   wanted account  got 'category: bug'"
+ }
+]

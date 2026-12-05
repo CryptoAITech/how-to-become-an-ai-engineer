@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "curl -sI https://api.github.com/repos/fastapi/fastapi | grep -iE \"^(HTTP|content-type|x-ratelimit-limit|x-ratelimit-remaining)\"",
+  "out": "HTTP/2 200 \ncontent-type: application/json; charset=utf-8\nx-ratelimit-limit: 60\nx-ratelimit-remaining: 58"
+ }
+]

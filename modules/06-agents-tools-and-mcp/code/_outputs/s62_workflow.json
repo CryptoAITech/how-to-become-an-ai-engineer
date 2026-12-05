@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python workflow.py",
+  "out": "A: You can cancel your order for a full refund before it ships, or keep it and get a\n   $20 store credit. If your order has already been shipped, you can refuse it at the\n   door for a full refund.\n   (1 model call, 212 tokens)"
+ }
+]

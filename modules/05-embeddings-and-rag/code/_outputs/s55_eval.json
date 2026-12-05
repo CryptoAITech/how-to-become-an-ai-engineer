@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python evaluate.py",
+  "out": "keyword (BM25)   hit@1 14/18   hit@3 16/18     0.1 ms per query\nvector           hit@1 16/18   hit@3 18/18     3.9 ms per query\nhybrid           hit@1 16/18   hit@3 17/18     3.9 ms per query\nhybrid + rerank  hit@1 17/18   hit@3 18/18    34.5 ms per query"
+ }
+]

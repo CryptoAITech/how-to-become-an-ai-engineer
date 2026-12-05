@@ -1,0 +1,8 @@
+To: maya@example.com
+Subject: Order A-1042 Shipped
+
+Dear Maya,
+I hope this message finds you well.
+The order number A-1042 has been successfully shipped from your account.
+Please keep me informed if there are any issues or questions regarding this shipment.
+Best regards, [Your Name]

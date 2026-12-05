@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python chat_history.py",
+  "out": "> My name is Sam and I'm learning AI engineering.\nGreat to meet you, Sam! Learning about AI engineering can be exciting and rewarding.   [30 tokens in]\n> What's my name?\nYour name is Sam.   [62 tokens in]"
+ }
+]

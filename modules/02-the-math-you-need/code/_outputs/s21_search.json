@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python search.py",
+  "out": "0.949  How to reset your password\n0.600  Change the email on your account\n0.033  Refund policy for orders\n0.000  Shipping times and tracking"
+ }
+]

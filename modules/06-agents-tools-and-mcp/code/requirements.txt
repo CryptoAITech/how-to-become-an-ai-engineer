@@ -1,0 +1,14 @@
+# Packages used in Module 6 (recorded with Python 3.13.5).
+# You can start from Module 3's virtual environment and add the lines below.
+openai
+pydantic
+tiktoken
+torch
+transformers
+fastapi
+uvicorn
+pytest
+sentence-transformers==6.3.0
+langgraph==1.2.25
+openai-agents==0.26.2
+mcp==2.3.0

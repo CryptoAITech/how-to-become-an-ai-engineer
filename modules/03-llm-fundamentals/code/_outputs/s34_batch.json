@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python batch.py",
+  "out": "bug      high   <- The app crashes every time I open settings on Android.\naccount  high   <- How do I change the email on my account?\nbilling  high   <- I love your product, keep it up!"
+ }
+]

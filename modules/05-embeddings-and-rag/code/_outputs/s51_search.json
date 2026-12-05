@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python search.py",
+  "out": "'my package never showed up'\n   -> 'If tracking shows delivered but you cannot find the parcel, wait 48 hours.'  score 0.46, shared words: none\n'I dropped my laptop in the pool'\n   -> 'CarePlus adds accidental damage, including drops and spills.'  score 0.26, shared words: none\n'weekend opening times'\n   -> 'Stores are open 11 am to 6 pm on Sunday.'  score 0.66, shared words: none"
+ }
+]

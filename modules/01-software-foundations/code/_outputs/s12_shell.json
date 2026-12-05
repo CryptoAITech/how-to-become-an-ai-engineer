@@ -1,0 +1,18 @@
+[
+ {
+  "cmd": "export APP_MODE=dev",
+  "out": ""
+ },
+ {
+  "cmd": "echo $APP_MODE",
+  "out": "dev"
+ },
+ {
+  "cmd": "python -c \"import os; print(os.environ.get('APP_MODE'))\"",
+  "out": "dev"
+ },
+ {
+  "cmd": "python -c \"import os; print(os.environ.get('NOT_SET', 'fallback'))\"",
+  "out": "fallback"
+ }
+]

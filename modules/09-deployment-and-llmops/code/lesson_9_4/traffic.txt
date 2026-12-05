@@ -1,0 +1,40 @@
+reset|How long is a password reset link valid?
+reset|how long is a password reset link valid
+reset|How long is the password reset link good for?
+reset|how long pasword rest link valid??
+e402|My card was declined with error E-402. What should I do?
+e402|my card was declined with error e-402, what should i do
+e409|What does E-409 mean?
+e402|What does E-402 mean?
+care_laptop|How much does CarePlus cost for a laptop?
+care_laptop|how much does careplus cost for a laptop?
+care_laptop|What's the price of CarePlus for laptops?
+care_earbuds|How much does CarePlus cost for earbuds?
+ret_tablet|Can I send back a tablet after three weeks?
+ret_tablet|Can I return a tablet after 3 weeks?
+ret_laptop|What is the return window for laptops?
+ret_other|What is the return window for headphones?
+paypal|Do you take PayPal?
+paypal|do you take paypal
+paypal|Can I pay with PayPal?
+crypto|Can I pay with Bitcoin?
+express_cost|How much does express delivery cost?
+express_cost|How much is express shipping?
+express_gold|Is express shipping free for Gold members?
+express_cost|how much does express delivery cost
+sunday|What time do stores close on Sunday?
+saturday|What time do stores close on Saturday?
+sunday|what time do stores close on sunday?
+pair|How do I pair my earbuds?
+pair|How do I pair my earbuds?
+pair|how can i pair my earbuds
+refund|How long until my refund shows up?
+refund|When will I get my refund?
+lock|What happens after five wrong passwords?
+lock|what happens after 5 wrong passwords
+toronto|Do you deliver to Toronto?
+toronto|Do you ship to Toronto?
+mexico|Do you deliver to Mexico City?
+battery|How much is a laptop battery replacement outside warranty?
+battery|how much is a laptop battery replacement outside warranty?
+warranty|How long is the standard warranty?

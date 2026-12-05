@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "claude --help | tr -s \" \\n\" \" \" | grep -o \"permission-mode <mode>[^)]*)\" | fold -sw 80",
+  "out": "permission-mode <mode> Permission mode to use for the session (choices: \n\"acceptEdits\", \"auto\", \"bypassPermissions\", \"manual\", \"dontAsk\", \"plan\")"
+ }
+]

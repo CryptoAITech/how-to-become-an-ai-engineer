@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "PYTHONPATH=src python -m ai_notes.cli ship small things fast",
+  "out": "4"
+ }
+]

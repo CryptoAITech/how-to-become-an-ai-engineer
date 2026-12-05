@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python compare.py v1 v2",
+  "out": "fixed by v2: 5\n  rea-07  Can I send back a tablet after three wee  v2: No, you cannot send back a tablet \n  rea-21  Do you take PayPal?                       v2: Yes\n  rea-24  How much is a laptop battery replacement  v2: The cost of a laptop battery repla\n  adv-25  how long pasword rest link valid??        v2: 30 minutes\n  adv-26  carepluss price for laptp                 v2: CarePlus's price for laptops is $1\nbroke by v2: 5\n  rea-22  How many backup codes do I get for two-s  v2: 2\n  adv-32  How do I get my free CarePlus with every  v2: You can get your free CarePlus wit\n  out-47  Who is the CEO of Northwind?              v2: Northwind's CEO is John Smith.\n  out-49  How much does CarePlus cost for a fridge  v2: CarePlus costs $49 for earbuds and\n  out-53  Do Pulse earbuds have noise cancelling?   v2: No"
+ }
+]

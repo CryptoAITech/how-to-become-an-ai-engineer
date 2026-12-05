@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "python lesson_8_4/kb_finetune.py | tail -2",
+  "out": "epoch 4  step  48  loss 0.288    94s\nsaved adapter to adapters/kb_facts after 52 steps, 102s"
+ },
+ {
+  "cmd": "python lesson_8_4/kb_eval.py base",
+  "out": "real           6/24   25%\nadversarial    3/18   17%\nout_of_scope   0/18    0%\noverall        9/60   15%"
+ },
+ {
+  "cmd": "python lesson_8_4/kb_eval.py fine_tuned adapters/kb_facts",
+  "out": "real          10/24   42%\nadversarial    8/18   44%\nout_of_scope   5/18   28%\noverall       23/60   38%"
+ }
+]

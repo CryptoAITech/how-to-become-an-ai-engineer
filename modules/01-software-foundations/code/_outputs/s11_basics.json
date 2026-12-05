@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python basics.py",
+  "out": "Ada: 1200 tokens costs $0.60\npython 3 Ada\n<class 'int'> <class 'float'> <class 'dict'>"
+ }
+]

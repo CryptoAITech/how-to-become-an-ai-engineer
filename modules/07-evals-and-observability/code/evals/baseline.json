@@ -1,0 +1,5 @@
+{
+  "real": 0.75,
+  "adversarial": 0.5,
+  "out_of_scope": 0.667
+}

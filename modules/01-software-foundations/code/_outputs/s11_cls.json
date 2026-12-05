@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python classes.py",
+  "out": "calls: 2\nMessage(role='user', content='Hi!', tags=[])\nuser []"
+ }
+]

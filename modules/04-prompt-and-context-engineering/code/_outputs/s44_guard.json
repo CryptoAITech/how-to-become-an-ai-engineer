@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python guard.py",
+  "out": "summarize                               -> allow\nlabel                                   -> allow\ndraft_reply    dana@northwind.example   -> ASK A HUMAN (write action)\ndraft_reply    attacker@evil.example    -> DENY (external recipient)\nforward_email  attacker@evil.example    -> DENY (not on the allowlist)"
+ }
+]

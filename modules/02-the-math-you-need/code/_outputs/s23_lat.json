@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python latency.py",
+  "out": "requests : 1000\nmean     : 567 ms\nmedian   : 398 ms\np95      : 2425 ms\np99      : 2919 ms"
+ }
+]

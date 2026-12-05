@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python ../lesson_11_3/check_repo.py . ../lesson_11_3/repo.json",
+  "out": "ok   description: one line\nok   topics: at most 20\nok   topics: lowercase, digits, hyphens, max 50\nok   pinned: at most 6\nok   README: demo GIF\nok   README: architecture diagram\nok   README: results table\nok   README: cost per request\nok   README: what I'd do next\nok   README: how to run\nok   LICENSE file\nok   .env is git-ignored\nok   .env never committed\n13/13 checks passed"
+ }
+]

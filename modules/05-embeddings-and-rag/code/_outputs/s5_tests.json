@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python tests/test_module5.py",
+  "out": "9 checks passed"
+ }
+]

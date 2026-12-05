@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python ab_test.py",
+  "out": "n=  100  A=78%  B=84%  diff=+6%  p=0.279\nn= 1000  A=78%  B=84%  diff=+6%  p=0.001"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python vectors.py",
+  "out": "dot(cat, kitten) = 0.74\nlength of cat    = 0.906\ncos(cat, kitten) = 0.984\ncos(cat, pizza)  = 0.214"
+ }
+]

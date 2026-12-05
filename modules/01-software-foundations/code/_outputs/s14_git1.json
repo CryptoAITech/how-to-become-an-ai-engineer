@@ -1,0 +1,26 @@
+[
+ {
+  "cmd": "git init -b main",
+  "out": "Initialized empty Git repository in lesson_1_4/ai-notes/.git/"
+ },
+ {
+  "cmd": "git status --short",
+  "out": "?? .env.example\n?? .gitignore\n?? README.md\n?? pyproject.toml\n?? requirements.txt\n?? src/\n?? tests/"
+ },
+ {
+  "cmd": "git add .",
+  "out": ""
+ },
+ {
+  "cmd": "git check-ignore -v .env",
+  "out": ".gitignore:1:.env\t.env"
+ },
+ {
+  "cmd": "git commit -m \"Project skeleton\"",
+  "out": "[main (root-commit) 6c59983] Project skeleton\n 8 files changed, 18 insertions(+)\n create mode 100644 .env.example\n create mode 100644 .gitignore\n create mode 100644 README.md\n create mode 100644 pyproject.toml\n create mode 100644 requirements.txt\n create mode 100644 src/ai_notes/__init__.py\n create mode 100644 src/ai_notes/cli.py\n create mode 100644 tests/test_cli.py"
+ },
+ {
+  "cmd": "git log --oneline",
+  "out": "6c59983 Project skeleton"
+ }
+]

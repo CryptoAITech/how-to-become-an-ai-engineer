@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "pytest tests/test_limits.py -v | grep -oE \"::test_[a-z_]+ PASSED|::test_[a-z_]+ FAILED\"",
+  "out": "::test_trial_plan_stops_at_three PASSED\n::test_parallel_requests_cannot_overshoot PASSED\n::test_token_budget_also_counts PASSED"
+ }
+]

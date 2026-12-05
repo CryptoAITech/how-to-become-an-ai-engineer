@@ -1,0 +1,6 @@
+{
+  "name": "northwind-chat",
+  "description": "Full-stack AI chat: OIDC sign-in, streaming answers with sources, per-user limits and cost per request (React + FastAPI + Postgres).",
+  "topics": ["ai-engineering", "llm", "rag", "fastapi", "react", "server-sent-events", "oidc", "keycloak", "postgres", "docker"],
+  "pinned": ["northwind-chat", "help-center-rag", "eval-harness", "research-agent", "mcp-server", "finetune-vs-rag"]
+}

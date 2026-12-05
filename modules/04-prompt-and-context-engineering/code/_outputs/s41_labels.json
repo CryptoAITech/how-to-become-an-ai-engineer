@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python labels.py",
+  "out": "few-shot + schema 7/8 correct\n   wanted bug      got 'other'   (The export button does nothing.)"
+ }
+]

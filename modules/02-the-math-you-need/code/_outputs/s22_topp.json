@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python top_p.py",
+  "out": "top_p 0.90 keeps: ['Paris', 'Lyon']\ntop_p 0.99 keeps: ['Paris', 'Lyon', 'France']"
+ }
+]

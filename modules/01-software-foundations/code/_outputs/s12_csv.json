@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python csv_demo.py",
+  "out": "concept -> What is RAG?\nhowto -> How do I call an API?"
+ },
+ {
+  "cmd": "cat data/questions.csv",
+  "out": "question,label\nWhat is RAG?,concept\nHow do I call an API?,howto"
+ }
+]

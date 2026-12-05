@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_9_4/route_table.py",
+  "out": "setup         passed  escalated  $ per 1k  p50 ms  p95 ms\nsmall only     39/60          0     0.021    2287    8162\nlarge only     50/60          0     0.435    7901   23915\ncascade        41/60          3     0.054    2837    9868\n  escalated  2x: refused, though a source looked relevant\n  escalated  1x: a number that is not in the sources"
+ }
+]

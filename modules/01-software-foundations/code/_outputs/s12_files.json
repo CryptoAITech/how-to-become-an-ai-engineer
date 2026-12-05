@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python files.py",
+  "out": "note: first note\nnote: second note\nRAG basics ['ai', 'search'] False"
+ },
+ {
+  "cmd": "cat data/record.json",
+  "out": "{\n  \"id\": 1,\n  \"title\": \"RAG basics\",\n  \"tags\": [\n    \"ai\",\n    \"search\"\n  ],\n  \"done\": false\n}"
+ }
+]

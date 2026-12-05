@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python strings.py",
+  "out": "summarize this article in 3 bullet points.\n['Summarize', 'this', 'article']\nllm | rag | agents\nSummarize this article in 5 bullet points.\nSummarize 42\nTrue"
+ }
+]

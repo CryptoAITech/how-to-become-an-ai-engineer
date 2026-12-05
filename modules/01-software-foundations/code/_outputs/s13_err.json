@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python errors.py",
+  "out": "status: 404\nerror: 404 Not Found\nattempt 1 failed: ConnectTimeout\nattempt 2 failed: ConnectTimeout\nattempt 3 failed: ConnectTimeout\ngave up after 3 tries"
+ }
+]

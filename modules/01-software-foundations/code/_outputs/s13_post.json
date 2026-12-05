@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python post_json.py",
+  "out": "200\nserver got json: {'max_tokens': 50, 'prompt': 'Explain RAG'}\nserver got auth: Bearer demo-token"
+ }
+]

@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "actionlint .github/workflows/deploy.yml && echo \"actionlint: no problems found\"",
+  "out": "actionlint: no problems found"
+ },
+ {
+  "cmd": "python tests/test_module9.py",
+  "out": "15 checks passed"
+ }
+]

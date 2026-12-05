@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_7_6/report.py v1 v2",
+  "out": "wrote lesson_7_6/eval_report.md (56 lines); gate for v2: FAIL"
+ }
+]

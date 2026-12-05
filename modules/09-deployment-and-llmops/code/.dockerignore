@@ -1,0 +1,10 @@
+.venv
+hf_home
+_runs
+_outputs
+lesson_*
+tests
+local_llm
+.git
+**/__pycache__
+.env

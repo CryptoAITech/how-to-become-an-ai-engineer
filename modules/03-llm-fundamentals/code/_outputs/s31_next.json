@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python next_token.py",
+  "out": "' Paris'     0.287\n' ______'    0.120\n':\\n'        0.068\n':\\n\\n'      0.060\n' located'   0.050"
+ }
+]

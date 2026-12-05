@@ -1,0 +1,18 @@
+[
+ {
+  "cmd": "docker run --rm -e APP_ENV=prod northwind-api 2>&1 | tail -1",
+  "out": "LLM_API_KEY is not set for prod: refusing to start"
+ },
+ {
+  "cmd": "cat lesson_9_2/fake-prod.env",
+  "out": "# Fake production settings for a local test of the image (the key is not real)\nAPP_ENV=prod\nLLM_API_KEY=sk-test-not-real\nPORT=9090"
+ },
+ {
+  "cmd": "docker run -d --rm --name nw-prod --env-file lesson_9_2/fake-prod.env -p 9090:9090 northwind-api | cut -c1-12",
+  "out": "2ffd84a491c4"
+ },
+ {
+  "cmd": "sleep 25; docker ps --format \"{{.Names}}  {{.Status}}\"; curl -s localhost:9090/health; echo",
+  "out": "nw-prod  Up 25 seconds (healthy)\n{\"status\":\"ok\",\"env\":\"prod\"}"
+ }
+]

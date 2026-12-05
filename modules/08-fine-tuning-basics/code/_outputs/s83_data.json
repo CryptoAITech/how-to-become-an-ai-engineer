@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "python make_tickets.py",
+  "out": "240 training tickets, 6 queues, 90 templates"
+ },
+ {
+  "cmd": "head -4 train.jsonl",
+  "out": "{\"ticket\": \"the monitor doesn't fit my needs, can i send it back\", \"queue\": \"returns\"}\n{\"ticket\": \"hey I was charged twice for order #50977 thank you!\", \"queue\": \"billing\"}\n{\"ticket\": \"hi, do you deliver on weekends??\", \"queue\": \"shipping\"}\n{\"ticket\": \"is sales tax included in the price? please help\", \"queue\": \"billing\"}"
+ },
+ {
+  "cmd": "python write_test.py",
+  "out": "60 test tickets"
+ }
+]

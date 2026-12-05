@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python grounding.py",
+  "out": "[no docs  ] You have 30 days to return the laptop to Northwind Electronics.  (34 tokens in)\n[with docs] You have 14 days to return a laptop to Northwind Electronics.  (111 tokens in)\n[with docs] No, Northwind does not ship to Canada.  (103 tokens in)"
+ }
+]

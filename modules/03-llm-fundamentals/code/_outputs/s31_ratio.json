@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python ratio.py",
+  "out": "english   615 chars | o200k_base  127 | Qwen2.5  127 | 4.8 chars/token\njson       57 chars | o200k_base   26 | Qwen2.5   33 | 2.2 chars/token\nspanish    56 chars | o200k_base   14 | Qwen2.5   15 | 4.0 chars/token"
+ }
+]

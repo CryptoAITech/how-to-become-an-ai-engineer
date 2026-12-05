@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_7_1/vibe.py",
+  "out": "--- v1\nQ: how long pasword rest link valid??\n   A: I can't find that in the Northwind help center.\nQ: What does E-409 mean?\n   A: The billing address does not match the card.\nQ: How much does CarePlus cost for a laptop?\n   A: CarePlus costs $149 for laptops and tablets.\n--- v2\nQ: how long pasword rest link valid??\n   A: 30 minutes\nQ: What does E-409 mean?\n   A: The billing address does not match the card.\nQ: How much does CarePlus cost for a laptop?\n   A: CarePlus costs $149 for laptops and tablets."
+ }
+]

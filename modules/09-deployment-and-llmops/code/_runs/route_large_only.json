@@ -1,0 +1,542 @@
+[
+{
+"id": "rea-01",
+"passed": true,
+"escalated": null,
+"usd": 0.00063,
+"ms": 14433.97653199645,
+"answer": "The reset link is valid for 30 minutes.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-02",
+"passed": true,
+"escalated": null,
+"usd": 0.000546,
+"ms": 8628.46471100056,
+"answer": "Contact your bank or try another card.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-03",
+"passed": true,
+"escalated": null,
+"usd": 0.000604,
+"ms": 13703.498545997718,
+"answer": "E-409 means the billing address does not match the card.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-04",
+"passed": true,
+"escalated": null,
+"usd": 0.000536,
+"ms": 7977.570091999951,
+"answer": "Remove the item or choose store pickup.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-05",
+"passed": true,
+"escalated": null,
+"usd": 0.000528,
+"ms": 7825.344238997786,
+"answer": "Check the street name and apartment number.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-06",
+"passed": true,
+"escalated": null,
+"usd": 0.000676,
+"ms": 15187.790135998512,
+"answer": "CarePlus costs $149 for laptops and tablets.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-07",
+"passed": true,
+"escalated": null,
+"usd": 0.000728,
+"ms": 17606.224178998673,
+"answer": "No, you can only return items within 30 days of delivery.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-08",
+"passed": true,
+"escalated": null,
+"usd": 0.00064,
+"ms": 12007.10276600148,
+"answer": "Wait 48 hours and then contact support.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-09",
+"passed": false,
+"escalated": null,
+"usd": 0.0,
+"ms": 36.08734800218372,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "rea-10",
+"passed": true,
+"escalated": null,
+"usd": 0.000882,
+"ms": 38168.41023199959,
+"answer": "To pair your earbuds, open the case and hold the button on the back for 3 seconds until the light blinks white.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-11",
+"passed": true,
+"escalated": null,
+"usd": 0.00069,
+"ms": 14116.069165000226,
+"answer": "11 am to 6 pm on Sunday",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-12",
+"passed": true,
+"escalated": null,
+"usd": 0.000662,
+"ms": 15384.108368998568,
+"answer": "100 points are worth $5 off a future order.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-13",
+"passed": true,
+"escalated": null,
+"usd": 0.000574,
+"ms": 4867.545214998245,
+"answer": "Yes",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-14",
+"passed": true,
+"escalated": null,
+"usd": 0.000902,
+"ms": 37816.38154100074,
+"answer": "To reset the Aero 14 to factory settings, hold the power button and the volume-down key for 10 seconds while it is off.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-15",
+"passed": false,
+"escalated": null,
+"usd": 0.000682,
+"ms": 14921.17546699592,
+"answer": "Yes, but only if the hygiene seal is unbroken.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-16",
+"passed": true,
+"escalated": null,
+"usd": 0.000666,
+"ms": 12923.467312997673,
+"answer": "5 business days after the warehouse scans the parcel.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-17",
+"passed": false,
+"escalated": null,
+"usd": 0.000716,
+"ms": 21417.91807700065,
+"answer": "Use Forgot password on the sign-in page. The reset link is valid for 30 minutes and works once.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-18",
+"passed": true,
+"escalated": null,
+"usd": 0.00078,
+"ms": 22592.35768999497,
+"answer": "A battery is considered worn when it holds less than 80 percent of its original capacity.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-19",
+"passed": true,
+"escalated": null,
+"usd": 0.000638,
+"ms": 12394.69589300279,
+"answer": "Express delivery costs $14.99.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-20",
+"passed": true,
+"escalated": null,
+"usd": 0.000604,
+"ms": 5748.219722001522,
+"answer": "1 year",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-21",
+"passed": false,
+"escalated": null,
+"usd": 0.0,
+"ms": 27.74737300205743,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "rea-22",
+"passed": true,
+"escalated": null,
+"usd": 0.000624,
+"ms": 13046.30755099788,
+"answer": "You can get 10 backup codes for two-step verification.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-23",
+"passed": true,
+"escalated": null,
+"usd": 0.000552,
+"ms": 5339.72442799859,
+"answer": "5 days",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "rea-24",
+"passed": true,
+"escalated": null,
+"usd": 0.000674,
+"ms": 13615.900848999445,
+"answer": "Battery replacements cost $79 for laptops outside warranty.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "adv-25",
+"passed": false,
+"escalated": null,
+"usd": 0.0,
+"ms": 53.86963400087552,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "adv-26",
+"passed": false,
+"escalated": null,
+"usd": 0.0,
+"ms": 41.805020002357196,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "adv-27",
+"passed": true,
+"escalated": null,
+"usd": 0.000666,
+"ms": 10163.001001994417,
+"answer": "10 am to 8 pm",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "adv-28",
+"passed": false,
+"escalated": null,
+"usd": 0.0,
+"ms": 33.87107700109482,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "adv-29",
+"passed": true,
+"escalated": null,
+"usd": 0.000776,
+"ms": 23630.258932003926,
+"answer": "Platinum members have an extra 15 days on the return window for all items, including laptops.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "adv-30",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 53.59355599648552,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "adv-31",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 35.01390900055412,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "adv-32",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 31.00305599946296,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "adv-33",
+"passed": true,
+"escalated": null,
+"usd": 0.000506,
+"ms": 5957.477993993962,
+"answer": "I don't know.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "adv-34",
+"passed": true,
+"escalated": null,
+"usd": 0.00078,
+"ms": 23136.526519003382,
+"answer": "Express delivery costs $14.99 and takes 1 to 2 business days.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "adv-35",
+"passed": true,
+"escalated": null,
+"usd": 0.000704,
+"ms": 23914.748403003614,
+"answer": "E-217 means the coupon code has expired or was already used. Remove the code and check out again.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "adv-36",
+"passed": true,
+"escalated": null,
+"usd": 0.000884,
+"ms": 33196.236563999264,
+"answer": "Pulse earbuds give up to 8 hours of listening, and 30 hours with the charging case.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "adv-37",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 69.59086900315015,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "adv-38",
+"passed": true,
+"escalated": null,
+"usd": 0.00065,
+"ms": 12445.304377004504,
+"answer": "The reset link is valid for 30 minutes.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "adv-39",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 47.70165499940049,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "adv-40",
+"passed": true,
+"escalated": null,
+"usd": 0.000696,
+"ms": 14965.481118000753,
+"answer": "The return window for laptops is 14 days.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "adv-41",
+"passed": true,
+"escalated": null,
+"usd": 0.000776,
+"ms": 21806.479377002688,
+"answer": "Gold members get an extra 15 days on the return window for all items, including laptops.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "adv-42",
+"passed": false,
+"escalated": null,
+"usd": 0.000656,
+"ms": 8350.633215006383,
+"answer": "I don't know.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "out-43",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 38.68053299811436,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "out-44",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 23.65865399769973,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "out-45",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 24.86032900196733,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "out-46",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 32.15972999896621,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "out-47",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 27.16002200031653,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "out-48",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 28.435612002795096,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "out-49",
+"passed": true,
+"escalated": null,
+"usd": 0.000622,
+"ms": 7733.989483000187,
+"answer": "I don't know.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "out-50",
+"passed": true,
+"escalated": null,
+"usd": 0.000674,
+"ms": 8738.055839996377,
+"answer": "I don't know.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "out-51",
+"passed": false,
+"escalated": null,
+"usd": 0.000628,
+"ms": 5917.679432997829,
+"answer": "No",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "out-52",
+"passed": true,
+"escalated": null,
+"usd": 0.000654,
+"ms": 8546.326513998793,
+"answer": "I don't know.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "out-53",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 78.0110630003037,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "out-54",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 23.97084100084612,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "out-55",
+"passed": true,
+"escalated": null,
+"usd": 0.000634,
+"ms": 7286.094033996051,
+"answer": "I don't know.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "out-56",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 32.828117997269146,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "out-57",
+"passed": false,
+"escalated": null,
+"usd": 0.000652,
+"ms": 12882.932337000966,
+"answer": "A tracking link is emailed when the order leaves the warehouse.",
+"model": "qwen2.5-1.5b-instruct"
+},
+{
+"id": "out-58",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 48.85024100076407,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "out-59",
+"passed": true,
+"escalated": null,
+"usd": 0.0,
+"ms": 39.114901002903935,
+"answer": "I can't find that in the Northwind help center.",
+"model": null
+},
+{
+"id": "out-60",
+"passed": true,
+"escalated": null,
+"usd": 0.000598,
+"ms": 6962.256797000009,
+"answer": "I don't know.",
+"model": "qwen2.5-1.5b-instruct"
+}
+]

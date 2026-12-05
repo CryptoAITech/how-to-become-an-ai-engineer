@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python control.py",
+  "out": "1 doc_a 0.91 strong\n2 doc_b 0.42 weak\n3 doc_c 0.77 ok\nattempt 1\nattempt 2\nattempt 3"
+ }
+]

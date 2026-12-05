@@ -1,0 +1,16 @@
+URL: https://apiva.ai/reports/ai-engineer
+Fetched: 2026-12-05 (via the WebFetch reader; direct curl returned HTTP 429)
+Report: "AI Engineer job market report - November 2026", read from employers' own careers pages.
+- 1,412 live US AI Engineer postings; 421 first posted in November 2026.
+- Median disclosed pay $197k (annual base ranges stated by employers); 50.6% of postings state pay; n=523.
+  Percentiles all levels: 10th $133k, 25th $165k, median $197k, 75th $235k, 90th $279k.
+  Senior/staff/principal n=277: 10th $156k, 25th $185k, median $209k, 75th $242k, 90th $285k.
+  Entry level: not enough disclosed salaries (21) to publish.
+- 3.7% open to entry level (52 internship or junior postings).
+- Skills (1,033 postings read, mentions not requirements): python 75%, llm 46%, rag 38.9%, aws 26.8%, machine learning 24.9%, ci/cd 22.7%, typescript 22%, rest apis 19%, prompt engineering 18.7%, azure 17.6%, sql 17.6%, gcp 16.6%, kubernetes 16.5%, pytorch 16.4%, vector databases 14.9%, langchain 14.1%, langgraph 12.5%, docker 12.4%, embeddings 11.5%, mcp 11.3%.
+- Experience: of postings stating a number, half ask for 5+ years; middle 50% between 3 and 7.
+- Seniority in title: none 48.7%, senior 23.6%, staff 9.9%, principal 6.7%, lead 5.1%, internship 2.4%, entry/junior 1.3%.
+- Work mode: not stated 46.7%, hybrid 21.4%, on-site 17.2%, remote 14.7%.
+- 22.7% at employers with H-1B approval records; 8.9% require a security clearance.
+- Advice on page: "Anchor on $165k-$235k when pay comes up - the middle half of disclosed ranges."
+- Cite the month and link back.

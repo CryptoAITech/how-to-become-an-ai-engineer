@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python cost.py",
+  "out": "input 658 + output 300 tokens per request, 60,000 requests/month\ngpt-6-luna         $0.00022 per request  $    12.95 per month\ngemini-4-hydrogen  $0.00324 per request  $   194.22 per month\nclaude-sonnet-5-5  $0.00432 per request  $   258.96 per month\ngpt-6.2-astra      $0.01726 per request  $ 1,035.84 per month"
+ }
+]

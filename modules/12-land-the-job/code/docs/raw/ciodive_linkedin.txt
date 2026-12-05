@@ -1,0 +1,6 @@
+URL: https://www.ciodive.com/news/linkedin-top-skills-AI-engineering/813595/
+Fetched: 2026-12-05 (via the WebFetch reader; direct curl returned HTTP 403)
+CIO Dive, Scarlett Evans, published March 3, 2026: "AI engineering tops list of in-demand skills: LinkedIn"
+- AI engineering, operational efficiency and AI business strategy top the fastest-growing skills in LinkedIn's 2026 Skills on the Rise report.
+- Job postings requiring AI literacy skills grew by more than 70% year over year.
+- Job transitions are at a 10-year low (LinkedIn). One in five US professionals say skills gaps make their job search harder.

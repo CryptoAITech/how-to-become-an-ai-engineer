@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_9_6/ollama_eval.py",
+  "out": "ollama qwen2.5-0.5b (4-bit)   passed 36/60   p50 550 ms   p95 908 ms"
+ }
+]

@@ -1,0 +1,69 @@
+[
+ {
+  "key": "levels_title",
+  "source": "Levels.fyi",
+  "what": "AI Engineer title, total comp",
+  "kind": "total",
+  "n": 325,
+  "date": "2026-12-05",
+  "p25": 109000,
+  "p50": 155000,
+  "p75": 211250,
+  "p90": 278900,
+  "url": "https://www.levels.fyi/t/software-engineer/title/ai-engineer/locations/united-states"
+ },
+ {
+  "key": "apiva_posted",
+  "source": "Apiva",
+  "what": "AI Engineer postings, stated base",
+  "kind": "base",
+  "n": 523,
+  "date": "2026-11",
+  "p10": 133000,
+  "p25": 165000,
+  "p50": 197000,
+  "p75": 235000,
+  "p90": 279000,
+  "url": "https://apiva.ai/reports/ai-engineer"
+ },
+ {
+  "key": "rfs_posted",
+  "source": "Recruiting From Scratch",
+  "what": "AI engineer job posts, base",
+  "kind": "base",
+  "n": 216,
+  "date": "2026-11-01",
+  "p25": 170000,
+  "p50": 200000,
+  "p75": 235000,
+  "url": "https://motiontic.com/roles/ai-engineer/salary",
+  "via": "Motiontic"
+ },
+ {
+  "key": "levels_mlfocus",
+  "source": "Levels.fyi",
+  "what": "SWE with ML/AI focus, total comp",
+  "kind": "total",
+  "n": 5921,
+  "date": "2026-11-01",
+  "p25": 170000,
+  "p50": 250000,
+  "p75": 372500,
+  "p90": 515000,
+  "url": "https://motiontic.com/roles/ai-engineer/salary",
+  "via": "Motiontic"
+ },
+ {
+  "key": "levels_mle",
+  "source": "Levels.fyi",
+  "what": "ML Engineer title, total comp",
+  "kind": "total",
+  "n": 1065,
+  "date": "2026-10-31",
+  "p25": 200000,
+  "p50": 282950,
+  "p75": 385500,
+  "url": "https://motiontic.com/roles/ai-engineer/salary",
+  "via": "Motiontic"
+ }
+]

@@ -1,0 +1,8 @@
+# Module 8 code (tested with these versions). torch: the CPU build is enough for everything that was run.
+torch==2.15.0
+transformers==5.26.0
+peft==0.22.0
+sentence-transformers==6.3.0
+numpy==2.5.5
+# only for lesson_8_3/train_unsloth.py (needs an NVIDIA GPU, e.g. a free Colab T4; NOT run for this course):
+# unsloth  trl  datasets

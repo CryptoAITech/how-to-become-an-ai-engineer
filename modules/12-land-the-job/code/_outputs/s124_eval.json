@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python kit.py evaluate",
+  "out": "Q: How would you evaluate this?\n1 Test set: 60 cases: real questions, adversarial, out of scope.\n2 Checks:   code checks first; they agreed with 120 hand labels 94% (kappa 0.87).\n3 Judge:    an LLM judge only where code can't check; calibrate it on hand labels.\n4 Gate:     CI fails a change that drops any category by more than 5 points.\n5 Report:   quality 39/60, first token p50 287 ms, $0.021 per 1,000 requests."
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python crypto_client.py",
+  "out": "tools: ['get_price', 'top_coins', 'portfolio_value']\nget_price({'coins': 'bitcoin,ethereum,notacoin'}) -> ok\n   {\"prices\": {\"bitcoin\": {\"usd\": 48530}, \"ethereum\": {\"usd\": 1533.47}}, \"unknown\":\n   [\"notacoin\"]}\ntop_coins({'n': 3}) -> ok\n   [{\"id\": \"bitcoin\", \"price\": 48556, \"change_24h_pct\": -7.06}, {\"id\": \"ethereum\",\n   \"price\": 1533.47, \"change_24h_pct\": -4.44}, {\"id\": \"tether\", \"price\": 0.998584,\n   \"change_24h_pct\": -0.03}]\nportfolio_value({}) -> ok\n   {\"holdings_usd\": {\"bitcoin\": 2424.75, \"ethereum\": 1840.04, \"solana\": 617.3},\n   \"total_usd\": 4882.09}\nget_price({'coins': 'bitcoin; rm -rf /'}) -> ERROR\n   Error executing tool get_price: coins must be 1-10 CoinGecko ids, like\n   bitcoin,ethereum"
+ }
+]

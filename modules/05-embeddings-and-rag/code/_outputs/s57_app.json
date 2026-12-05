@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "uvicorn app:app --port 8000 > app.log 2>&1 &",
+  "out": ""
+ },
+ {
+  "cmd": "curl -s localhost:8000/ask -H \"Content-Type: application/json\" -d '{\"question\": \"What does E-409 mean?\"}' | python -m json.tool",
+  "out": "{\n    \"answer\": \"The billing address does not match the card.\",\n    \"cited\": [\n        \"Error E-409\"\n    ],\n    \"check\": \"ok\",\n    \"latency_ms\": 3988,\n    \"tokens_in\": 177,\n    \"tokens_out\": 19,\n    \"cost_usd\": \"0.000027\"\n}"
+ },
+ {
+  "cmd": "python measure.py",
+  "out": "retrieval hit rate @3   18/18\nanswered (in scope)     16/18\ngroundedness check ok   14/16\nrefused (out of scope)  4/4\nlatency p50 / p95       3257 ms / 6725 ms   (local CPU model)\ncost per query          $0.000024   (at gpt-6-luna prices)"
+ }
+]

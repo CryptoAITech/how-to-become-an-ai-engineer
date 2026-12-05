@@ -1,0 +1,9 @@
+# ~/.codex/config.toml  (keys from the Codex docs, read 2026-12-05)
+sandbox_mode = "workspace-write"   # edit files only inside this repo
+approval_policy = "on-request"     # ask before anything the sandbox blocks
+
+[sandbox_workspace_write]
+network_access = false             # the default: no network for commands
+
+# One-off, scripted run (CI):
+#   codex exec --sandbox workspace-write "fix the failing test in tests/"

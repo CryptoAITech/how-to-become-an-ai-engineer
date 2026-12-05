@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "./ask.sh \"Which payment methods do you accept?\"",
+  "out": "{\n  \"answer\": \"We accept Visa, Mastercard, American Express, Discover, PayPal, Apple Pay and Northwind gift cards.\",\n  \"source\": 1,\n  \"model\": \"qwen2.5-0.5b\",\n  \"cached\": null\n}"
+ },
+ {
+  "cmd": "./ask.sh \"What does E-409 mean?\"",
+  "out": "{\n  \"answer\": \"Error code E-409 means the billing address does not match the card.\",\n  \"source\": 1,\n  \"model\": \"qwen2.5-0.5b\",\n  \"cached\": null\n}"
+ }
+]

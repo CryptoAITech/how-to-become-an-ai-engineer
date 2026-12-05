@@ -1,0 +1,11 @@
+.git
+.env
+**/.env
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+web/site
+api/tests
+e2e
+docs
+evals/_runs

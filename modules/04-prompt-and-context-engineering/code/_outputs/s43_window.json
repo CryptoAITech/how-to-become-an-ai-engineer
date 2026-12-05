@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python window.py",
+  "out": "full history (8 messages, 165 tokens in): My name is Priya, and I'm using SQLite.\nlast 4 only  (90 tokens in): My name is John Doe, and I use MySQL."
+ }
+]

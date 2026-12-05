@@ -1,0 +1,89 @@
+ Quickstart for GitHub Pages - GitHub Docs Skip to main content 
+ Skip to content 
+ GitHub Docs 
+ Search or ask Copilot / 
+ Menu 
+ Collapse sidebar
+ Expand sidebar
+ Home 
+ GitHub Pages 
+ Quickstart 
+ GitHub Pages 
+ Quickstart 
+ Get started 
+ What is GitHub Pages? 
+ Create a GitHub Pages site 
+ GitHub Pages limits 
+ Use custom workflows 
+ Configure publishing source 
+ Delete a GitHub Pages site 
+ Unpublish Pages site 
+ Create custom 404 page 
+ Secure site with HTTPS 
+ Use submodules with Pages 
+ Troubleshoot 404 errors 
+ Set up site with Jekyll 
+ GitHub Pages & Jekyll 
+ Create site with Jekyll 
+ Test site locally with Jekyll 
+ Add content to Pages site 
+ Set Markdown processor 
+ Add theme to Pages site 
+ Jekyll build errors for Pages 
+ Troubleshoot Jekyll errors 
+ Configure a custom domain 
+ Custom domains in GitHub Pages 
+ Manage a custom domain 
+ Verify a custom domain 
+ Troubleshoot a custom domain 
+ In this article 
+ Quickstart for GitHub Pages
+ You can use GitHub Pages to showcase open source projects, host a blog, or even share your résumé. This guide will help get you started on creating your next website.
+ Copy markdown 
+ Who can use this feature?
+ GitHub Pages is available in public repositories with GitHub Free and GitHub Free for organizations, and in public and private repositories with GitHub Pro, GitHub Team, GitHub Enterprise Cloud, and GitHub Enterprise Server. See GitHub's plans .
+ In this article
+ Introduction 
+ Creating your website 
+ Changing the title and description 
+ Next steps 
+ Introduction 
+ In this guide, you'll create a user site at <username>.github.io .
+ Creating your website 
+ In the upper-right corner of any page, select , then click New repository .
+ Enter username.github.io as the repository name. Replace username with your GitHub username. For example, if your username is octocat , the repository name should be octocat.github.io .
+ Choose a repository visibility. For more information, see About repositories .
+ Toggle Add README to On .
+ Click Create repository .
+ Under your repository name, click Settings . If you cannot see the "Settings" tab, select the dropdown menu, then click Settings .
+ In the "Code, planning, and automation" section of the sidebar, click Pages .
+ Under "Build and deployment", under "Source", select Deploy from a branch .
+ Under "Build and deployment", under "Branch", use the branch dropdown menu and select a publishing source.
+ Optionally, open the README.md file of your repository. The README.md file is where you will write the content for your site. You can edit the file or keep the default content for now.
+ Visit username.github.io to view your new website. Note that it can take up to 10 minutes for changes to your site to publish after you push the changes to GitHub.
+ Changing the title and description 
+ By default, the title of your site is username.github.io . You can change the title by editing the _config.yml file in your repository. You can also add a description for your site.
+ Click the Code tab of your repository.
+ In the file list, check whether _config.yml exists. If it does not exist, create a new file named _config.yml .
+ In the file list, click _config.yml to open the file.
+ Click to edit the file.
+ The _config.yml file already contains a line that specifies the theme for your site. Add a new line with title: followed by the title you want. Add a new line with description: followed by the description you want. For example:
+ theme: jekyll-theme-minimal 
+ title: Octocat's homepage 
+ description: Bookmark this to keep an eye on my project updates! 
+ When you are finished editing the file, click Commit changes .
+ Next steps 
+ You've successfully created, personalized, and published your first GitHub Pages website, but there's so much more to explore! Here are some helpful resources for taking your next steps with GitHub Pages:
+ Adding content to your GitHub Pages site using Jekyll : This guide explains how to add additional pages to your site.
+ Configuring a custom domain for your GitHub Pages site : You can host your site on GitHub's github.io domain or your own custom domain.
+ Back to top 
+ Help and support
+ Was this Doc helpful?
+ Yes No 
+ Help us make GitHub Docs great!
+ All Docs are open source. See something that's wrong or unclear? Submit a pull request.
+ Make a contribution 
+ Still need help?
+ Ask the GitHub community Contact support Expert services Blog 
+ GitHub Inc. © 2026 Terms Privacy Status Pricing 
+ 

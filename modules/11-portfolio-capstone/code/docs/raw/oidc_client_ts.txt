@@ -1,0 +1,234 @@
+
+ GitHub - authts/oidc-client-ts: OpenID Connect (OIDC) and OAuth2 protocol support for browser-based JavaScript applications · GitHub 
+ Skip to content 
+ Navigation Menu
+ Sign in 
+ Products Platform GitHub Repository hosting, code review, and collaboration 
+ Copilot AI coding agent for tasks, projects, and automated work 
+ Build & Ship Actions CI/CD and automation 
+ Code Quality Quality analysis, fixes, and enforcement 
+ Codespaces Cloud development environments 
+ Secure Code Security Vulnerability detection and remediation 
+ Secret Protection Secret scanning and leak prevention 
+ All Features 
+ Developers Learn Documentation 
+ Training 
+ Certifications 
+ Build Build with Copilot 
+ Customize Copilot 
+ Integrations 
+ Explore Trending repos 
+ GitHub Sponsors 
+ Developer articles 
+ Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. 
+ Businesses By Stage Enterprises 
+ Small and medium teams 
+ Startups 
+ Nonprofits 
+ By Industry Healthcare 
+ Financial services 
+ Manufacturing 
+ Government 
+ See all industries 
+ Evaluate GitHub Why GitHub 
+ Customer Stories 
+ Business insights 
+ Trust Center 
+ Add-ons GitHub Advanced Security Enterprise-grade code security 
+ Copilot for business Enterprise-grade AI features 
+ Premium Support Enterprise-grade 24/7 support 
+ Resources Learn & Connect Documentation 
+ Resource center 
+ Blog 
+ Events & webinars 
+ Community Forum 
+ Customer Stories 
+ Integrations 
+ Support Customer support 
+ Training 
+ GitHub Status 
+ Company About 
+ Partners 
+ Changelog 
+ GitHub Universe GitHub Universe The event for developers, by developers — talks, workshops, and what’s next for GitHub. 
+ Pricing 
+ Search / 
+ Sign in 
+ Sign up Appearance settings
+ You signed in with another tab or window. Reload to refresh your session. 
+ You signed out in another tab or window. Reload to refresh your session. 
+ You switched accounts on another tab or window. Reload to refresh your session. 
+ Dismiss alert 
+ {{ message }}
+ authts 
+ oidc-client-ts 
+ Repository navigation
+ Code 
+ Issues 128  ( 128 ) 
+ Pull requests 40  ( 40 ) 
+ Actions 
+ Security and quality 
+ Insights 
+ More items 
+ oidc-client-ts 
+ Public 
+ Notifications You must be signed in to change notification settings 
+ Fork 274  ( 274 ) 
+ Star 2k  ( 2k ) You must be signed in to star a repository 
+ About 
+ OpenID Connect (OIDC) and OAuth2 protocol support for browser-based JavaScript applications
+ authts.github.io/oidc-client-ts/ 
+ Topics 
+ oidc oidc-client typescript 
+ Resources 
+ Readme 
+ Apache-2.0 license 
+ Activity 
+ Custom properties 
+ Stars 
+ 2.0k stars 
+ Watchers 
+ 24 watching 
+ Forks 
+ 274 forks 
+ Report repository 
+ main 
+ Branches Tags 
+ Go to file 
+ Code Open more actions menu 
+ Latest commit
+ History
+ 3,257 Commits 
+ 3,257 Commits 
+ Folders and files
+ Name Name Last commit message 
+ Last commit date 
+ .github 
+ .github 
+ .husky 
+ .husky 
+ docs 
+ docs 
+ samples/ Parcel 
+ samples/ Parcel 
+ scripts 
+ scripts 
+ src 
+ src 
+ test 
+ test 
+ .editorconfig 
+ .editorconfig 
+ .gitattributes 
+ .gitattributes 
+ .gitignore 
+ .gitignore 
+ LICENSE 
+ LICENSE 
+ README.md 
+ README.md 
+ api-extractor.json 
+ api-extractor.json 
+ eslint.config.mjs 
+ eslint.config.mjs 
+ package-lock.json 
+ package-lock.json 
+ package.json 
+ package.json 
+ tsconfig.build.json 
+ tsconfig.build.json 
+ tsconfig.json 
+ tsconfig.json 
+ typedoc.json 
+ typedoc.json 
+ vitest.config.mts 
+ vitest.config.mts 
+ View all files 
+ Repository files navigation
+ README 
+ Apache-2.0 license 
+ More items 
+ oidc-client-ts
+ Library to provide OpenID Connect (OIDC) and OAuth2 protocol support for
+client-side, browser-based JavaScript client applications. Also included is
+support for user session and access token management.
+ This project is a fork of
+ IdentityModel/oidc-client-js 
+which halted its development in June 2021. It has since been ported to
+TypeScript here with a similar API for the initial 2.0 release. Going forward,
+this library will focus only on protocols that continue to have support in
+ OAuth 2.1 . As such, the implicit grant is not
+supported by this client. Additional migration notes from oidc-client are
+available here .
+ Contributions and help are greatly appreciated! 
+ Implements the following OAuth 2.0 protocols and supports
+ OpenID Connect Core 1.0 :
+ Authorization Code Grant with Proof Key for Code Exchange (PKCE) 
+ Authorization Code Grant 
+ Resource Owner Password Credentials (ROPC) Grant 
+ Refresh Token Grant 
+ Silent Refresh Token in iframe Flow 
+ Table of Contents
+ Documentation 
+ Installation 
+ Building the Source 
+ Contributing 
+ License 
+ Installation
+ Using npm 
+ $ npm install oidc-client-ts --save
+ Building the Source
+ $ git clone https://github.com/authts/oidc-client-ts.git
+$ cd oidc-client-ts
+$ npm install
+$ npm run build
+ Running the Sample
+ Parcel project 
+ $ cd samples/Parcel
+$ npm install
+$ npm run start
+ and then browse to http://localhost:1234 .
+ Angular app 
+ can be found here .
+ Running the Tests
+ $ npm test 
+ Contributing
+ We appreciate feedback and contribution to this repo!
+ License
+ This project is licensed under the Apache-2.0 license. See the
+ LICENSE file for
+more info.
+ About 
+ OpenID Connect (OIDC) and OAuth2 protocol support for browser-based JavaScript applications
+ authts.github.io/oidc-client-ts/ 
+ Topics 
+ oidc oidc-client typescript 
+ Resources 
+ Readme 
+ Apache-2.0 license 
+ Activity 
+ Custom properties 
+ Stars 
+ 2.0k stars 
+ Watchers 
+ 24 watching 
+ Forks 
+ 274 forks 
+ Report repository 
+ Releases 
+ Used by 
+ Contributors 
+ Languages 
+ Footer
+ © 2026 GitHub, Inc.
+ Footer navigation
+ Terms 
+ Privacy 
+ Security 
+ Status 
+ Community 
+ Docs 
+ Contact 
+ Manage cookies
+ Do not share my personal information
+ You can’t perform that action at this time.

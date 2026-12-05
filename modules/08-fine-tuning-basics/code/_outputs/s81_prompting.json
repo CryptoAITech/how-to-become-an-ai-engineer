@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_8_1/prompting.py",
+  "out": "zero_shot   20/60 correct   2 invalid    62 prompt tokens  p50 129 ms\nrules       20/60 correct   5 invalid   174 prompt tokens  p50 225 ms\nfew_shot    36/60 correct   8 invalid   444 prompt tokens  p50 480 ms"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python levers.py",
+  "out": "baseline, gpt-6.2-sol:        $  258.96\ncap answers at 150 tokens:    $  168.96\ncache the system prompt:      $  242.43\nsmaller model, gpt-6-luna:    $   12.95"
+ }
+]

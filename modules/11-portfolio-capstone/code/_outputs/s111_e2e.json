@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "node e2e/check_scroll.cjs",
+  "out": "Chrome/156.0.8078.47: scrollIntoView() returns [object Promise]"
+ },
+ {
+  "cmd": "npm --prefix web test 2>&1 | grep -E \"^. (tests|pass|fail) \"",
+  "out": "\u2139 tests 2\n\u2139 pass 2\n\u2139 fail 0"
+ }
+]

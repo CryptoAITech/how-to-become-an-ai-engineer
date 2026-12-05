@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python stuck.py",
+  "out": "  step 1: search_help({\"query\": \"late\"}) -> {\"source\": \"shipping / Delayed orders\", \n  step 2: search_help({\"query\": \"delayed orders\"}) -> {\"source\": \"shipping / Delayed orders\", \n  step 3: search_help({\"query\": \"delayed orders\"}) -> {\"source\": \"shipping / Delayed orders\", \n  step 4: search_help({\"query\": \"delayed orders\"}) -> {\"source\": \"shipping / Delayed orders\", \n  step 5: search_help({\"query\": \"delayed orders\"}) -> {\"source\": \"shipping / Delayed orders\", \nA: Stopped: step limit reached. (5 steps, 2825 tokens)"
+ }
+]

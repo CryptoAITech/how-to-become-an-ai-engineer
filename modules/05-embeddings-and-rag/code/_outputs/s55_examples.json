@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python examples.py",
+  "out": "Checkout shows E-604. What now?\n   keyword  -> payments / Payment errors\n   vector   -> errors / Error E-311\n   hybrid   -> errors / Error E-604\nCan I send back a tablet after three weeks?\n   keyword  -> returns / Refunds\n   vector   -> returns / Return window\n   hybrid   -> returns / Refunds"
+ }
+]

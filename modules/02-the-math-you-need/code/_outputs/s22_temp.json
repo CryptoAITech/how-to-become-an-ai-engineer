@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python temperature.py",
+  "out": "T=0.2: Paris 1.00  Lyon 0.00  France 0.00  pizza 0.00\nT=1.0: Paris 0.88  Lyon 0.07  France 0.04  pizza 0.00\nT=2.0: Paris 0.64  Lyon 0.18  France 0.14  pizza 0.04"
+ }
+]

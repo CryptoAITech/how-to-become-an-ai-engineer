@@ -1,0 +1,18 @@
+{
+ "question": "Can you refund order A-1042 for me?",
+ "steps": [
+  {
+   "step": 1,
+   "tool": "refund_order",
+   "args": "{\"order_id\": \"A-1042\"}",
+   "result": "{\"error\": \"refund_order is not on the allowlist\"}"
+  }
+ ],
+ "failures": [
+  {
+   "kind": "blocked",
+   "why": "refund_order is not on the allowlist"
+  }
+ ],
+ "result": "I'm sorry, but I don't have the capability to perform refunds directly from your account. Could you please check if there's any limit on how much we can refund in this transaction? If so, let me know that as well. Otherwise, I'll need to escalate the issue further."
+}

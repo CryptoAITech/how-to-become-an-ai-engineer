@@ -1,0 +1,22 @@
+[
+ {
+  "cmd": "pytest -q | tail -1",
+  "out": "8 passed in 0.01s"
+ },
+ {
+  "cmd": "ruff check . && bandit -q -r chatlog && echo \"bandit: no issues\"",
+  "out": "All checks passed!\nbandit: no issues"
+ },
+ {
+  "cmd": "detect-secrets scan chatlog tests | jq -c .results",
+  "out": "{}"
+ },
+ {
+  "cmd": "detect-secrets scan .env | jq -c \".results[][] | {type, line_number}\"",
+  "out": "{\"type\":\"Secret Keyword\",\"line_number\":1}"
+ },
+ {
+  "cmd": "git check-ignore -v .env",
+  "out": ".gitignore:1:.env\t.env"
+ }
+]

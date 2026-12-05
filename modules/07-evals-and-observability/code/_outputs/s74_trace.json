@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python traced_run.py \"How long is a password reset link valid?\" \"Who is the CEO of Northwind?\"",
+  "out": "Q: How long is a password reset link valid?\n   A: 30 minutes\nQ: Who is the CEO of Northwind?\n   A: I can't find that in the Northwind help center.\n2 traces written to traces.jsonl"
+ },
+ {
+  "cmd": "python show_trace.py",
+  "out": "trace c2ea25bc  question='How long is a password reset link valid?'\n  ask          4430 ms  answer=30 minutes\n    retrieve     1473 ms  top_score=9.31\n    generate     2956 ms  input_tokens=210  output_tokens=14\ntrace 3921f9d5  question='Who is the CEO of Northwind?'\n  ask          1251 ms  answer=I can't find that in the Northwind help cent\n    retrieve     1251 ms  top_score=-3.22"
+ }
+]

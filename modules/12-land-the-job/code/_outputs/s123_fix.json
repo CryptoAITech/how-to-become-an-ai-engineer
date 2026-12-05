@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "python match.py --bullets sample_resume.md",
+  "out": "no number: Built a chatbot for a help center using an AI model.\nno number: Made a support assistant that answers questions from documents.\nno number: Worked on an automation tool that calls APIs.\n3 bullet(s) without a number"
+ },
+ {
+  "cmd": "python match.py sample_posting.md sample_resume_v2.md | grep -E \"missing|resume$\"",
+  "out": "AWS                           38%  -- missing\n13/14 posting terms on the resume"
+ },
+ {
+  "cmd": "python match.py --bullets sample_resume_v2.md",
+  "out": "0 bullet(s) without a number"
+ }
+]

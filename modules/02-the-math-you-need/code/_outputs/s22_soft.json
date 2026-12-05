@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python softmax.py",
+  "out": "Paris   0.880\nLyon    0.072\nFrance  0.044\npizza   0.004\nsum = 1.0"
+ }
+]

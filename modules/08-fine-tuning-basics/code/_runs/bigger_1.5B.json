@@ -1,0 +1,482 @@
+[
+{
+"id": "t01",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 182,
+"ms": 1112.9042700013088
+},
+{
+"id": "t02",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 171,
+"ms": 838.4631330009142
+},
+{
+"id": "t03",
+"queue": "billing",
+"reply": "account",
+"pred": "account",
+"tokens": 176,
+"ms": 800.9151910009678
+},
+{
+"id": "t04",
+"queue": "billing",
+"reply": "routing rule: billing",
+"pred": "billing",
+"tokens": 172,
+"ms": 1223.0140789979487
+},
+{
+"id": "t05",
+"queue": "billing",
+"reply": "account",
+"pred": "account",
+"tokens": 172,
+"ms": 722.1834430019953
+},
+{
+"id": "t06",
+"queue": "billing",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 180,
+"ms": 881.3962489984988
+},
+{
+"id": "t07",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 177,
+"ms": 897.8382790010073
+},
+{
+"id": "t08",
+"queue": "billing",
+"reply": "routing rule: billing",
+"pred": "billing",
+"tokens": 173,
+"ms": 1087.5860449996253
+},
+{
+"id": "t09",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 170,
+"ms": 853.8739219984564
+},
+{
+"id": "t10",
+"queue": "billing",
+"reply": "billing",
+"pred": "billing",
+"tokens": 168,
+"ms": 750.375196999812
+},
+{
+"id": "t11",
+"queue": "shipping",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 172,
+"ms": 720.4395630033105
+},
+{
+"id": "t12",
+"queue": "shipping",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 180,
+"ms": 812.4176169985731
+},
+{
+"id": "t13",
+"queue": "shipping",
+"reply": "Shipping",
+"pred": "shipping",
+"tokens": 177,
+"ms": 773.9585509989411
+},
+{
+"id": "t14",
+"queue": "shipping",
+"reply": "Shipping: delivery times, tracking, late",
+"pred": "shipping",
+"tokens": 165,
+"ms": 1151.1780930013629
+},
+{
+"id": "t15",
+"queue": "shipping",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 171,
+"ms": 687.72937200265
+},
+{
+"id": "t16",
+"queue": "shipping",
+"reply": "Shipping",
+"pred": "shipping",
+"tokens": 173,
+"ms": 694.7967990017787
+},
+{
+"id": "t17",
+"queue": "shipping",
+"reply": "The term \"exception\" typically refers to",
+"pred": null,
+"tokens": 169,
+"ms": 1209.4227289999253
+},
+{
+"id": "t18",
+"queue": "shipping",
+"reply": "Shipping",
+"pred": "shipping",
+"tokens": 170,
+"ms": 714.4388499982597
+},
+{
+"id": "t19",
+"queue": "shipping",
+"reply": "Shipping",
+"pred": "shipping",
+"tokens": 174,
+"ms": 762.542526001198
+},
+{
+"id": "t20",
+"queue": "shipping",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 189,
+"ms": 792.4216690007597
+},
+{
+"id": "t21",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 182,
+"ms": 763.8973350003653
+},
+{
+"id": "t22",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 176,
+"ms": 738.4012890033773
+},
+{
+"id": "t23",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 170,
+"ms": 715.8735740013071
+},
+{
+"id": "t24",
+"queue": "returns",
+"reply": "account",
+"pred": "account",
+"tokens": 173,
+"ms": 762.4854870009585
+},
+{
+"id": "t25",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 178,
+"ms": 784.9496809976699
+},
+{
+"id": "t26",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 176,
+"ms": 772.5736600004893
+},
+{
+"id": "t27",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 173,
+"ms": 734.9404640008288
+},
+{
+"id": "t28",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 174,
+"ms": 778.2143629992788
+},
+{
+"id": "t29",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 172,
+"ms": 724.5366869974532
+},
+{
+"id": "t30",
+"queue": "returns",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 176,
+"ms": 816.8583820006461
+},
+{
+"id": "t31",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 178,
+"ms": 771.5215550015273
+},
+{
+"id": "t32",
+"queue": "account",
+"reply": "account",
+"pred": "account",
+"tokens": 170,
+"ms": 736.3761060005345
+},
+{
+"id": "t33",
+"queue": "account",
+"reply": "Account",
+"pred": "account",
+"tokens": 170,
+"ms": 753.716084996995
+},
+{
+"id": "t34",
+"queue": "account",
+"reply": "Two-step verification",
+"pred": null,
+"tokens": 171,
+"ms": 1009.7639970008458
+},
+{
+"id": "t35",
+"queue": "account",
+"reply": "Account",
+"pred": "account",
+"tokens": 167,
+"ms": 728.8830549987324
+},
+{
+"id": "t36",
+"queue": "account",
+"reply": "Account",
+"pred": "account",
+"tokens": 174,
+"ms": 783.0460320001293
+},
+{
+"id": "t37",
+"queue": "account",
+"reply": "Account",
+"pred": "account",
+"tokens": 174,
+"ms": 766.1288039998908
+},
+{
+"id": "t38",
+"queue": "account",
+"reply": "To determine the number of reward points you",
+"pred": null,
+"tokens": 176,
+"ms": 1279.8242999997456
+},
+{
+"id": "t39",
+"queue": "account",
+"reply": "Two-step verification is typically configured through your",
+"pred": null,
+"tokens": 171,
+"ms": 1229.5089660001395
+},
+{
+"id": "t40",
+"queue": "account",
+"reply": "routing rule: account",
+"pred": "account",
+"tokens": 172,
+"ms": 1008.0585130017425
+},
+{
+"id": "t41",
+"queue": "tech_support",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 176,
+"ms": 751.677195999946
+},
+{
+"id": "t42",
+"queue": "tech_support",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 170,
+"ms": 738.5661050029739
+},
+{
+"id": "t43",
+"queue": "tech_support",
+"reply": "Tech_support",
+"pred": "tech_support",
+"tokens": 177,
+"ms": 903.8948679990426
+},
+{
+"id": "t44",
+"queue": "tech_support",
+"reply": "routing: tech_support",
+"pred": "tech_support",
+"tokens": 173,
+"ms": 1020.7650230004219
+},
+{
+"id": "t45",
+"queue": "tech_support",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 171,
+"ms": 983.2928930009075
+},
+{
+"id": "t46",
+"queue": "tech_support",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 171,
+"ms": 904.3168940006581
+},
+{
+"id": "t47",
+"queue": "tech_support",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 171,
+"ms": 784.4716110012087
+},
+{
+"id": "t48",
+"queue": "tech_support",
+"reply": "account",
+"pred": "account",
+"tokens": 171,
+"ms": 749.2916650007828
+},
+{
+"id": "t49",
+"queue": "tech_support",
+"reply": "Shipping",
+"pred": "shipping",
+"tokens": 169,
+"ms": 740.3305350017035
+},
+{
+"id": "t50",
+"queue": "tech_support",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 167,
+"ms": 798.7470339976426
+},
+{
+"id": "t51",
+"queue": "warranty",
+"reply": "warranty",
+"pred": "warranty",
+"tokens": 178,
+"ms": 938.5729280002124
+},
+{
+"id": "t52",
+"queue": "warranty",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 175,
+"ms": 894.1576580000401
+},
+{
+"id": "t53",
+"queue": "warranty",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 177,
+"ms": 809.5609030024207
+},
+{
+"id": "t54",
+"queue": "warranty",
+"reply": "warranty",
+"pred": "warranty",
+"tokens": 172,
+"ms": 872.5274499993247
+},
+{
+"id": "t55",
+"queue": "warranty",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 178,
+"ms": 727.5234519984224
+},
+{
+"id": "t56",
+"queue": "warranty",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 177,
+"ms": 836.6353740020713
+},
+{
+"id": "t57",
+"queue": "warranty",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 170,
+"ms": 764.0734930027975
+},
+{
+"id": "t58",
+"queue": "warranty",
+"reply": "Start by contacting the technical support team to",
+"pred": "tech_support",
+"tokens": 170,
+"ms": 1306.2828430010995
+},
+{
+"id": "t59",
+"queue": "warranty",
+"reply": "Returns",
+"pred": "returns",
+"tokens": 173,
+"ms": 839.3528640008299
+},
+{
+"id": "t60",
+"queue": "warranty",
+"reply": "Yes, we understand that the hinge crack",
+"pred": null,
+"tokens": 177,
+"ms": 1798.5338939979556
+}
+]

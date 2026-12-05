@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "APP_VERSION=v1 pytest -q tests/test_evals.py",
+  "out": "...                                                                              [100%]\n3 passed in 0.01s"
+ },
+ {
+  "cmd": "APP_VERSION=v2 pytest -q --tb=line tests/test_evals.py",
+  "out": ".F.                                                                              [100%]\n======================================= FAILURES =======================================\nE   AssertionError: out_of_scope: 50%, baseline 67%\n    assert 0.5 >= (0.667 - 0.05)\ntests/test_evals.py:24: AssertionError: out_of_scope: 50%, baseline 67%\n=============================== short test summary info ================================\nFAILED tests/test_evals.py::test_no_category_gets_worse[out_of_scope] - AssertionErro...\n1 failed, 2 passed in 0.01s"
+ },
+ {
+  "cmd": "../tools-bin/actionlint .github/workflows/evals.yml && echo \"actionlint: no problems found\"",
+  "out": "actionlint: no problems found"
+ }
+]

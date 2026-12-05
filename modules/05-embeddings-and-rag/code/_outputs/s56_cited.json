@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python cited.py",
+  "out": "Q: How much does CarePlus cost for a laptop?\n   A: CarePlus costs $149 for laptops and tablets.\n   cited: ['CarePlus protection']   check: ok\nQ: How many days do Gold members have to return a laptop?\n   A: 14 days\n   cited: ['Membership tiers']   check: FAIL: ['14'] not in the cited sources\nQ: How long do earbuds last with the case?\n   A: 8 hours with the charging case.\n   cited: ['Pulse earbuds']   check: ok\nQ: Who is the CEO of Northwind?\n   A: I can't find that in the Northwind help center.\n   cited: []   check: refused (no relevant source)"
+ }
+]

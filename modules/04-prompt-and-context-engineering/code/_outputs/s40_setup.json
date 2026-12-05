@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "echo $LOCAL_LLM",
+  "out": "http://127.0.0.1:8800"
+ },
+ {
+  "cmd": "pip list | grep -E \"^(openai|pydantic|tiktoken) \"",
+  "out": "openai             3.63.0\npydantic           2.14.4\ntiktoken           0.14.0"
+ }
+]

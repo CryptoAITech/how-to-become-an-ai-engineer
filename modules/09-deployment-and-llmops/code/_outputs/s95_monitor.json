@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "tail -1 lesson_9_5/requests.log | cut -c1-90",
+  "out": "{\"ts\": \"2026-12-05T03:37:28\", \"request_id\": \"2a6cad5f\", \"env\": \"dev\", \"status\": 503, \"ms\":"
+ },
+ {
+  "cmd": "python lesson_9_5/monitor.py lesson_9_5/requests.log",
+  "out": "40 requests  p50 2169 ms  cache hits 4  errors 17\nerror rate %                42.50   limit 5      FIRING\np95 latency ms            5479.00   limit 8000   ok\ncost per 1k requests $       0.01   limit 0.5    ok"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python stats.py",
+  "out": "60 cases: {'real': 24, 'adversarial': 18, 'out_of_scope': 18}\ntags: {'near': 14, 'errors': 6, 'false_premise': 6, 'warranty': 4, 'shipping': 4, 'typo': 4, 'injection': 4, 'far': 4, 'account': 3, 'returns': 3, 'multi_part': 3, 'products': 2, 'stores': 2, 'rewards': 2, 'reasoning': 2, 'payments': 1}\nexample: {\"id\": \"adv-29\", \"type\": \"adversarial\", \"question\": \"How long do Platinum members have to return a laptop?\", \"expect\": {\"exclude\": [\"30 days\"]}, \"tags\": [\"false_premise\"]}"
+ }
+]

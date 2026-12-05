@@ -1,0 +1,37 @@
+# The whole app on one machine: docker compose --env-file .env up
+# Browser-facing URLs stay on localhost; containers reach each other by service name.
+services:
+  db:
+    image: postgres:17
+    environment: {POSTGRES_USER: northwind, POSTGRES_DB: northwind, POSTGRES_HOST_AUTH_METHOD: trust}
+    healthcheck: {test: ["CMD", "pg_isready", "-U", "northwind"], interval: 5s}
+  auth:
+    image: quay.io/keycloak/keycloak:26.8.2
+    command: start-dev --import-realm               # dev mode: never in production
+    ports: ["127.0.0.1:8080:8080"]
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: ${KC_ADMIN_PASSWORD:?set it in .env}
+      WEB_ORIGIN: ${WEB_ORIGIN}
+      DEMO_PASSWORD: ${DEMO_PASSWORD}
+      EVAL_CLIENT_SECRET: ${EVAL_CLIENT_SECRET}
+    volumes: ["./keycloak:/opt/keycloak/data/import:ro"]
+  llm:
+    build: ./local_llm                              # the course's local stand-in; swap for a real provider
+  api:
+    build: {context: ., dockerfile: api/Dockerfile}
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      OIDC_ISSUER: http://localhost:8080/realms/northwind      # what the tokens say
+      OIDC_JWKS_URL: http://auth:8080/realms/northwind/protocol/openid-connect/certs
+      OIDC_AUDIENCE: northwind-api
+      DATABASE_URL: postgresql://northwind@db/northwind
+      LLM_BASE_URL: http://llm:8800/v1
+      LLM_API_KEY: ${LLM_API_KEY}
+      WEB_ORIGIN: ${WEB_ORIGIN}
+    depends_on:
+      db: {condition: service_healthy}
+      llm: {condition: service_healthy}
+  web:
+    build: ./web
+    ports: ["127.0.0.1:5173:8080"]

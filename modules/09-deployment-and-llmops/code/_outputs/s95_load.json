@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python lesson_9_5/load_test.py",
+  "out": "10 requests sent  {200: 10}\n20 requests sent  {200: 20}\n30 requests sent  {200: 20, 503: 10}\n40 requests sent  {200: 23, 503: 17}"
+ },
+ {
+  "cmd": "curl -s localhost:8080/metrics | grep -E \"^app_(requests_total|cost_usd_total|cache_total)\"",
+  "out": "app_requests_total{status=\"200\"} 23.0\napp_requests_total{status=\"503\"} 17.0\napp_cost_usd_total 0.00037559999999999997\napp_cache_total{result=\"miss\"} 19.0\napp_cache_total{result=\"hit\"} 4.0"
+ }
+]

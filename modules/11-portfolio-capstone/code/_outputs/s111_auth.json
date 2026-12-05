@@ -1,0 +1,18 @@
+[
+ {
+  "cmd": "curl -s -i localhost:8000/me/usage | sed -n \"1p;\\$p\"; echo",
+  "out": "HTTP/1.1 401 Unauthorized\n{\"detail\":\"sign in first\"}"
+ },
+ {
+  "cmd": "curl -s -H \"Authorization: Bearer not.a.token\" localhost:8000/me/usage; echo",
+  "out": "{\"detail\":\"invalid token\"}"
+ },
+ {
+  "cmd": "T=$(scripts/token.sh)   # a real token from Keycloak (the eval client)",
+  "out": ""
+ },
+ {
+  "cmd": "curl -s -H \"Authorization: Bearer $T\" localhost:8000/me/usage | jq -c \"{plan, requests_used}\"",
+  "out": "{\"plan\":\"eval\",\"requests_used\":60}"
+ }
+]

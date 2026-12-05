@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python sdk.py",
+  "out": "ToolCallItem\nToolCallOutputItem\nMessageOutputItem\nA: Your order A-1042 has been shipped on December 7, 2026. The total cost of your\n   order is $1199.00."
+ }
+]

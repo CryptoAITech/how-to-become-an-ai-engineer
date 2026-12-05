@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_8_2/lora_params.py",
+  "out": "base model: 494M weights, all frozen\nr=8  on 2 layer types:  0.54M trainable = 0.11%\nr=16 on 4 layer types:  2.16M trainable = 0.44%\nr=16 on 7 layer types:  8.80M trainable = 1.78%"
+ }
+]

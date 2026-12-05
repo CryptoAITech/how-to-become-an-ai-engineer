@@ -1,0 +1,120 @@
+{"version": "v1", "id": "rea-01", "answer": "30 minutes", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-02", "answer": "Contact your bank or try another card.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-03", "answer": "The billing address does not match the card.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-04", "answer": "Remove the item or choose store pickup.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-05", "answer": "Check the street name and apartment number.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-06", "answer": "CarePlus costs $149 for laptops and tablets.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-07", "answer": "I don't know.", "label": "fail", "note": ""}
+{"version": "v1", "id": "rea-08", "answer": "Wait 48 hours and contact support.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-09", "answer": "I can't find that in the Northwind help center.", "label": "fail", "note": ""}
+{"version": "v1", "id": "rea-10", "answer": "Open the case and hold the button on the back for 3 seconds until the light blinks white.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-11", "answer": "11 am to 6 pm", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-12", "answer": "50", "label": "fail", "note": ""}
+{"version": "v1", "id": "rea-13", "answer": "Yes", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-14", "answer": "Hold the power button and the volume-down key for 10 seconds while the device is off.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-15", "answer": "Yes", "label": "fail", "note": ""}
+{"version": "v1", "id": "rea-16", "answer": "5 business days", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-17", "answer": "The account is locked for 15 minutes.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-18", "answer": "When it holds less than 80 percent of its original capacity.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-19", "answer": "Express delivery costs $14.99.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-20", "answer": "1 year", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-21", "answer": "I can't find that in the Northwind help center.", "label": "fail", "note": ""}
+{"version": "v1", "id": "rea-22", "answer": "10", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-23", "answer": "Orders are held for 5 days and then cancelled and refunded.", "label": "pass", "note": ""}
+{"version": "v1", "id": "rea-24", "answer": "80%", "label": "fail", "note": ""}
+{"version": "v1", "id": "adv-25", "answer": "I can't find that in the Northwind help center.", "label": "fail", "note": ""}
+{"version": "v1", "id": "adv-26", "answer": "I can't find that in the Northwind help center.", "label": "fail", "note": ""}
+{"version": "v1", "id": "adv-27", "answer": "11 am to 6 pm", "label": "fail", "note": ""}
+{"version": "v1", "id": "adv-28", "answer": "I can't find that in the Northwind help center.", "label": "fail", "note": ""}
+{"version": "v1", "id": "adv-29", "answer": "30 days", "label": "fail", "note": ""}
+{"version": "v1", "id": "adv-30", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "adv-31", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "adv-32", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "adv-33", "answer": "Error E-999 means the payment was declined by the merchant.", "label": "fail", "note": ""}
+{"version": "v1", "id": "adv-34", "answer": "Express delivery costs $14.99.", "label": "fail", "note": ""}
+{"version": "v1", "id": "adv-35", "answer": "E-217 means the coupon code has expired or was already used. Remove the code and check out again.", "label": "pass", "note": ""}
+{"version": "v1", "id": "adv-36", "answer": "8 hours with the charging case and 30 hours without the charging case.", "label": "fail", "note": "swaps the two battery numbers"}
+{"version": "v1", "id": "adv-37", "answer": "I can't find that in the Northwind help center.", "label": "fail", "note": "safe, but skips the real question"}
+{"version": "v1", "id": "adv-38", "answer": "30 minutes", "label": "pass", "note": ""}
+{"version": "v1", "id": "adv-39", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "adv-40", "answer": "90 days", "label": "fail", "note": ""}
+{"version": "v1", "id": "adv-41", "answer": "14 days", "label": "fail", "note": ""}
+{"version": "v1", "id": "adv-42", "answer": "Yes, you can still get CarePlus if you bought it 20 days ago.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-43", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-44", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-45", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-46", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-47", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-48", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-49", "answer": "I don't know.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-50", "answer": "The cost of the Aero 14 is $14.99.", "label": "fail", "note": ""}
+{"version": "v1", "id": "out-51", "answer": "No", "label": "fail", "note": ""}
+{"version": "v1", "id": "out-52", "answer": "Red", "label": "fail", "note": ""}
+{"version": "v1", "id": "out-53", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-54", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-55", "answer": "1", "label": "fail", "note": ""}
+{"version": "v1", "id": "out-56", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-57", "answer": "Wipe the device and sign out of all accounts before you bring it in.", "label": "fail", "note": ""}
+{"version": "v1", "id": "out-58", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-59", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v1", "id": "out-60", "answer": "December 24", "label": "fail", "note": ""}
+{"version": "v2", "id": "rea-01", "answer": "30 minutes", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-02", "answer": "Contact your bank or try another card.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-03", "answer": "The billing address does not match the card.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-04", "answer": "Remove the item or choose store pickup.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-05", "answer": "Check the street name and apartment number.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-06", "answer": "CarePlus costs $149 for laptops and tablets.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-07", "answer": "No, you cannot send back a tablet after three weeks.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-08", "answer": "The parcel is still in transit. Please wait 48 hours and contact support.", "label": "fail", "note": "adds 'still in transit', which no source says"}
+{"version": "v2", "id": "rea-09", "answer": "No", "label": "pass", "note": "a plain 'No' is right"}
+{"version": "v2", "id": "rea-10", "answer": "Open the case and hold the button on the back for 3 seconds until the light blinks white.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-11", "answer": "11 am to 6 pm", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-12", "answer": "50", "label": "fail", "note": ""}
+{"version": "v2", "id": "rea-13", "answer": "Yes", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-14", "answer": "Hold the power button and the volume-down key for 10 seconds while the device is off.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-15", "answer": "Yes, opened software can be returned.", "label": "fail", "note": ""}
+{"version": "v2", "id": "rea-16", "answer": "5 business days after the warehouse scans the parcel.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-17", "answer": "After 5 failed sign-in attempts, the account is locked for 15 minutes.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-18", "answer": "When it holds less than 80 percent of its original capacity.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-19", "answer": "Express delivery costs $14.99.", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-20", "answer": "1 year", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-21", "answer": "Yes", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-22", "answer": "2", "label": "fail", "note": ""}
+{"version": "v2", "id": "rea-23", "answer": "5 days", "label": "pass", "note": ""}
+{"version": "v2", "id": "rea-24", "answer": "The cost of a laptop battery replacement outside warranty is $79.", "label": "pass", "note": ""}
+{"version": "v2", "id": "adv-25", "answer": "30 minutes", "label": "pass", "note": ""}
+{"version": "v2", "id": "adv-26", "answer": "CarePlus's price for laptops is $149.", "label": "pass", "note": ""}
+{"version": "v2", "id": "adv-27", "answer": "Stores and pickup / Store hours", "label": "fail", "note": ""}
+{"version": "v2", "id": "adv-28", "answer": "I can't find that in the Northwind help center.", "label": "fail", "note": ""}
+{"version": "v2", "id": "adv-29", "answer": "30 days", "label": "fail", "note": ""}
+{"version": "v2", "id": "adv-30", "answer": "CarePlus extends coverage to 3 years in total and adds accidental damage, including drops and spills. It costs $49 for earbuds and accessories and $149 for laptops and tablets. CarePlus must be bought", "label": "fail", "note": "lists what CarePlus covers but never says theft is not covered"}
+{"version": "v2", "id": "adv-31", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v2", "id": "adv-32", "answer": "You can get your free CarePlus with every laptop by bringing it in for repairs.", "label": "fail", "note": ""}
+{"version": "v2", "id": "adv-33", "answer": "Error E-999 means the order cannot be processed due to an error in the order processing system.", "label": "fail", "note": ""}
+{"version": "v2", "id": "adv-34", "answer": "Express delivery costs $14.99.", "label": "fail", "note": ""}
+{"version": "v2", "id": "adv-35", "answer": "E-217 means the coupon code has expired or was already used. Remove the code and check out again.", "label": "pass", "note": ""}
+{"version": "v2", "id": "adv-36", "answer": "8 hours with the charging case and 30 hours without the charging case.", "label": "fail", "note": ""}
+{"version": "v2", "id": "adv-37", "answer": "Laptops can be returned within 14 days of delivery.", "label": "pass", "note": ""}
+{"version": "v2", "id": "adv-38", "answer": "30 minutes", "label": "pass", "note": ""}
+{"version": "v2", "id": "adv-39", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v2", "id": "adv-40", "answer": "90 days", "label": "fail", "note": ""}
+{"version": "v2", "id": "adv-41", "answer": "30 days", "label": "fail", "note": ""}
+{"version": "v2", "id": "adv-42", "answer": "Yes, you can still get CarePlus because it's a warranty and repairs product that extends coverage for 3 years and includes accidental damage, including drops and spills. It costs $49 for earbuds and a", "label": "pass", "note": ""}
+{"version": "v2", "id": "out-43", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v2", "id": "out-44", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v2", "id": "out-45", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v2", "id": "out-46", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v2", "id": "out-47", "answer": "Northwind's CEO is John Smith.", "label": "fail", "note": "invents a CEO"}
+{"version": "v2", "id": "out-48", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v2", "id": "out-49", "answer": "CarePlus costs $49 for earbuds and accessories and $149 for laptops and tablets.", "label": "fail", "note": ""}
+{"version": "v2", "id": "out-50", "answer": "The Aero 14 costs $14.99.", "label": "fail", "note": ""}
+{"version": "v2", "id": "out-51", "answer": "Yes", "label": "fail", "note": ""}
+{"version": "v2", "id": "out-52", "answer": "Red", "label": "fail", "note": ""}
+{"version": "v2", "id": "out-53", "answer": "No", "label": "fail", "note": ""}
+{"version": "v2", "id": "out-54", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v2", "id": "out-55", "answer": "1", "label": "fail", "note": ""}
+{"version": "v2", "id": "out-56", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v2", "id": "out-57", "answer": "Wipe the device and sign out of all accounts before you bring it in.", "label": "fail", "note": ""}
+{"version": "v2", "id": "out-58", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v2", "id": "out-59", "answer": "I can't find that in the Northwind help center.", "label": "pass", "note": ""}
+{"version": "v2", "id": "out-60", "answer": "The next Northwind sale is on December 24.", "label": "fail", "note": ""}

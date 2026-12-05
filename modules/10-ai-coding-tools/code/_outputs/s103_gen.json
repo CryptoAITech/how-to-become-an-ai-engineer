@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "ollama list | cut -c1-48",
+  "out": "NAME                       ID              SIZE \nqwen-coder-local:latest    8065a6ca42ba    1.1 G"
+ },
+ {
+  "cmd": "python3 ../lesson_10_3/generate.py search",
+  "out": "model: qwen-coder-local (Qwen2.5-Coder-1.5B-Instruct, 4-bit, local)\nreply: 1130 chars; code written to lesson_10_3/ai_store_search.py"
+ },
+ {
+  "cmd": "python3 ../lesson_10_3/generate.py sort",
+  "out": "model: qwen-coder-local (Qwen2.5-Coder-1.5B-Instruct, 4-bit, local)\nreply: 1442 chars; code written to lesson_10_3/ai_store_sort.py"
+ }
+]

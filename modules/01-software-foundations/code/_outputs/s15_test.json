@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python -m pytest -q",
+  "out": "...                                                                              [100%]\n3 passed in 0.25s"
+ }
+]

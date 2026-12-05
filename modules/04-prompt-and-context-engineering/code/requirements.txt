@@ -1,0 +1,10 @@
+# Packages used in Module 4 (recorded with Python 3.13.5).
+# Same local-server stack as Module 3; you can also reuse that module's virtual environment.
+openai
+pydantic
+tiktoken
+torch
+transformers
+fastapi
+uvicorn
+pytest

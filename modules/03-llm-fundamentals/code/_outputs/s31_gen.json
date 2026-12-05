@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python generate.py",
+  "out": "1 'The capital of France is Paris'\n2 'The capital of France is Paris.'\n3 'The capital of France is Paris. It'\n4 'The capital of France is Paris. It is'\n5 'The capital of France is Paris. It is the'\n6 'The capital of France is Paris. It is the largest'\n7 'The capital of France is Paris. It is the largest city'\n8 'The capital of France is Paris. It is the largest city in'"
+ }
+]

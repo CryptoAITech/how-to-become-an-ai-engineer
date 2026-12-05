@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "docker --version",
+  "out": "Docker version 26.1.5+dfsg1, build a72d7cd"
+ },
+ {
+  "cmd": "docker compose version",
+  "out": "Docker Compose version 2.26.1-4"
+ },
+ {
+  "cmd": "pip list | grep -E \"^(fastapi|uvicorn|prometheus.client) \"",
+  "out": "fastapi                                  0.165.1\nprometheus_client                        0.26.0\nuvicorn                                  0.55.0"
+ }
+]

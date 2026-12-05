@@ -1,0 +1,30 @@
+[
+ {
+  "cmd": "uvicorn app.main:app --port 8000   # (running in another terminal)",
+  "out": "INFO:     Started server process [859933]\nINFO:     Waiting for application startup.\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)"
+ },
+ {
+  "cmd": "curl -s localhost:8000/health",
+  "out": "{\"status\":\"ok\"}"
+ },
+ {
+  "cmd": "curl -s --json '{\"text\": \"ship small APIs\"}' localhost:8000/notes",
+  "out": "{\"id\":1,\"text\":\"ship small APIs\",\"words\":3}"
+ },
+ {
+  "cmd": "curl -s localhost:8000/notes/1",
+  "out": "{\"id\":1,\"text\":\"ship small APIs\",\"words\":3}"
+ },
+ {
+  "cmd": "curl -s localhost:8000/notes/42",
+  "out": "{\"detail\":\"note not found\"}"
+ },
+ {
+  "cmd": "curl -s -o /dev/null -w \"%{http_code}\\n\" --json '{\"text\": \"\"}' localhost:8000/notes",
+  "out": "422"
+ },
+ {
+  "cmd": "python show_docs.py",
+  "out": "{'title': 'Notes API', 'version': '0.1.0'}\n['/health', '/notes', '/notes/{note_id}']"
+ }
+]

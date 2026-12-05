@@ -1,0 +1,16 @@
+# Module 9 code (tested with these versions on the machine used to record the course). torch: the CPU build is enough.
+# The API container uses requirements-app.txt (a subset of this list).
+fastapi==0.165.1
+uvicorn==0.55.0
+openai==3.63.0
+pydantic==2.14.4
+numpy==2.5.5
+rank-bm25==0.2.2
+sentence-transformers==6.3.0
+torch==2.15.0
+prometheus-client==0.26.0
+httpx==0.29.0
+# local stand-in LLM server (local_llm/server.py) and lesson_9_4 routing eval
+transformers==5.26.0
+accelerate==1.16.0
+# tools used outside pip (installed separately): Docker Engine + Compose v2, Ollama, actionlint, gcloud CLI (only for deploy/cloudrun.sh, NOT run)

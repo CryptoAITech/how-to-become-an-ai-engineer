@@ -1,0 +1,5 @@
+# Module 10 review tools (code/.venv)
+pytest==9.2.0
+ruff==0.17.6
+bandit==1.9.4
+detect-secrets==1.5.0

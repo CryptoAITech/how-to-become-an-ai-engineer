@@ -1,0 +1,13 @@
+# Packages used in Module 3 (recorded with Python 3.13).
+# SDK + tokenizer + schema lessons
+openai
+anthropic
+google-genai
+tiktoken
+pydantic
+# lesson 3.1 next-token demos and the local stand-in server
+torch
+transformers
+fastapi
+uvicorn
+pytest

@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python hit_rate.py",
+  "out": "fixed 20 tokens   hit@1  9/18   hit@3 15/18\nfixed 60 tokens   hit@1 15/18   hit@3 18/18\nfixed 250 tokens  hit@1 15/18   hit@3 18/18\nby heading        hit@1 16/18   hit@3 18/18"
+ }
+]

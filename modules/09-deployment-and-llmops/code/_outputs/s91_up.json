@@ -1,0 +1,22 @@
+[
+ {
+  "cmd": "docker compose up -d --wait 2>/dev/null",
+  "out": ""
+ },
+ {
+  "cmd": "docker compose ps --format \"{{.Service}}  {{.Status}}\"",
+  "out": "api  Up 10 seconds (healthy)\nllm  Up 21 seconds (healthy)"
+ },
+ {
+  "cmd": "curl -s localhost:8080/health; echo",
+  "out": "{\"status\":\"ok\",\"env\":\"dev\"}"
+ },
+ {
+  "cmd": "./ask.sh \"How long is a password reset link valid?\"",
+  "out": "{\n  \"answer\": \"30 minutes\",\n  \"source\": 1,\n  \"model\": \"qwen2.5-0.5b-instruct\",\n  \"cached\": null\n}"
+ },
+ {
+  "cmd": "docker compose logs api | grep request_id | tail -1 | cut -c1-96",
+  "out": "api-1  | {\"ts\": \"2026-12-05T09:41:33\", \"request_id\": \"cf5055f5\", \"env\": \"dev\", \"status\": 200"
+ }
+]

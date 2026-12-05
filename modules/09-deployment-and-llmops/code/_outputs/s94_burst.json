@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_9_4/burst.py",
+  "out": "alice  request 1: 200\nalice  request 2: 200\nalice  request 3: 200\nalice  request 4: 200\nalice  request 5: 200\nalice  request 6: 429  Retry-After: 2 s\nalice  request 7: 429  Retry-After: 2 s\nbob    request 1: 200\nbob    request 2: 200"
+ }
+]

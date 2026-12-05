@@ -1,0 +1,18 @@
+[
+ {
+  "cmd": "T=.claude/hooks/tests; jq -c .tool_input $T/edit_env.json",
+  "out": "{\"file_path\":\".env\"}"
+ },
+ {
+  "cmd": "python3 .claude/hooks/protect.py < $T/edit_env.json; echo \"exit $?\"",
+  "out": "Blocked: .env is protected. Ask the human.\nexit 2"
+ },
+ {
+  "cmd": "python3 .claude/hooks/protect.py < $T/edit_store.json; echo \"exit $?\"",
+  "out": "exit 0"
+ },
+ {
+  "cmd": "bash .claude/hooks/lint.sh < $T/wrote_bad.json 2>&1 | cut -c1-88; echo \"exit ${PIPESTATUS[0]}\"",
+  "out": "bad_example.py:1:8: F401 [*] `os` imported but unused\nbad_example.py:5:25: S608 Possible SQL injection vector through string-based query const\nexit 2"
+ }
+]

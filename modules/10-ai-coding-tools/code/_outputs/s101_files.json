@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "git ls-files | grep -E \"^(AGENTS|CLAUDE)|^\\.claude|^\\.cursor|^plans\"",
+  "out": ".claude/agents/security-reviewer.md\n.claude/hooks/lint.sh\n.claude/hooks/protect.py\n.claude/hooks/tests/bad_example.py\n.claude/hooks/tests/edit_env.json\n.claude/hooks/tests/edit_store.json\n.claude/hooks/tests/wrote_bad.json\n.claude/settings.json\n.cursor/rules/python-sql.mdc\nAGENTS.md\nCLAUDE.md\nplans/search-feature.md"
+ },
+ {
+  "cmd": "wc -l AGENTS.md CLAUDE.md",
+  "out": " 16 AGENTS.md\n 10 CLAUDE.md\n 26 total"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_8_3/prepare.py",
+  "out": "<|im_start|>system\nRoute this Northwind support ticket. Reply with the queue name only.<|im_end|>\n<|im_start|>user\nmy laptop won't turn on<|im_end|>\n<|im_start|>assistant\n[tech][_support][<|im_end|>]\n36 tokens, 3 graded"
+ }
+]

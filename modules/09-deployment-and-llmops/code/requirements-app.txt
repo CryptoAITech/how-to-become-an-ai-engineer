@@ -1,0 +1,10 @@
+# What the API container installs (torch: the CPU build, from the PyTorch index).
+fastapi==0.165.1
+uvicorn==0.55.0
+openai==3.63.0
+pydantic==2.14.4
+numpy==2.5.5
+rank-bm25==0.2.2
+sentence-transformers==6.3.0
+torch==2.15.0
+prometheus-client==0.26.0

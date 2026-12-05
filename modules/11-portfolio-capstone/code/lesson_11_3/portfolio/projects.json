@@ -1,0 +1,20 @@
+[
+  {"name": "Northwind Chat", "repo": "northwind-chat", "tag": "Project 5 · full-stack",
+   "what": "Sign-in, streaming answers with sources, per-user limits and cost per request.",
+   "proof": ["39/60 on a 60-case eval set", "$0.021 per 1,000 requests", "p95 first token 358 ms"]},
+  {"name": "Help-center RAG", "repo": "help-center-rag", "tag": "Project 1 · RAG",
+   "what": "Hybrid search, reranking, a citation on every answer, refusals for out-of-scope questions.",
+   "proof": ["hit rate + groundedness report", "one-command docker compose"]},
+  {"name": "Research agent", "repo": "research-agent", "tag": "Project 2 · agents",
+   "what": "Three tools behind an allowlist, step and token budgets, human approval for any write.",
+   "proof": ["saved failure traces", "hard stop at the budget"]},
+  {"name": "Eval harness", "repo": "eval-harness", "tag": "Project 3 · evals",
+   "what": "Real, adversarial and out-of-scope cases; code checks plus a calibrated LLM judge.",
+   "proof": ["judge agreement measured on hand labels", "CI fails on regressions"]},
+  {"name": "MCP server", "repo": "mcp-server", "tag": "Project 4 · MCP",
+   "what": "Exposes a real API as three documented tools to any MCP client.",
+   "proof": ["works from an MCP client", "input validation + rate limits"]},
+  {"name": "Fine-tune vs RAG", "repo": "finetune-vs-rag", "tag": "Project 6 · fine-tuning",
+   "what": "A LoRA fine-tune of a small model against prompting and RAG on the same eval set.",
+   "proof": ["one results table", "says when the fine-tune does not win"]}
+]

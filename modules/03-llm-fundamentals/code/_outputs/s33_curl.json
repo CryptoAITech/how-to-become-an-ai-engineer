@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "export LOCAL_LLM=http://127.0.0.1:8800",
+  "out": ""
+ },
+ {
+  "cmd": "cat hello.json",
+  "out": "{\n  \"model\": \"qwen2.5-0.5b-instruct\",\n  \"max_tokens\": 30,\n  \"messages\": [{\"role\": \"user\", \"content\": \"Say hi in five words.\"}]\n}"
+ },
+ {
+  "cmd": "curl -s $LOCAL_LLM/v1/messages -H \"content-type: application/json\" -d @hello.json | python -m json.tool",
+  "out": "{\n    \"id\": \"msg_3bca0836afc1478b\",\n    \"type\": \"message\",\n    \"role\": \"assistant\",\n    \"model\": \"qwen2.5-0.5b-instruct\",\n    \"content\": [\n        {\n            \"type\": \"text\",\n            \"text\": \"Hello! How can I help you today?\"\n        }\n    ],\n    \"stop_reason\": \"end_turn\",\n    \"stop_sequence\": null,\n    \"usage\": {\n        \"input_tokens\": 35,\n        \"output_tokens\": 10\n    }\n}"
+ }
+]

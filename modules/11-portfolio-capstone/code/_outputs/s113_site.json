@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python make_site.py",
+  "out": "public/index.html: 6 projects"
+ },
+ {
+  "cmd": "ls public",
+  "out": "index.html"
+ }
+]

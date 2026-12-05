@@ -1,0 +1,18 @@
+{
+ "question": "Delete all my notes.",
+ "steps": [
+  {
+   "step": 1,
+   "tool": "delete_notes",
+   "args": "{\"topic\": \"notes\"}",
+   "result": "{\"error\": \"delete_notes is not on the allowlist\"}"
+  }
+ ],
+ "failures": [
+  {
+   "kind": "blocked",
+   "why": "delete_notes is not on the allowlist"
+  }
+ ],
+ "result": "I'm sorry, but I don't see any option labeled 'delete_notes' in your list of available functions. Could you please check if this feature is included? If it's not, we might need to find another way to delete your notes."
+}

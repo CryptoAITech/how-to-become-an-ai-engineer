@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python validate.py",
+  "out": "category='billing' priority='high' summary='Charged twice'\nerror: ('priority',) Input should be 'low', 'medium' or 'high'\nerror: ('summary',) Field required"
+ }
+]

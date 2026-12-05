@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python kit.py why-rag",
+  "out": "Q: Why RAG and not fine-tuning?\n1 Frame:    answers must use current help-center facts and cite them.\n2 Evidence: same 60 questions (Module 8): base model 9,\n            fine-tuned on 100 Q&A pairs 23, RAG 39.\n3 Failure:  the fine-tune said PayPal is not accepted and invented a phone number.\n4 Decision: RAG for facts that change; update a document, not the weights.\n5 Tradeoff: for a fixed set of labels, fine-tuning won (Module 8):\n            LoRA 53/60 vs 42/60 with retrieved examples."
+ }
+]

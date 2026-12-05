@@ -1,0 +1,5 @@
+# Qwen2.5-Coder-1.5B-Instruct, 4-bit GGUF from Hugging Face, run locally with Ollama.
+# Weights are not in this repo. Download the GGUF next to this file, or run: ollama pull qwen2.5-coder:1.5b
+FROM ./qwen2.5-coder-1.5b-instruct-q4_k_m.gguf
+PARAMETER temperature 0
+PARAMETER num_ctx 4096

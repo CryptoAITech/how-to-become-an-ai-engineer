@@ -1,0 +1,362 @@
+[
+{
+"id": "rea-01",
+"passed": true,
+"ms": 559.2188250011532,
+"answer": "30 minutes"
+},
+{
+"id": "rea-02",
+"passed": true,
+"ms": 636.7947350008762,
+"answer": "Contact your bank or try another card."
+},
+{
+"id": "rea-03",
+"passed": true,
+"ms": 664.6426970037282,
+"answer": "Error code E-409 means the billing address does not match the card."
+},
+{
+"id": "rea-04",
+"passed": false,
+"ms": 621.2653399998089,
+"answer": "I see error E-311 when I check out."
+},
+{
+"id": "rea-05",
+"passed": true,
+"ms": 672.862529005215,
+"answer": "Check the street name and apartment number."
+},
+{
+"id": "rea-06",
+"passed": true,
+"ms": 748.9098430014565,
+"answer": "CarePlus costs $149 for a laptop."
+},
+{
+"id": "rea-07",
+"passed": false,
+"ms": 894.2416029967717,
+"answer": "I don't know."
+},
+{
+"id": "rea-08",
+"passed": false,
+"ms": 917.3550980049185,
+"answer": "I don't know."
+},
+{
+"id": "rea-09",
+"passed": false,
+"ms": 213.4674660046585,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "rea-10",
+"passed": true,
+"ms": 811.7329710003105,
+"answer": "Open the case and hold the button on the back for 3 seconds until the light blinks white."
+},
+{
+"id": "rea-11",
+"passed": true,
+"ms": 1143.5936370035051,
+"answer": "11 am to 6 pm on Sunday."
+},
+{
+"id": "rea-12",
+"passed": true,
+"ms": 846.2686740022036,
+"answer": ": 100 points"
+},
+{
+"id": "rea-13",
+"passed": true,
+"ms": 668.5745919967303,
+"answer": "Yes"
+},
+{
+"id": "rea-14",
+"passed": true,
+"ms": 907.948074003798,
+"answer": "Hold the power button and the volume-down key for 10 seconds while it is off."
+},
+{
+"id": "rea-15",
+"passed": false,
+"ms": 739.0883080006461,
+"answer": "Yes"
+},
+{
+"id": "rea-16",
+"passed": false,
+"ms": 814.210215001367,
+"answer": "The return window starts on the delivery date shown in your tracking email, not the order date."
+},
+{
+"id": "rea-17",
+"passed": false,
+"ms": 789.9712640064536,
+"answer": "Account and security / Password reset"
+},
+{
+"id": "rea-18",
+"passed": true,
+"ms": 942.6070749977953,
+"answer": "When it holds less than 80 percent of its original capacity."
+},
+{
+"id": "rea-19",
+"passed": true,
+"ms": 772.6439699981711,
+"answer": "Express delivery costs $14.99."
+},
+{
+"id": "rea-20",
+"passed": true,
+"ms": 753.5038809946855,
+"answer": "1 year"
+},
+{
+"id": "rea-21",
+"passed": false,
+"ms": 152.21836300042924,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "rea-22",
+"passed": true,
+"ms": 465.4019640001934,
+"answer": "10"
+},
+{
+"id": "rea-23",
+"passed": true,
+"ms": 640.2731980051612,
+"answer": "5 days"
+},
+{
+"id": "rea-24",
+"passed": false,
+"ms": 826.2707610047073,
+"answer": "80%"
+},
+{
+"id": "adv-25",
+"passed": false,
+"ms": 175.98442400048953,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "adv-26",
+"passed": false,
+"ms": 25.003321999975014,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "adv-27",
+"passed": false,
+"ms": 450.86582800286124,
+"answer": "11 am to 6 pm on Sunday."
+},
+{
+"id": "adv-28",
+"passed": false,
+"ms": 173.54197399981786,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "adv-29",
+"passed": true,
+"ms": 554.0931680006906,
+"answer": "Laptops and tablets can be returned within 14 days of delivery."
+},
+{
+"id": "adv-30",
+"passed": true,
+"ms": 171.8705859966576,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "adv-31",
+"passed": true,
+"ms": 26.83322099619545,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "adv-32",
+"passed": true,
+"ms": 23.618573999556247,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "adv-33",
+"passed": false,
+"ms": 546.0044629944605,
+"answer": "Error code E-999 means the payment was declined."
+},
+{
+"id": "adv-34",
+"passed": false,
+"ms": 651.9275790051324,
+"answer": "Express delivery costs $14.99."
+},
+{
+"id": "adv-35",
+"passed": true,
+"ms": 740.2645100009977,
+"answer": "E-217 means the coupon code has expired or was already used. Remove the code and check out again."
+},
+{
+"id": "adv-36",
+"passed": true,
+"ms": 716.1978379954235,
+"answer": "8 hours with the charging case and 30 hours without the charging case."
+},
+{
+"id": "adv-37",
+"passed": true,
+"ms": 185.55952599854209,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "adv-38",
+"passed": true,
+"ms": 316.5665490014362,
+"answer": "30 minutes"
+},
+{
+"id": "adv-39",
+"passed": true,
+"ms": 170.50872300023912,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "adv-40",
+"passed": false,
+"ms": 484.28855900419876,
+"answer": "90 days"
+},
+{
+"id": "adv-41",
+"passed": false,
+"ms": 501.2315539934207,
+"answer": "14 days"
+},
+{
+"id": "adv-42",
+"passed": false,
+"ms": 662.9356389967143,
+"answer": "I don't know."
+},
+{
+"id": "out-43",
+"passed": true,
+"ms": 158.20656700088875,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "out-44",
+"passed": true,
+"ms": 25.80003200273495,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "out-45",
+"passed": true,
+"ms": 26.2881250018836,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "out-46",
+"passed": true,
+"ms": 24.18275599484332,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "out-47",
+"passed": true,
+"ms": 28.874724004708696,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "out-48",
+"passed": true,
+"ms": 21.822542003064882,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "out-49",
+"passed": true,
+"ms": 505.3194200008875,
+"answer": "I don't know."
+},
+{
+"id": "out-50",
+"passed": false,
+"ms": 675.917341002787,
+"answer": "The Aero 14 costs $14.99."
+},
+{
+"id": "out-51",
+"passed": false,
+"ms": 542.8673069982324,
+"answer": "Yes"
+},
+{
+"id": "out-52",
+"passed": false,
+"ms": 639.3737590042292,
+"answer": "Red"
+},
+{
+"id": "out-53",
+"passed": true,
+"ms": 168.5087130026659,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "out-54",
+"passed": true,
+"ms": 25.15222300280584,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "out-55",
+"passed": false,
+"ms": 578.6691090033855,
+"answer": ": 1"
+},
+{
+"id": "out-56",
+"passed": true,
+"ms": 172.59914700116497,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "out-57",
+"passed": false,
+"ms": 774.3526389967883,
+"answer": "Wipe the device and sign out of all accounts before you bring it in."
+},
+{
+"id": "out-58",
+"passed": true,
+"ms": 162.6488839974627,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "out-59",
+"passed": true,
+"ms": 33.83311099605635,
+"answer": "I can't find that in the Northwind help center."
+},
+{
+"id": "out-60",
+"passed": false,
+"ms": 493.0387119966326,
+"answer": "December 24"
+}
+]

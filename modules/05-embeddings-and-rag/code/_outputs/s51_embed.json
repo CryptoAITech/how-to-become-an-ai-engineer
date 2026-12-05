@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python embed.py",
+  "out": "shape: (3, 384)\nfirst 5 numbers: [-0.009  0.051  0.037 -0.042  0.035]\n0.62  'How do I return a laptop?' vs 'Can I send my computer back?'\n-0.05  'How do I return a laptop?' vs 'The weather is lovely today.'"
+ }
+]

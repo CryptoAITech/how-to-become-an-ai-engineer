@@ -1,0 +1,3 @@
+# Packages used in Module 2 (recorded with numpy 2.5.5, Python 3.13).
+numpy
+pytest

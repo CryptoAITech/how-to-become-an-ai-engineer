@@ -1,0 +1,60 @@
+{"id": "t01", "ticket": "Hello, my bank statement shows two identical payments to Northwind on the 3rd but I only placed one order.", "queue": "billing"}
+{"id": "t02", "ticket": "Checkout keeps rejecting my Mastercard even though it works everywhere else.", "queue": "billing"}
+{"id": "t03", "ticket": "I'm a small business, can you send me a VAT invoice for the three monitors?", "queue": "billing"}
+{"id": "t04", "ticket": "Your site took the money but my order page still says awaiting payment.", "queue": "billing"}
+{"id": "t05", "ticket": "The discount code from your newsletter gives an 'invalid code' message.", "queue": "billing"}
+{"id": "t06", "ticket": "I bought headphones for $129 and today they're $99. Do you refund the difference?", "queue": "billing"}
+{"id": "t07", "ticket": "There's a $14.99 charge I don't understand on my last order.", "queue": "billing"}
+{"id": "t08", "ticket": "Can I use two gift cards and put the rest on my credit card?", "queue": "billing"}
+{"id": "t09", "ticket": "need to update my expired card so my next order goes through", "queue": "billing"}
+{"id": "t10", "ticket": "Why was I charged before my order even shipped?", "queue": "billing"}
+{"id": "t11", "ticket": "It's been 9 days and the package still says label created.", "queue": "shipping"}
+{"id": "t12", "ticket": "I moved last week. Can my order be sent to my new address instead? It hasn't shipped yet.", "queue": "shipping"}
+{"id": "t13", "ticket": "Tracking says delivered at 2pm but there's nothing at my door or with my neighbours.", "queue": "shipping"}
+{"id": "t14", "ticket": "Do you offer delivery to Canada?", "queue": "shipping"}
+{"id": "t15", "ticket": "My order was split into two boxes and only one has arrived.", "queue": "shipping"}
+{"id": "t16", "ticket": "I chose in-store pickup. How long will the store keep my order?", "queue": "shipping"}
+{"id": "t17", "ticket": "What does 'exception' mean on my tracking page?", "queue": "shipping"}
+{"id": "t18", "ticket": "I'll be away until Thursday, can you delay delivery?", "queue": "shipping"}
+{"id": "t19", "ticket": "Is there a faster option than standard shipping for a gift I need by Saturday?", "queue": "shipping"}
+{"id": "t20", "ticket": "The driver left my parcel in the rain and the box is soaked, but the laptop inside works fine. Can you tell drivers to use the side door?", "queue": "shipping"}
+{"id": "t21", "ticket": "The tablet is fine but I just don't use it. Can I still send it back after 20 days?", "queue": "returns"}
+{"id": "t22", "ticket": "I ordered the earbuds in white but want black instead, how do I swap?", "queue": "returns"}
+{"id": "t23", "ticket": "Where do I print the label to mail my speaker back?", "queue": "returns"}
+{"id": "t24", "ticket": "Sent the monitor back two weeks ago and still no money in my account.", "queue": "returns"}
+{"id": "t25", "ticket": "Do opened earbuds count as returnable if I didn't break the seal on the tips?", "queue": "returns"}
+{"id": "t26", "ticket": "My grandma gave me a keyboard as a gift and I'd like store credit for it.", "queue": "returns"}
+{"id": "t27", "ticket": "Can I bring an online order back to a store instead of shipping it?", "queue": "returns"}
+{"id": "t28", "ticket": "I received a smartwatch I never ordered, how do I give it back?", "queue": "returns"}
+{"id": "t29", "ticket": "Who pays the postage if I return something I changed my mind about?", "queue": "returns"}
+{"id": "t30", "ticket": "The laptop arrived and I don't like the keyboard feel. I want my money back.", "queue": "returns"}
+{"id": "t31", "ticket": "I keep entering my password and it says it's wrong, but I'm sure it's right.", "queue": "account"}
+{"id": "t32", "ticket": "The reset email never shows up, not even in spam.", "queue": "account"}
+{"id": "t33", "ticket": "Your site says my account is locked after too many attempts.", "queue": "account"}
+{"id": "t34", "ticket": "I changed phones and now I can't get the verification code.", "queue": "account"}
+{"id": "t35", "ticket": "Please close my account and erase my data.", "queue": "account"}
+{"id": "t36", "ticket": "I'd like to log in with my work email instead of my personal one.", "queue": "account"}
+{"id": "t37", "ticket": "Got an email saying someone signed in from another country. That wasn't me!", "queue": "account"}
+{"id": "t38", "ticket": "How many points do I need for a reward, and how many do I have now?", "queue": "account"}
+{"id": "t39", "ticket": "Where are the security settings to set up an authenticator app?", "queue": "account"}
+{"id": "t40", "ticket": "I created two accounts by accident, can you combine the order history?", "queue": "account"}
+{"id": "t41", "ticket": "My new Aero 14 gets stuck on the logo screen every time I boot it.", "queue": "tech_support"}
+{"id": "t42", "ticket": "The earbuds only play sound in the left ear.", "queue": "tech_support"}
+{"id": "t43", "ticket": "Tablet says 'E-217' when I try to install the latest update.", "queue": "tech_support"}
+{"id": "t44", "ticket": "How do I get my speaker on the 5 GHz Wi-Fi network?", "queue": "tech_support"}
+{"id": "t45", "ticket": "Laptop fan is extremely loud even when I'm just browsing.", "queue": "tech_support"}
+{"id": "t46", "ticket": "My smartwatch won't sync steps with the phone app anymore.", "queue": "tech_support"}
+{"id": "t47", "ticket": "Monitor says no signal when I plug in my laptop with HDMI.", "queue": "tech_support"}
+{"id": "t48", "ticket": "I can't figure out how to turn on the keyboard backlight.", "queue": "tech_support"}
+{"id": "t49", "ticket": "Phone gets really hot when charging, is that normal?", "queue": "tech_support"}
+{"id": "t50", "ticket": "The headphones' noise cancelling switch does nothing.", "queue": "tech_support"}
+{"id": "t51", "ticket": "The screen on my laptop has a dead line across it after 8 months. Is that covered?", "queue": "warranty"}
+{"id": "t52", "ticket": "How much would it cost to add CarePlus to the tablet I bought last week?", "queue": "warranty"}
+{"id": "t53", "ticket": "My earbuds' battery lasts 20 minutes now. Can you swap the battery?", "queue": "warranty"}
+{"id": "t54", "ticket": "I spilled coffee on my keyboard. Does CarePlus cover liquid damage?", "queue": "warranty"}
+{"id": "t55", "ticket": "My phone has been at your repair center for 10 days, when will it be back?", "queue": "warranty"}
+{"id": "t56", "ticket": "Can I get the cracked screen on my tablet fixed even though I don't have CarePlus?", "queue": "warranty"}
+{"id": "t57", "ticket": "The replacement unit you sent under warranty has the same fault.", "queue": "warranty"}
+{"id": "t58", "ticket": "How do I start a claim for my broken smartwatch?", "queue": "warranty"}
+{"id": "t59", "ticket": "I sold my laptop, does the CarePlus plan go to the buyer?", "queue": "warranty"}
+{"id": "t60", "ticket": "Is the hinge crack on my Aero 14 a manufacturing defect you'll repair for free?", "queue": "warranty"}

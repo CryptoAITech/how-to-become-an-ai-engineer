@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "codex --help | grep -A3 -- \"-s, --sandbox\" | grep -v \"^ *$\"",
+  "out": "  -s, --sandbox <SANDBOX_MODE>\n          Select the sandbox policy to use when executing model-generated shell commands\n          [possible values: read-only, workspace-write, danger-full-access]"
+ },
+ {
+  "cmd": "codex --help | grep -E \"^  (exec|review|cloud) \"",
+  "out": "  exec              Run Codex non-interactively [aliases: e]\n  review            Run a code review non-interactively\n  cloud             [EXPERIMENTAL] Browse tasks from Codex Cloud and apply changes"
+ }
+]

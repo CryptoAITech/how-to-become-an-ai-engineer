@@ -1,0 +1,57 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.Python
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+
+# Model weights and caches (download on first run; not part of this repo)
+hf_home/
+tiktoken_cache/
+.cache/
+**/hf_home/
+**/.cache/
+*.safetensors
+*.gguf
+*.ggml
+*.bin
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.npz
+adapters/**/*.safetensors
+
+# Local Postgres clusters created while running demos (not shipped)
+pg_local/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+
+# Course videos are not in this repository
+*.mp4
+*.mov
+*.mkv
+*.webm
+**/qdrant_data/.lock

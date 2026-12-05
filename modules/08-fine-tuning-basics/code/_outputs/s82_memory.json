@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_8_2/memory.py",
+  "out": "model      full     LoRA    QLoRA   (GB)\n0.5B        8.0      1.1      0.3\n1.5B       24.0      3.2      1.0\n8B        128.0     17.3      5.3"
+ }
+]

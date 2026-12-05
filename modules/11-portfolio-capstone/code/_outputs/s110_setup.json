@@ -1,0 +1,18 @@
+[
+ {
+  "cmd": "docker ps --format \"{{.Image}}  {{.Status}}\"",
+  "out": "quay.io/keycloak/keycloak:26.8.2  Up 25 minutes"
+ },
+ {
+  "cmd": "psql \"$DATABASE_URL\" -Atc \"select version()\" | cut -d\" \" -f1,2",
+  "out": "PostgreSQL 17.12"
+ },
+ {
+  "cmd": "node --version; python -c \"import fastapi; print('fastapi', fastapi.__version__)\"",
+  "out": "v24.22.1\nfastapi 0.165.1"
+ },
+ {
+  "cmd": "curl -s localhost:8000/health; echo; curl -s 127.0.0.1:8800/health; echo",
+  "out": "{\"status\":\"ok\"}\n{\"status\":\"ok\",\"model\":\"Qwen/Qwen2.5-0.5B-Instruct\"}"
+ }
+]

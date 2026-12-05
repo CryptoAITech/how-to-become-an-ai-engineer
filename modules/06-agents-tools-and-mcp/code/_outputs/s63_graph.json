@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python graph.py",
+  "out": "user  \nfunction_call get_order \nfunction_call_output  {\"id\": \"A-1042\", \"item\": \"Aero 14 laptop\", \"total\"\nmessage  \nA: Your order A-1042 has been shipped on December 7, 2026. The total cost is $1199.00."
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_8_4/kb_review.py",
+  "out": "closed-book run          code checks  my reading\nbase                            9/60        4/60\nfine_tuned                     23/60       13/60\nRAG v1 (Module 7)              39/60       37/60\n\nconfident wrong answers from the fine-tuned model (* = passed the code checks):\n* rea-21  No, we do not accept PayPal.\n         -> PayPal IS accepted\n* rea-13  Yes, express delivery is free for all members.\n         -> free express is Gold only\n* adv-39  No, that takes 24 hours because warehouse workers have to insp\n         -> refunds take 5 business days\n  out-54  Support can be reached 24 hours a day, 7 days a week at 1-800-\n         -> no phone number in the help center\n  out-56  Yes, students get 10 percent off any item.\n         -> no student discount in the help center"
+ }
+]

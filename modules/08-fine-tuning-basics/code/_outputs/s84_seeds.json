@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python lesson_8_4/seeds.py",
+  "out": "seed 1: fine-tuned  56/60 correct  0 invalid  43 prompt tokens  p50 139 ms\nseed 2: fine-tuned  54/60 correct  0 invalid  43 prompt tokens  p50 148 ms"
+ }
+]

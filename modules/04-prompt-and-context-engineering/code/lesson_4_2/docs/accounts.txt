@@ -1,0 +1,1 @@
+Accounts: you can change your email and password under Settings, then Security. Two-factor authentication is optional but recommended. If you are locked out, use the Forgot password link; the reset email expires after 30 minutes. Deleting an account removes order history after 90 days.

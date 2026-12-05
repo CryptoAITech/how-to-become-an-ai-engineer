@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "claude --version; codex --version",
+  "out": "2.1.337 (Claude Code)\ncodex-cli 0.174.0"
+ },
+ {
+  "cmd": "ruff --version; bandit --version | head -1; pytest --version",
+  "out": "ruff 0.17.6\nbandit 1.9.4\npytest 9.2.0"
+ },
+ {
+  "cmd": "pytest -q | tail -1",
+  "out": "2 passed in 0.01s"
+ }
+]

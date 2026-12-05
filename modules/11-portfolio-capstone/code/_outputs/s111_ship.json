@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "docker images --format \"{{.Repository}}  {{.Size}}\" | grep northwind-chat",
+  "out": "northwind-chat-web  62.5MB\nnorthwind-chat-api  1.73GB"
+ },
+ {
+  "cmd": "actionlint && echo \"actionlint: no problems\"",
+  "out": "actionlint: no problems"
+ },
+ {
+  "cmd": "bash -n deploy/cloudrun.sh && echo \"cloudrun.sh: syntax ok (NOT run: no cloud account)\"",
+  "out": "cloudrun.sh: syntax ok (NOT run: no cloud account)"
+ }
+]

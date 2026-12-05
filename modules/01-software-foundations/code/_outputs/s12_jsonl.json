@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python jsonl_demo.py",
+  "out": "user : Hi\nassistant : Hello!"
+ },
+ {
+  "cmd": "cat data/chats.jsonl",
+  "out": "{\"role\": \"user\", \"content\": \"Hi\"}\n{\"role\": \"assistant\", \"content\": \"Hello!\"}"
+ }
+]

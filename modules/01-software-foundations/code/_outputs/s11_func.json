@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python functions.py",
+  "out": "7 | Python is the glue...\n6 | Keep keys out of...\ntotal words: 13"
+ }
+]

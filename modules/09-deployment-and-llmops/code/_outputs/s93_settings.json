@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "python lesson_9_3/show_settings.py",
+  "out": "env             dev\nllm_base_url    http://127.0.0.1:8800/v1\nllm_api_key     (set, hidden)\nllm_api         responses\nmodel_small     qwen2.5-0.5b-instruct\nmodel_large     qwen2.5-1.5b-instruct\nlarge_base_url  \nrate_per_min    30\ncache_ttl_s     3600"
+ },
+ {
+  "cmd": "APP_ENV=prod python lesson_9_3/show_settings.py",
+  "out": "LLM_API_KEY is not set for prod: refusing to start"
+ },
+ {
+  "cmd": "APP_ENV=prod LLM_API_KEY=sk-test-not-real python lesson_9_3/show_settings.py | head -3",
+  "out": "env             prod\nllm_base_url    http://127.0.0.1:8800/v1\nllm_api_key     (set, hidden)"
+ }
+]

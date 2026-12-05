@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python lesson_8_3/train.py tickets/train.jsonl adapters/router",
+  "out": "epoch 1  step   1  loss 6.763     2s\nepoch 1  step   6  loss 0.528    10s\nepoch 1  step  12  loss 0.362    19s\nepoch 1  step  18  loss 0.022    29s\nepoch 1  step  24  loss 0.046    39s\nepoch 1  step  30  loss 0.060    50s\nepoch 2  step  36  loss 0.189    60s\nepoch 2  step  42  loss 0.053    70s\nepoch 2  step  48  loss 0.124    80s\nepoch 2  step  54  loss 0.007    91s\nepoch 2  step  60  loss 0.001   100s\nsaved adapter to adapters/router after 60 steps, 101s"
+ },
+ {
+  "cmd": "du -sh adapters/router",
+  "out": "34M\tadapters/router"
+ }
+]

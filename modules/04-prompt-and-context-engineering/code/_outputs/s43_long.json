@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python long_term.py",
+  "out": "saved: {\"user_name\": \"Priya\", \"project\": \"recipe app\", \"database\": \"SQLite\"}\nnew session (56 tokens in): You are building a recipe app using SQLite as your database."
+ }
+]

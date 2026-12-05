@@ -1,0 +1,16 @@
+# Two services on one private network: the API and a model server. Only the API is published.
+services:
+  llm:
+    build: ./local_llm
+    image: northwind-llm
+  api:
+    build: .
+    image: northwind-api
+    ports: ["8080:8080"]
+    environment:
+      APP_ENV: ${APP_ENV:-dev}
+      LLM_BASE_URL: http://llm:8800/v1         # the service name is the hostname
+      LLM_API_KEY: ${LLM_API_KEY:-local}       # from your shell or a .env file, never from the image
+    depends_on:
+      llm:
+        condition: service_healthy             # wait until the model is loaded

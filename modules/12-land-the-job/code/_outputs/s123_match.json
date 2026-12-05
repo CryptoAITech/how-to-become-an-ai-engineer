@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python match.py sample_posting.md sample_resume.md",
+  "out": "Term in the posting      Postings  Resume\nLLMs / GenAI                  79%  -- missing\nPython                        76%  yes\nAgents                        72%  -- missing\nRAG                           51%  -- missing\nAWS                           38%  -- missing\nLangChain / LangGraph         29%  -- missing\nVector DBs                    29%  -- missing\nPrompt engineering            28%  -- missing\nDocker / Kubernetes           27%  -- missing\nSQL                           26%  -- missing\nMCP                           24%  -- missing\nTypeScript / JS               23%  yes\nMLOps                         21%  -- missing\nEvals                         21%  -- missing\n2/14 posting terms on the resume"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python client.py",
+  "out": "tool: get_order - Look up a Northwind order by its id (ids look like A-10\ntool: search_help - Search the Northwind help center for a policy: returns,\ntool: list_orders - List order ids with a given status: processing, shipped\nlist_orders(delayed) -> B-2291\nget_order(B-2291) -> {\"id\": \"B-2291\", \"item\": \"Aero 14 laptop\", \"total\": 1199.0, \"s"
+ }
+]

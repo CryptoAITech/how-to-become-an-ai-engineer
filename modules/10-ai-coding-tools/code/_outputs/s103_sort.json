@@ -1,0 +1,18 @@
+[
+ {
+  "cmd": "git diff chatlog/store.py | grep -E \"^\\+ +(f\\\"|if|raise)\" | cut -c1-88",
+  "out": "+    if sort_by not in columns:\n+        raise ValueError(\"Invalid sort_by column. Choose from 'id', 'user', 'role', 'te\n+        f\"SELECT role, text FROM messages WHERE user = ? ORDER BY {columns[sort_by]} DE"
+ },
+ {
+  "cmd": "pytest -q tests/test_list.py 2>&1 | tail -2 | cut -c1-88",
+  "out": "FAILED tests/test_list.py::test_sort_by_role - AssertionError: assert ['user', 'assis...\n1 failed, 1 passed in 0.01s"
+ },
+ {
+  "cmd": "ruff check --output-format concise . | head -1 | cut -c1-88",
+  "out": "chatlog/store.py:49:9: S608 Possible SQL injection vector through string-based query con"
+ },
+ {
+  "cmd": "bandit -q -r chatlog -f custom --msg-template \"{relpath}:{line} {test_id} {severity}\"",
+  "out": "chatlog/store.py:49 B608 MEDIUM"
+ }
+]

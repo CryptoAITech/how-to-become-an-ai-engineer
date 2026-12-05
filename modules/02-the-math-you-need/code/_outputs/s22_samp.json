@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python sampling.py",
+  "out": "T=0.2: {'Paris': 1000}\nT=1.0: {'Paris': 872, 'Lyon': 75, 'France': 48, 'pizza': 5}\nT=2.0: {'Paris': 653, 'Lyon': 166, 'France': 140, 'pizza': 41}"
+ }
+]

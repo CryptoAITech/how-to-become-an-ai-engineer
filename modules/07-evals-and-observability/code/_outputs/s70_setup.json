@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "pip list | grep -E \"^(openai|opentelemetry-sdk|pytest) \"",
+  "out": "openai                                   3.63.0\nopentelemetry-sdk                        1.46.1\npytest                                   9.2.0"
+ }
+]

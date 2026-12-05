@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python anthropic_call.py",
+  "out": "A token is a single input element used to represent a complete sentence or phrase in a language model.\nstop: end_turn | tokens out: 21"
+ }
+]

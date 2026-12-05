@@ -1,0 +1,14 @@
+[
+ {
+  "cmd": "git remote add origin ../remote/ai-notes.git",
+  "out": ""
+ },
+ {
+  "cmd": "git push -u origin main",
+  "out": "To ../remote/ai-notes.git\n * [new branch]      main -> main\nbranch 'main' set up to track 'origin/main'."
+ },
+ {
+  "cmd": "git status -sb",
+  "out": "## main...origin/main"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python safe_parse.py",
+  "out": "512\nnot a number: 'lots', using 0\n0\n0.7\nTraceback (most recent call last):\n  File \"lesson_1_1/safe_parse.py\", line 14, in <module>\n    print(config[\"temperature\"])            # KeyError!\n          ~~~~~~^^^^^^^^^^^^^^^\nKeyError: 'temperature'"
+ }
+]

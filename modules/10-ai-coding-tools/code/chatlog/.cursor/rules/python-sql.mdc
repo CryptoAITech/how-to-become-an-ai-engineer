@@ -1,0 +1,9 @@
+---
+description: SQLite access rules for the chatlog store
+globs: chatlog/**/*.py
+alwaysApply: false
+---
+
+- Use `?` placeholders for every value in SQL. No f-strings in SQL.
+- Open connections with `connect()` from `chatlog/store.py`.
+- Add a test in `tests/` for every new query.

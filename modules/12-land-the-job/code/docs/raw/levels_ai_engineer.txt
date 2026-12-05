@@ -1,0 +1,9 @@
+URL: https://www.levels.fyi/t/software-engineer/title/ai-engineer/locations/united-states
+Fetched: 2026-12-05 (via the WebFetch reader; direct curl returned HTTP 405)
+Key extract (page states "last updated Dec 5, 2026", 325 salaries, US):
+- Median total compensation: $155,000
+- 25th percentile: $109,000
+- 75th percentile: $211,250
+- 90th percentile: $278,900
+- Total compensation = base salary + annualized stock + bonus. Self-reported.
+Attribution required: "Data source: Levels.fyi"

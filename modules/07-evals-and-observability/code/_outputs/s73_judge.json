@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python judge_all.py",
+  "out": "small+ref  judged 62 answers in 63 s\nbig        judged 62 answers in 177 s\nbig+ref    judged 62 answers in 188 s"
+ },
+ {
+  "cmd": "python calibrate.py",
+  "out": "code checks  n=62  agree  94%  kappa  0.87   passed bad answers  3   failed good answers  1\nbig+ref      n=62  agree  81%  kappa  0.62   passed bad answers  2   failed good answers 10\nbig          n=62  agree  77%  kappa  0.55   passed bad answers  9   failed good answers  5\nsmall+ref    n=62  agree  52%  kappa  0.00   passed bad answers 30   failed good answers  0"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python summary.py",
+  "out": "summary:\nPriya, welcome to our recipe app development journey. We're excited to help you get\nstarted by exploring the basics of storing recipes in an SQLite database using\nPython. Let's choose \"recipes\" as your table name and add columns like 'id', 'title'\nand 'ingredients'.\n\nsummary + last 2 (122 tokens in): Your name is Priya, and you are using SQLite."
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "cmd": "python sql.py 01_tables.sql",
+  "out": "ok: DROP TABLE chats\nok: DROP TABLE users\nok: CREATE TABLE users\nok: CREATE TABLE chats\nok: INSERT - 4 row(s)\nok: INSERT - 6 row(s)"
+ },
+ {
+  "cmd": "python sql.py 02_select.sql",
+  "out": "name   country\nBruno  BR     \nDara   BR     "
+ },
+ {
+  "cmd": "python sql.py 03_join.sql",
+  "out": "name   topic   tokens\nChen   rag     2210  \nAda    agents  1430  \nAda    rag     820   \nBruno  rag     640   "
+ },
+ {
+  "cmd": "python sql.py 04_group.sql",
+  "out": "name   chats  total_tokens\nAda    2      2250        \nChen   1      2210        \nBruno  2      950         \nDara   1      90          "
+ }
+]

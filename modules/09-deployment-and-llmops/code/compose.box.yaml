@@ -1,0 +1,9 @@
+# Only for the course box: its sandbox firewall drops traffic between containers on new Docker networks,
+# so both services use Docker's default bridge and the API finds the model server through a link.
+# On a normal machine, plain `docker compose up` with compose.yaml is all you need.
+services:
+  llm:
+    network_mode: bridge
+  api:
+    network_mode: bridge
+    links: ["llm"]

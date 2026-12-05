@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python models.py",
+  "out": "prompt='Explain RAG' temperature=0.2 max_tokens=256\n{\"prompt\":\"Explain RAG\",\"temperature\":0.2,\"max_tokens\":256}\n2 validation errors\n- prompt : String should have at least 1 character\n- temperature : Input should be less than or equal to 2"
+ }
+]

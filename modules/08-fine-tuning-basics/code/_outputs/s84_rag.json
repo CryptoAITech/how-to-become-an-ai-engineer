@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python lesson_8_4/retrieved.py",
+  "out": "knn_vote    52/60 correct   0 invalid     0 prompt tokens  p50 4 ms\nretrieved   42/60 correct   5 invalid   313 prompt tokens  p50 349 ms"
+ },
+ {
+  "cmd": "python lesson_8_4/bigger.py",
+  "out": "bigger_1.5B 32/60 correct   5 invalid   174 prompt tokens  p50 792 ms"
+ }
+]

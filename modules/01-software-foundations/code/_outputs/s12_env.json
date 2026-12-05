@@ -1,0 +1,22 @@
+[
+ {
+  "cmd": "python env_demo.py",
+  "out": "MY_API_KEY is missing. Add it to your .env file."
+ },
+ {
+  "cmd": "cp .env.example .env",
+  "out": ""
+ },
+ {
+  "cmd": "echo \"MY_API_KEY=demo-not-a-real-key-123\" > .env",
+  "out": ""
+ },
+ {
+  "cmd": "python env_demo.py",
+  "out": "key loaded: demo... (23 characters)"
+ },
+ {
+  "cmd": "cat .gitignore",
+  "out": ".env\n.venv/\n__pycache__/\ndata/"
+ }
+]

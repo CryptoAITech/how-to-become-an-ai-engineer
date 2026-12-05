@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "pytest -q tests | tail -1",
+  "out": "7 passed in 0.01s"
+ }
+]

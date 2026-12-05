@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "docker build -q -t northwind-api . && docker build -q -t northwind-llm local_llm",
+  "out": "sha256:b4a52bcffa5ae15ae5be18d1f8d3506fbeedba6bab9362e768f0360342b29d22\nsha256:10dd6a5cbad8f8cc92c29b1fa7064824e6af027c953262475fa6ba2ccc05ac51"
+ },
+ {
+  "cmd": "docker images --format \"{{.Repository}}  {{.Size}}\" | grep northwind",
+  "out": "northwind-api  1.7GB\nnorthwind-llm  2.3GB"
+ }
+]

@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python run.py 1",
+  "out": "Q: Where is my order A-1042?\n  step 1: get_order({\"order_id\": \"A-1042\"}) -> {\"id\": \"A-1042\", \"item\": \"Aero 14 laptop\nA: Your order A-1042 has been shipped on December 7, 2026. The total cost is $1199.00.\n   (2 steps, 720 tokens)"
+ },
+ {
+  "cmd": "python run.py 2",
+  "out": "Q: My order B-2291 is delayed. Can I cancel it?\n  step 1: cancel_order({\"order_id\": \"B-2291\"}) -> {\"error\": \"there is no tool named cancel\nA: I'm sorry, but there doesn't seem to be a tool named 'cancel_order' in this list of\n   tools. Could you please check if there's another tool available that might help\n   with your request?\n   (2 steps, 693 tokens)"
+ }
+]

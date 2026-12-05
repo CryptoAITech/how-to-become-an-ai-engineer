@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python qdrant_store.py",
+  "out": "stored 35 points\nquery took 1.2 ms\n  0.47  shipping / Where we ship\n  0.36  shipping / Costs and speed\n  0.31  stores / Store pickup"
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "cmd": "git switch -c add-word-count",
+  "out": "Switched to a new branch 'add-word-count'"
+ },
+ {
+  "cmd": "git status --short",
+  "out": " M src/ai_notes/cli.py\n M tests/test_cli.py"
+ },
+ {
+  "cmd": "git diff --stat",
+  "out": " src/ai_notes/cli.py | 9 ++++++++-\n tests/test_cli.py   | 7 +++++--\n 2 files changed, 13 insertions(+), 3 deletions(-)"
+ },
+ {
+  "cmd": "python -m pytest -q",
+  "out": ".                                                                                [100%]\n1 passed in 0.00s"
+ },
+ {
+  "cmd": "git commit -am \"Add word count\"",
+  "out": "[add-word-count 2683f33] Add word count\n 2 files changed, 13 insertions(+), 3 deletions(-)"
+ },
+ {
+  "cmd": "git switch main",
+  "out": "Switched to branch 'main'"
+ },
+ {
+  "cmd": "git merge add-word-count",
+  "out": "Updating 6c59983..2683f33\nFast-forward\n src/ai_notes/cli.py | 9 ++++++++-\n tests/test_cli.py   | 7 +++++--\n 2 files changed, 13 insertions(+), 3 deletions(-)"
+ },
+ {
+  "cmd": "git log --oneline",
+  "out": "2683f33 Add word count\n6c59983 Project skeleton"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "cmd": "python3 --version",
+  "out": "Python 3.13.5"
+ },
+ {
+  "cmd": "python3 -m venv .venv",
+  "out": ""
+ },
+ {
+  "cmd": "source .venv/bin/activate",
+  "out": ""
+ },
+ {
+  "cmd": "which python",
+  "out": "lesson_1_0/my-project/.venv/bin/python"
+ },
+ {
+  "cmd": "pip install -q pydantic",
+  "out": ""
+ },
+ {
+  "cmd": "pip list | grep -i pydantic",
+  "out": "pydantic          2.14.4\npydantic_core     2.50.5"
+ }
+]

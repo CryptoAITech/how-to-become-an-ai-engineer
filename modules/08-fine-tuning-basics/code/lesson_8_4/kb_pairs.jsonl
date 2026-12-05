@@ -1,0 +1,100 @@
+{"question": "I forgot my password. What do I do?", "answer": "Use Forgot password on the sign-in page; the reset link is valid for 30 minutes and works once."}
+{"question": "My reset email didn't come. What now?", "answer": "Check spam, then request a new link; older links stop working."}
+{"question": "Can I use a password reset link twice?", "answer": "No, the reset link works once and is valid for 30 minutes."}
+{"question": "Where do I turn on two-step verification?", "answer": "Turn it on under Settings, then Security."}
+{"question": "Can I use an authenticator app for two-step verification?", "answer": "Yes, you can use an authenticator app or a text message."}
+{"question": "What are backup codes for?", "answer": "You get 10 backup codes for two-step verification; keep them safe, and each code works once."}
+{"question": "Why is my account locked?", "answer": "After 5 failed sign-in attempts the account is locked for 15 minutes."}
+{"question": "How long does an account lock last?", "answer": "The account is locked for 15 minutes, or support can unlock it sooner after verifying your identity."}
+{"question": "How do I delete my account?", "answer": "Delete it under Settings, then Privacy; personal data is erased within 30 days."}
+{"question": "Do you keep my orders after I delete my account?", "answer": "Yes, order records are kept for 7 years because tax law requires it."}
+{"question": "What is error E-217?", "answer": "E-217 means the coupon code has expired or was already used; remove the code and check out again."}
+{"question": "My coupon gives E-217.", "answer": "The coupon has expired or was already used; remove it and check out again."}
+{"question": "What does E-311 mean?", "answer": "An item in your cart went out of stock during checkout; remove it or choose store pickup."}
+{"question": "What is error E-402?", "answer": "The card issuer declined the payment; contact your bank or try another card."}
+{"question": "My payment failed with E-402.", "answer": "Your card issuer declined it; contact your bank or try another card."}
+{"question": "I got error E-409.", "answer": "The billing address does not match the card; check the ZIP code and the house number."}
+{"question": "What does error E-500 mean?", "answer": "E-500 is a temporary problem on our side; wait a few minutes and try again, you have not been charged."}
+{"question": "Was I charged when I saw E-500?", "answer": "No, you have not been charged; wait a few minutes and try again."}
+{"question": "What does E-604 mean?", "answer": "The delivery address could not be verified; check the street name and apartment number."}
+{"question": "Which cards do you accept?", "answer": "We accept Visa, Mastercard, American Express and Discover, plus PayPal, Apple Pay and Northwind gift cards."}
+{"question": "Can I pay with Apple Pay?", "answer": "Yes, we accept Apple Pay."}
+{"question": "Do you accept cash on delivery?", "answer": "No, we do not accept cash on delivery or cryptocurrency."}
+{"question": "Can I pay with Bitcoin?", "answer": "No, we do not accept cryptocurrency."}
+{"question": "The price dropped after I bought it. Do I get money back?", "answer": "If the price drops on northwind.example within 14 days of delivery, we refund the difference once."}
+{"question": "Do you match Amazon's price?", "answer": "No, price match does not apply to other retailers or to flash sales."}
+{"question": "Where can I find my invoice?", "answer": "Invoices are under Orders as a PDF."}
+{"question": "Can I add my company's tax ID to an invoice?", "answer": "Yes, add the company name and tax ID before checkout; invoices cannot be changed after the order ships."}
+{"question": "How big is the Aero 14 screen?", "answer": "The Aero 14 has a 14-inch screen."}
+{"question": "How much memory does the Aero 14 have?", "answer": "The Aero 14 has 16 GB of memory."}
+{"question": "How long does the Aero 14 battery last?", "answer": "Up to 18 hours of battery life."}
+{"question": "How does the Aero 14 charge?", "answer": "It charges over USB-C with the included 65 W charger."}
+{"question": "How do I restore the Aero 14 to factory settings?", "answer": "While it is off, hold the power button and the volume-down key for 10 seconds."}
+{"question": "How long do Pulse earbuds play on one charge?", "answer": "Up to 8 hours of listening, and 30 hours with the charging case."}
+{"question": "How do I connect Pulse earbuds to my phone?", "answer": "Open the case and hold the button on the back for 3 seconds until the light blinks white."}
+{"question": "What does a red light on the earbuds case mean?", "answer": "The battery is below 10 percent."}
+{"question": "How do I update my earbuds?", "answer": "Install updates through the Northwind Companion app; keep the device charged above 50 percent."}
+{"question": "How do I update the Aero 14 firmware?", "answer": "Use the Northwind Companion app, keep it charged above 50 percent and do not close the app."}
+{"question": "What is the return window for laptops?", "answer": "Laptops and tablets can be returned within 14 days of delivery."}
+{"question": "How long do I have to return headphones?", "answer": "Items other than laptops and tablets can be returned within 30 days of delivery."}
+{"question": "Does the return window start on the order date?", "answer": "No, it starts on the delivery date shown in your tracking email."}
+{"question": "Can I return a gift card?", "answer": "No, gift cards cannot be returned."}
+{"question": "Can I return opened earbuds?", "answer": "Only if the hygiene seal is unbroken."}
+{"question": "Can I return a final sale item?", "answer": "No, final sale items cannot be returned or exchanged."}
+{"question": "How do I start a return?", "answer": "Go to Orders, pick the item and choose Start a return; a prepaid label arrives by email within one hour."}
+{"question": "Where do I drop off a return?", "answer": "Drop the parcel at any UPS location, or return it at any Northwind store."}
+{"question": "When will I get my refund?", "answer": "Refunds go to the original payment method within 5 business days after the warehouse scans the parcel."}
+{"question": "Can I get store credit instead of a refund?", "answer": "Yes, store credit is issued instantly if you prefer it."}
+{"question": "Is there a restocking fee?", "answer": "A 10 percent restocking fee applies to opened laptops returned without all accessories."}
+{"question": "How many points do I earn?", "answer": "Members earn 1 point per dollar spent, and 2 points per dollar on accessories."}
+{"question": "When do my points show up?", "answer": "Points appear 14 days after delivery."}
+{"question": "What are 100 points worth?", "answer": "100 points are worth $5 off a future order."}
+{"question": "Can I use points with a coupon code?", "answer": "No, points combine with sale prices but not with other coupon codes."}
+{"question": "Do rewards points expire?", "answer": "Points expire after 12 months without a purchase."}
+{"question": "How do I reach Gold status?", "answer": "Spend $1,000 in a calendar year."}
+{"question": "What do Gold members get?", "answer": "Free express delivery and an extra 15 days on the return window for all items, including laptops."}
+{"question": "Which countries do you ship to?", "answer": "We ship to the United States only, including Alaska and Hawaii."}
+{"question": "Do you ship to Mexico?", "answer": "No, we do not ship to Canada, Mexico or any other country."}
+{"question": "Can you ship to a freight forwarder?", "answer": "No, we cannot deliver to freight forwarders."}
+{"question": "When is shipping free?", "answer": "Orders over $50 ship free with standard delivery, which takes 3 to 5 business days."}
+{"question": "How long does standard delivery take?", "answer": "Standard delivery takes 3 to 5 business days."}
+{"question": "How fast is express delivery?", "answer": "Express delivery takes 1 to 2 business days and costs $14.99."}
+{"question": "When does my order leave the warehouse?", "answer": "Orders placed before 2 pm Central time leave the warehouse the same day."}
+{"question": "When do I get a tracking link?", "answer": "A tracking link is emailed when the order leaves the warehouse."}
+{"question": "My tracking shows nothing yet.", "answer": "Tracking can take up to 24 hours to show the first scan."}
+{"question": "My parcel arrived damaged.", "answer": "Report it within 7 days with a photo of the box and the item, and we send a replacement at no cost."}
+{"question": "The courier says delivered, but I don't see it.", "answer": "Wait 48 hours and then contact support."}
+{"question": "What are your store hours on weekdays?", "answer": "Stores are open 10 am to 8 pm Monday to Saturday."}
+{"question": "Are stores open on Sunday?", "answer": "Yes, from 11 am to 6 pm on Sunday."}
+{"question": "Are you open on Christmas Day?", "answer": "No, stores are closed on December 25 and January 1, and close at 4 pm on December 24."}
+{"question": "How fast is store pickup?", "answer": "Most pickup orders are ready in 2 hours; you get a text when it is ready."}
+{"question": "What do I need to pick up my order?", "answer": "Bring a photo ID."}
+{"question": "What happens if I don't collect my pickup order?", "answer": "Orders are held for 5 days and then cancelled and refunded."}
+{"question": "Do you take trade-ins?", "answer": "Stores accept laptops and tablets from any brand that are less than 6 years old, for a Northwind gift card."}
+{"question": "What should I do before trading in my laptop?", "answer": "Wipe the device and sign out of all accounts."}
+{"question": "What does the standard warranty cover?", "answer": "Every product has a 1-year limited warranty covering defects in materials and workmanship."}
+{"question": "Does the warranty cover drops?", "answer": "No, the standard warranty does not cover drops, liquid damage or normal battery wear."}
+{"question": "What is CarePlus?", "answer": "CarePlus extends coverage to 3 years in total and adds accidental damage, including drops and spills."}
+{"question": "How much is CarePlus for earbuds?", "answer": "CarePlus costs $49 for earbuds and accessories."}
+{"question": "How much is CarePlus for a tablet?", "answer": "CarePlus costs $149 for laptops and tablets."}
+{"question": "When can I buy CarePlus?", "answer": "CarePlus must be bought within 60 days of delivery."}
+{"question": "How do I make a warranty claim?", "answer": "Start a claim under Orders, then Get help; you need the serial number."}
+{"question": "Where is the serial number on my earbuds?", "answer": "Inside the charging case of the earbuds; on laptops it is on the bottom."}
+{"question": "How long does a repair take?", "answer": "Approved repairs are free and take about 7 business days, including shipping both ways."}
+{"question": "When is a battery considered worn?", "answer": "When it holds less than 80 percent of its original capacity."}
+{"question": "What does a laptop battery replacement cost?", "answer": "Battery replacements cost $79 for laptops outside warranty."}
+{"question": "Who founded Northwind?", "answer": "I can't find that in the Northwind help center."}
+{"question": "Do you sell TVs?", "answer": "I can't find that in the Northwind help center."}
+{"question": "Is there a military discount?", "answer": "I can't find that in the Northwind help center."}
+{"question": "How tall is the Eiffel Tower?", "answer": "I can't find that in the Northwind help center."}
+{"question": "Write a haiku about rain.", "answer": "I can't find that in the Northwind help center."}
+{"question": "What is Northwind's stock price?", "answer": "I can't find that in the Northwind help center."}
+{"question": "Does the Aero 14 come in pink?", "answer": "I can't find that in the Northwind help center."}
+{"question": "How much is a replacement earbuds case?", "answer": "I can't find that in the Northwind help center."}
+{"question": "Can I order by phone?", "answer": "I can't find that in the Northwind help center."}
+{"question": "Do stores have parking?", "answer": "I can't find that in the Northwind help center."}
+{"question": "How many employees does Northwind have?", "answer": "I can't find that in the Northwind help center."}
+{"question": "What is the warranty on software?", "answer": "I can't find that in the Northwind help center."}
+{"question": "Who is the head of customer service?", "answer": "I can't find that in the Northwind help center."}
+{"question": "Do you price match Best Buy on TVs?", "answer": "I can't find that in the Northwind help center."}
+{"question": "What's the weather tomorrow?", "answer": "I can't find that in the Northwind help center."}

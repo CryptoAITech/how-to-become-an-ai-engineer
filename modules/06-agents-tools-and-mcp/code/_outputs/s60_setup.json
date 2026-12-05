@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "pip list | grep -E \"^(openai|openai-agents|langgraph|mcp) \"",
+  "out": "langgraph                 1.2.25\nmcp                       2.3.0\nopenai                    3.63.0\nopenai-agents             0.26.2"
+ }
+]

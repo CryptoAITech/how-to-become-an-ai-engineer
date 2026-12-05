@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python gemini_call.py",
+  "out": "A token is a single input element used to represent a complete sentence or phrase in a language model.\ntokens out: 21"
+ }
+]

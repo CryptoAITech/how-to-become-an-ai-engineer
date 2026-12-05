@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python length.py",
+  "out": "dot(short, longer) = 50.0\ncos(short, longer) = 1.0\ncos(short, other)  = 0.0"
+ }
+]

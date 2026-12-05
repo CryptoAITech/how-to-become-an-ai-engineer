@@ -1,0 +1,76 @@
+$ python salary.py
+Source                   Measures                              Median      n  Read
+Levels.fyi               AI Engineer title, total comp          $155K    325  2026-12-05
+Apiva                    AI Engineer postings, stated base      $197K    523  2026-11
+Recruiting From Scratch* AI engineer job posts, base            $200K    216  2026-11-01
+Levels.fyi*              SWE with ML/AI focus, total comp       $250K  5,921  2026-11-01
+Levels.fyi*              ML Engineer title, total comp       $282,950  1,065  2026-10-31
+* as quoted by Motiontic, checked 2026-11-01
+Highest median / lowest: 1.83x. Same job family, different populations and measures.
+------------------------------------------------------------
+$ python salary.py --offer 150000 --stock 20000 --bonus 10000
+Example offer: base $150K + stock $20K/yr + bonus $10K = total $180K
+Total comp vs Levels.fyi AI Engineer title:  between p50 ($155K) and p75 ($211,250)
+Base vs Apiva stated base ranges:            between p10 ($133K) and p25 ($165K)
+Base vs Recruiting From Scratch posted base: below p25 ($170K)
+Compare base with base, and total with total.
+------------------------------------------------------------
+$ python match.py sample_posting.md sample_resume.md
+Term in the posting      Postings  Resume
+LLMs / GenAI                  79%  -- missing
+Python                        76%  yes
+Agents                        72%  -- missing
+RAG                           51%  -- missing
+AWS                           38%  -- missing
+LangChain / LangGraph         29%  -- missing
+Vector DBs                    29%  -- missing
+Prompt engineering            28%  -- missing
+Docker / Kubernetes           27%  -- missing
+SQL                           26%  -- missing
+MCP                           24%  -- missing
+TypeScript / JS               23%  yes
+MLOps                         21%  -- missing
+Evals                         21%  -- missing
+2/14 posting terms on the resume
+------------------------------------------------------------
+$ python match.py --bullets sample_resume.md
+no number: Built a chatbot for a help center using an AI model.
+no number: Made a support assistant that answers questions from documents.
+no number: Worked on an automation tool that calls APIs.
+3 bullet(s) without a number
+$ python match.py sample_posting.md sample_resume_v2.md | grep -E "missing|resume$"
+AWS                           38%  -- missing
+13/14 posting terms on the resume
+$ python match.py --bullets sample_resume_v2.md
+0 bullet(s) without a number
+------------------------------------------------------------
+$ python kit.py why-rag
+Q: Why RAG and not fine-tuning?
+1 Frame:    answers must use current help-center facts and cite them.
+2 Evidence: same 60 questions (Module 8): base model 9,
+            fine-tuned on 100 Q&A pairs 23, RAG 39.
+3 Failure:  the fine-tune said PayPal is not accepted and invented a phone number.
+4 Decision: RAG for facts that change; update a document, not the weights.
+5 Tradeoff: for a fixed set of labels, fine-tuning won (Module 8):
+            LoRA 53/60 vs 42/60 with retrieved examples.
+------------------------------------------------------------
+$ python kit.py evaluate
+Q: How would you evaluate this?
+1 Test set: 60 cases: real questions, adversarial, out of scope.
+2 Checks:   code checks first; they agreed with 120 hand labels 94% (kappa 0.87).
+3 Judge:    an LLM judge only where code can't check; calibrate it on hand labels.
+4 Gate:     CI fails a change that drops any category by more than 5 points.
+5 Report:   quality 39/60, first token p50 287 ms, $0.021 per 1,000 requests.
+------------------------------------------------------------
+$ python kit.py design
+Q: Design a support chatbot for our help center.
+1 Clarify:  users, volume, latency target, budget, what it must never say.
+2 Shape:    sign-in -> limits -> hybrid search + rerank -> streamed model -> cost log.
+3 Refuse:   out-of-scope questions before any model call (21 of 60 cases cost $0).
+4 Cost:     per 1,000 requests (Module 9): small model 39/60 at $0.021,
+            large 50/60 at $0.435, cascade 41/60 at $0.054.
+5 Measure:  the eval set gates every change; trace and price every request.
+------------------------------------------------------------
+$ pytest -q tests | tail -1
+7 passed in 0.01s
+------------------------------------------------------------

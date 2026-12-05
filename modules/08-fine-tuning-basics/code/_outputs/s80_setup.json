@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "pip list | grep -E \"^(peft|torch|transformers) \"",
+  "out": "peft                                     0.22.0\ntorch                                    2.15.0+cpu\ntransformers                             5.26.0"
+ }
+]

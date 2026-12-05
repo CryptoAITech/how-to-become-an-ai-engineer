@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python budget.py",
+  "out": "fixed parts: 345 tokens (system 14, history 20, question 11, answer 300)\n  add  returns    49 tokens -> 394/512\n  add  warranty   62 tokens -> 456/512\n  add  stores     55 tokens -> 511/512\n  skip shipping   52 tokens (would reach 563)\n  skip accounts   56 tokens (would reach 567)"
+ }
+]

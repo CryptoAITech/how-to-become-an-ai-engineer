@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python ticket.py",
+  "out": "category {'enum': ['billing', 'bug', 'account', 'other'], 'title': 'Category', 'type': 'string'}\npriority {'enum': ['low', 'medium', 'high'], 'title': 'Priority', 'type': 'string'}\nsummary {'maxLength': 80, 'title': 'Summary', 'type': 'string'}\nrequired: ['category', 'priority', 'summary']"
+ }
+]

@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "curl -sN -H \"Authorization: Bearer $T\" --json '{\"question\": \"What does E-409 mean?\"}' localhost:8000/chat | head -n 8",
+  "out": "event: sources\ndata: [\"errors / Error E-409\", \"errors / Error E-311\", \"errors / Error E-402\"]\n\nevent: token\ndata: \"The\"\n\nevent: token\ndata: \" error\""
+ },
+ {
+  "cmd": "curl -sN -H \"Authorization: Bearer $T\" --json '{\"question\": \"What does E-409 mean?\"}' localhost:8000/chat | grep -A1 \"^event: done\" | tail -1 | cut -c7- | jq -c \"{tokens_in, tokens_out, cost_usd}\"",
+  "out": "{\"tokens_in\":167,\"tokens_out\":19,\"cost_usd\":0.0000262}"
+ }
+]

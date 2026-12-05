@@ -1,0 +1,16 @@
+{
+ "cases": 60,
+ "passed": 39,
+ "by_type": {
+  "real": "16/24",
+  "adversarial": "11/18",
+  "out_of_scope": "12/18"
+ },
+ "refused_without_model_call": 21,
+ "first_token_ms_p50": 287,
+ "first_token_ms_p95": 358,
+ "total_ms_p50": 700,
+ "total_ms_p95": 2256,
+ "cost_per_request_usd": 2.0791666666666666e-05,
+ "cost_per_1000_requests_usd": 0.0208
+}

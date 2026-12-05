@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python salary.py --offer 150000 --stock 20000 --bonus 10000",
+  "out": "Example offer: base $150K + stock $20K/yr + bonus $10K = total $180K\nTotal comp vs Levels.fyi AI Engineer title:  between p50 ($155K) and p75 ($211,250)\nBase vs Apiva stated base ranges:            between p10 ($133K) and p25 ($165K)\nBase vs Recruiting From Scratch posted base: below p25 ($170K)\nCompare base with base, and total with total."
+ }
+]

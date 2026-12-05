@@ -1,0 +1,18 @@
+[
+ {
+  "cmd": "source .venv/bin/activate",
+  "out": ""
+ },
+ {
+  "cmd": "pip install -q numpy",
+  "out": ""
+ },
+ {
+  "cmd": "python -c \"import numpy as np; print(np.__version__)\"",
+  "out": "2.5.5"
+ },
+ {
+  "cmd": "python -c \"import numpy as np; print(np.array([1, 2, 3]) * 2)\"",
+  "out": "[2 4 6]"
+ }
+]

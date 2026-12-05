@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python tool_choice.py",
+  "out": "  auto     miss: 'Where is my order A-1042?' -> answered \n  auto     miss: 'How long do I have to return a laptop?' -> answered \n  auto     miss: 'Do you ship to Canada?' -> answered \n  auto     miss: 'Is CarePlus worth it?' -> answered \ntool_choice=auto: 4/8 right\n  required miss: 'How long do I have to return a laptop?' -> get_order {\"order_id\": \"A-1042\"}\n  required miss: 'Hi there!' -> get_order {\"order_id\": \"A-1042\"}\n  required miss: 'Thanks, bye!' -> search_help {\"query\": \"shipping\"}\ntool_choice=required: 5/8 right"
+ }
+]

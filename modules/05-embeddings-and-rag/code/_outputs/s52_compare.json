@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python compare.py",
+  "out": "fixed 20 tokens    81 chunks, 4 to 20 tokens\nfixed 60 tokens    38 chunks, 4 to 60 tokens\nfixed 250 tokens    9 chunks, 129 to 206 tokens\nby heading         35 chunks, 27 to 72 tokens\n\nfixed chunk 3 starts: 'leting your account\\nYou can delete your account under Settin'\nheading chunk 3 starts: 'Account and security / Deleting your account\\nYou can delete '"
+ }
+]

@@ -1,0 +1,1 @@
+Stores: Northwind has retail stores in Seattle, Portland and Denver, open 10am to 8pm Monday to Saturday. Store staff can process returns and warranty claims. Gift cards bought online can be used in stores. Store pickup orders are held for 7 days.

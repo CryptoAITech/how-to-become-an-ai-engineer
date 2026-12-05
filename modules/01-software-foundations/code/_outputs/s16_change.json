@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python sql.py 05_change.sql",
+  "out": "ok: UPDATE - 1 row(s)\nok: DELETE - 1 row(s)\nchats_left\n5         "
+ },
+ {
+  "cmd": "python safe_query.py",
+  "out": "unsafe: [('Ada',), ('Bruno',), ('Chen',), ('Dara',)]\nsafe:   []"
+ }
+]

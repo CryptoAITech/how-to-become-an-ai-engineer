@@ -1,0 +1,10 @@
+[
+ {
+  "cmd": "python traced_run.py traffic.txt",
+  "out": "20 traces written to traces.jsonl"
+ },
+ {
+  "cmd": "python monitor.py",
+  "out": "traces 20   p50 3493 ms   p95 11402 ms   mean 3811 ms\nrefused 5/20\njudge on a random sample of 5 answered traces:\n  PASS  How long does standard delivery take?   3 to 5 business days\n  PASS  Do you ship to Hawaii?                  Yes\n  PASS  Where is the serial number on a laptop  On the bottom of the laptop.\n  PASS  When do points expire?                  Points expire after 12 months without \n  PASS  How long is a password reset link vali  30 minutes"
+ }
+]

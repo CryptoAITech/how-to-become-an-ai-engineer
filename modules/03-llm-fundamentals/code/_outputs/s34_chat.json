@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "printf \"What does API stand for?\\nGive me one tip for writing a good prompt.\\n\" | python chatbot.py",
+  "out": "you: What does API stand for?\nbot: {\"answer\":\"Application Programming Interface\",\"confidence\":\"high\"}\nyou: Give me one tip for writing a good prompt.\nbot: {\"answer\":\"Be clear, concise, and specific\",\"confidence\":\"high\"}"
+ }
+]

@@ -1,0 +1,6 @@
+[
+ {
+  "cmd": "python evals/run_eval.py | tail -n 14",
+  "out": " \"passed\": 39,\n \"by_type\": {\n  \"real\": \"16/24\",\n  \"adversarial\": \"11/18\",\n  \"out_of_scope\": \"12/18\"\n },\n \"refused_without_model_call\": 21,\n \"first_token_ms_p50\": 287,\n \"first_token_ms_p95\": 358,\n \"total_ms_p50\": 700,\n \"total_ms_p95\": 2256,\n \"cost_per_request_usd\": 2.0791666666666666e-05,\n \"cost_per_1000_requests_usd\": 0.0208\n}"
+ }
+]
