@@ -1,6 +1,6 @@
 # How to Become an AI Engineer
 
-This repository holds the student materials for the *How to Become an AI Engineer* course from AndreyTech: lesson code, quizzes, exercises, a study plan, and the sources behind the figures. It is the companion to the faceless YouTube course, which walks through the practical skills of an AI engineer — Python and software foundations, the math you actually use, how language models work, prompts and context, embeddings and RAG, agents and tools (including MCP), evals, fine-tuning, deployment, AI coding tools, a portfolio capstone, and landing the job. Every lesson is built around real code and recorded local demos.
+This repository holds the student materials for the *How to Become an AI Engineer* course: lesson code, quizzes, exercises, a study plan, and the sources behind the figures. It is the companion to the YouTube course, which walks through the practical skills of an AI engineer — Python and software foundations, the math you actually use, how language models work, prompts and context, embeddings and RAG, agents and tools (including MCP), evals, fine-tuning, deployment, AI coding tools, a portfolio capstone, and landing the job. Every lesson is built around real code and recorded local demos.
 
 ## How to download
 
@@ -14,11 +14,9 @@ You do not need to be a Git expert to get a copy of these files.
 If you already use Git, you can clone the repository instead:
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/how-to-become-an-ai-engineer.git
+git clone https://github.com/CryptoAITech/how-to-become-an-ai-engineer.git
 cd how-to-become-an-ai-engineer
 ```
-
-Replace `YOUR_GITHUB_USERNAME` with the GitHub account that hosts this repo once it is published.
 
 ## Prerequisites
 
@@ -95,4 +93,4 @@ You can reuse the Module 3 virtual environment for Modules 4–7 (and add the ex
 
 ## License
 
-This repository is released under the [MIT License](LICENSE). Copyright 2026 AndreyTech.
+This repository is released under the [MIT License](LICENSE).
