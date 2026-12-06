@@ -10,7 +10,7 @@ When to fine-tune versus retrieve or prompt, a small LoRA-style workflow, and ho
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/-MSnY2Vp99U
 
 ## How to run it
 

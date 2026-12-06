@@ -10,7 +10,7 @@ Packaging an API, Docker Compose, settings per environment, caching and rate lim
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/m_9LdvQnsVI
 
 ## How to run it
 

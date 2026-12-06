@@ -10,7 +10,7 @@ How to measure a RAG or agent app: test sets, scores, traces, and a simple quali
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/4JE-V60QMow
 
 ## How to run it
 

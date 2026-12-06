@@ -2,6 +2,8 @@
 
 This repository holds the student materials for the *How to Become an AI Engineer* course: lesson code, quizzes, exercises, a study plan, and the sources behind the figures. It is the companion to the YouTube course, which walks through the practical skills of an AI engineer — Python and software foundations, the math you actually use, how language models work, prompts and context, embeddings and RAG, agents and tools (including MCP), evals, fine-tuning, deployment, AI coding tools, a portfolio capstone, and landing the job. Every lesson is built around real code and recorded local demos.
 
+**Watch the course:** [full course in one video](https://youtu.be/GmlRkdWU220) · [module-by-module playlist](https://www.youtube.com/playlist?list=PLb5Frp8G5VCo)
+
 ## How to download
 
 You do not need to be a Git expert to get a copy of these files.
@@ -40,23 +42,23 @@ You do not need a paid API key to follow the recorded demos.
 
 ## Modules
 
-Video URLs are placeholders. Swap `[video link]` for the public YouTube URL of each module once it is up.
+Watch the whole course in one video: [Full course](https://youtu.be/GmlRkdWU220). Or follow it module by module in the [playlist](https://www.youtube.com/playlist?list=PLb5Frp8G5VCo).
 
 | Module | Folder | Video |
 |---|---|---|
-| 00 · Orientation | [modules/00-orientation](modules/00-orientation) | [video link] |
-| 01 · Software Foundations | [modules/01-software-foundations](modules/01-software-foundations) | [video link] |
-| 02 · The Math You Need | [modules/02-the-math-you-need](modules/02-the-math-you-need) | [video link] |
-| 03 · LLM Fundamentals | [modules/03-llm-fundamentals](modules/03-llm-fundamentals) | [video link] |
-| 04 · Prompt and Context Engineering | [modules/04-prompt-and-context-engineering](modules/04-prompt-and-context-engineering) | [video link] |
-| 05 · Embeddings and RAG | [modules/05-embeddings-and-rag](modules/05-embeddings-and-rag) | [video link] |
-| 06 · Agents, Tools, and MCP | [modules/06-agents-tools-and-mcp](modules/06-agents-tools-and-mcp) | [video link] |
-| 07 · Evals and Observability | [modules/07-evals-and-observability](modules/07-evals-and-observability) | [video link] |
-| 08 · Fine-Tuning Basics | [modules/08-fine-tuning-basics](modules/08-fine-tuning-basics) | [video link] |
-| 09 · Deployment and LLMOps | [modules/09-deployment-and-llmops](modules/09-deployment-and-llmops) | [video link] |
-| 10 · AI Coding Tools | [modules/10-ai-coding-tools](modules/10-ai-coding-tools) | [video link] |
-| 11 · Portfolio Capstone | [modules/11-portfolio-capstone](modules/11-portfolio-capstone) | [video link] |
-| 12 · Land the Job | [modules/12-land-the-job](modules/12-land-the-job) | [video link] |
+| 00 · Orientation | [modules/00-orientation](modules/00-orientation) | [Watch](https://youtu.be/1hEejUnzzP4) |
+| 01 · Software Foundations | [modules/01-software-foundations](modules/01-software-foundations) | [Watch](https://youtu.be/c7D66MR1vC0) |
+| 02 · The Math You Need | [modules/02-the-math-you-need](modules/02-the-math-you-need) | [Watch](https://youtu.be/xXfJ3VMJ6b4) |
+| 03 · LLM Fundamentals | [modules/03-llm-fundamentals](modules/03-llm-fundamentals) | [Watch](https://youtu.be/p1jabvfe2ag) |
+| 04 · Prompt and Context Engineering | [modules/04-prompt-and-context-engineering](modules/04-prompt-and-context-engineering) | [Watch](https://youtu.be/nNr2wwZpea4) |
+| 05 · Embeddings and RAG | [modules/05-embeddings-and-rag](modules/05-embeddings-and-rag) | [Watch](https://youtu.be/_3JQtP6wUnw) |
+| 06 · Agents, Tools, and MCP | [modules/06-agents-tools-and-mcp](modules/06-agents-tools-and-mcp) | [Watch](https://youtu.be/oR2L4qe9Oyc) |
+| 07 · Evals and Observability | [modules/07-evals-and-observability](modules/07-evals-and-observability) | [Watch](https://youtu.be/4JE-V60QMow) |
+| 08 · Fine-Tuning Basics | [modules/08-fine-tuning-basics](modules/08-fine-tuning-basics) | [Watch](https://youtu.be/-MSnY2Vp99U) |
+| 09 · Deployment and LLMOps | [modules/09-deployment-and-llmops](modules/09-deployment-and-llmops) | [Watch](https://youtu.be/m_9LdvQnsVI) |
+| 10 · AI Coding Tools | [modules/10-ai-coding-tools](modules/10-ai-coding-tools) | [Watch](https://youtu.be/nZQMbLglJHQ) |
+| 11 · Portfolio Capstone | [modules/11-portfolio-capstone](modules/11-portfolio-capstone) | [Watch](https://youtu.be/6faLMxvBtVo) |
+| 12 · Land the Job | [modules/12-land-the-job](modules/12-land-the-job) | [Watch](https://youtu.be/RnBMCguG7ms) |
 
 Each module folder has a short README, a quiz, exercises when that module has them, and a `code/` directory with the lesson files. Module 00 has the study plan instead of lesson code. Narration scripts are not included.
 

@@ -10,7 +10,7 @@ A small help-center chat app (Northwind Chat) with auth, citations, and evals, p
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/6faLMxvBtVo
 
 ## How to run it
 

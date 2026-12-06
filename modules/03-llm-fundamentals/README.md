@@ -10,7 +10,7 @@ Tokens, model APIs, chat, structured output, and cost. Recorded demos use a smal
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/p1jabvfe2ag
 
 ## How to run it
 

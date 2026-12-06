@@ -10,7 +10,7 @@ Python essentials, files and environment variables, HTTP clients, a small Git pr
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/c7D66MR1vC0
 
 ## How to run it
 

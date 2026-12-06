@@ -10,7 +10,7 @@ How to read pay and certification figures from cited sources, match a sample pos
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/RnBMCguG7ms
 
 ## How to run it
 

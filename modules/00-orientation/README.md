@@ -9,7 +9,7 @@ Introduces the course, how to use the study plan, and how to read the job data w
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/1hEejUnzzP4
 
 ## How to run it
 

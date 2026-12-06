@@ -10,7 +10,7 @@ Agent instructions, hooks, review tools, and a local-coder-model demo. No one si
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/nZQMbLglJHQ
 
 ## How to run it
 

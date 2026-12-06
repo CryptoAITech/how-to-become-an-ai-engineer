@@ -10,7 +10,7 @@ Tool calling, a small agent loop, and MCP. The local model is small on purpose: 
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/oR2L4qe9Oyc
 
 ## How to run it
 

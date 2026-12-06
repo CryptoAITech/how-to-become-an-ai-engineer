@@ -10,7 +10,7 @@ Vectors and cosine similarity, softmax and sampling, and a few statistics you wi
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/xXfJ3VMJ6b4
 
 ## How to run it
 

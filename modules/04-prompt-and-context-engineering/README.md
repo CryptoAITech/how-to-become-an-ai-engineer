@@ -10,7 +10,7 @@ Clear prompts, context budgets, conversation memory, and basic output guards. Us
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/nNr2wwZpea4
 
 ## How to run it
 

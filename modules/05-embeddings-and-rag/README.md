@@ -10,7 +10,7 @@ Local embeddings, retrieval, a vector database, and a RAG loop that cites its so
 
 ## Video
 
-[video link]
+Watch the video: https://youtu.be/_3JQtP6wUnw
 
 ## How to run it
 
